@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" role="img" aria-labelledby="title desc">
+<title id="title">CiMNor</title><desc id="desc">Mountain, computational mesh and digital connections above the CiMNor name</desc>
+<defs><linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0a3969"/><stop offset=".65" stop-color="#176b9e"/><stop offset="1" stop-color="#2b89b9"/></linearGradient><linearGradient id="word" x1="0" x2="1"><stop stop-color="#062b54"/><stop offset="1" stop-color="#287bb2"/></linearGradient></defs>
+<g transform="translate(14 11)">
+<g fill="#2376ae"><rect x="13" y="168" width="10" height="10"/><rect x="31" y="151" width="15" height="15"/><rect x="54" y="137" width="23" height="23"/><rect x="54" y="170" width="17" height="17"/><rect x="80" y="162" width="22" height="22"/></g>
+<path d="M105 169L177 123 238 82 258 94 312 33 358 80 398 93 424 111 470 157 401 122 362 119 330 109 283 129 321 86 313 55 263 110 241 111 213 132 222 106 175 150Z" fill="#073d70"/>
+<g fill="none" stroke="url(#blue)" stroke-width="2.4" stroke-linecap="round">
+<path d="M85 189C164 230 230 214 304 182S426 133 492 166"/>
+<path d="M87 197C165 238 233 226 306 195S426 148 492 183"/>
+<path d="M90 205C164 246 235 236 309 207S430 168 493 198"/>
+<path d="M101 209C167 225 240 245 313 223S431 190 492 210"/>
+<path d="M128 218C160 212 200 196 230 181"/>
+<path d="M160 230C190 217 214 194 255 168"/>
+<path d="M196 235C221 215 255 185 279 161"/>
+<path d="M234 235C262 211 286 182 309 155"/>
+<path d="M274 230C290 204 317 168 334 149"/>
+<path d="M312 219C334 186 345 156 360 145"/>
+<path d="M352 208C370 176 383 154 394 150"/>
+<path d="M393 200C406 170 414 159 427 160"/>
+<path d="M433 199C445 181 452 171 464 172"/></g>
+<g fill="none" stroke="#0a4b7e" stroke-width="2.5"><path d="M459 169Q469 184 483 176H499"/><path d="M457 187Q473 204 487 192H505"/><path d="M455 205Q471 214 486 210H499"/></g>
+<circle cx="504" cy="176" r="6" fill="white" stroke="#0b477a" stroke-width="3"/><circle cx="509" cy="192" r="6" fill="#0b477a"/><circle cx="504" cy="210" r="6" fill="white" stroke="#0b477a" stroke-width="3"/>
+</g>
+<text x="280" y="328" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="119" font-weight="800" letter-spacing="-6" fill="url(#word)">CiMNor</text>
+<rect x="140" y="234" width="17" height="17" fill="#bd1434"/>
+</svg>
