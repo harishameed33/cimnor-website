@@ -13,5 +13,8 @@ An independent research initiative site for [cimnor.org](https://cimnor.org).
 ## Update content
 Edit the HTML files directly on GitHub, or clone locally. Shared styles are in `assets/style.css`.
 
+- **Latest feed** (homepage + `/updates.html`): add one line to `assets/updates.js`. It sorts itself newest first.
+- **Publications**: copy the commented template in `publications.html` into "In progress" or "Published" and set the status label (Submitted / Under review / Accepted / Published).
+
 ## Note
 The site is intentionally a launch-stage institution-style website: no invented publications, jobs, facilities or team members.
