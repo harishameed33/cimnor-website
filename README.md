@@ -18,3 +18,6 @@ Edit the HTML files directly on GitHub, or clone locally. Shared styles are in `
 
 ## Note
 The site is intentionally a launch-stage institution-style website: no invented publications, jobs, facilities or team members.
+
+## Search and sharing metadata
+After adding or editing a page or blog post, run `python3 tools/seo.py` from the repository root. It refreshes titles, descriptions, canonical URLs, social-sharing tags and structured data on every page, and regenerates `sitemap.xml` and `feed.xml`. Page titles and descriptions for the fixed pages live at the top of that script.
