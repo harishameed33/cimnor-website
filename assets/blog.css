@@ -20,3 +20,20 @@
 .copy td,.copy th{padding:10px 6px;border-bottom:1px solid var(--line)}
 .copy th{background:#eef7f8}
 @media(max-width:720px){.stories{grid-template-columns:1fr}.copy{font-size:18px}.copy table{font-size:14px}.journal .by{font-size:12px}}
+
+.journal{max-width:920px;padding-top:52px}
+.journal .lead{max-width:710px}
+.journal article{max-width:760px}
+.journal article h1{font-size:clamp(33px,4vw,49px);line-height:1.16;margin-top:32px;letter-spacing:-.035em}
+.journal .by{line-height:1.9;margin-bottom:10px}
+.by a{color:var(--blue)}
+.journal .copy{max-width:none;border-top:1px solid var(--line);padding-top:32px;margin-top:28px;font:clamp(17px,1.6vw,19px)/1.78 'DM Sans',Arial,sans-serif}
+.copy h2{font-size:clamp(24px,3vw,29px)}
+.copy caption{text-align:left;font-weight:700;padding-bottom:10px}
+.stories{display:block;padding:0;margin-top:22px}
+.story:not([hidden]){display:block;padding:32px 0;border-bottom:1px solid var(--line)}
+.story h2,.story p{max-width:790px}
+#topics:not([hidden]){display:flex;gap:10px;flex-wrap:wrap}
+#topics button{border:1px solid var(--line);border-radius:30px;background:white;color:var(--ink);font-size:14px;padding:6px 15px;cursor:pointer}
+#topics button[aria-pressed=true]{background:#123d6e;border-color:#123d6e;color:white}
+#topics button:hover{border-color:var(--blue)}
