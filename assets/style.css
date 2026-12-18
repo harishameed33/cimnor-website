@@ -7,3 +7,6 @@
 .footer-logo-image{display:block;max-width:100%;width:290px;height:auto}
 .footer-logo-card:focus-visible{outline:3px solid #21a8b5;outline-offset:4px}
 @media(max-width:600px){.footer-logo-wrap{margin-top:30px}.footer-logo-card{width:min(100%,290px);padding:16px 20px;min-height:148px}.footer-logo-image{width:245px}}
+
+/* journal nav */
+@media(min-width:901px) and (max-width:1090px){.nav{gap:15px}.head-inner{gap:14px}.nav a{font-size:13px}}

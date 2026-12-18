@@ -1,0 +1,22 @@
+.journal{padding-block:clamp(40px,6vw,88px) 90px}
+.journal h1{font-size:clamp(38px,5vw,65px);letter-spacing:-.045em;margin-bottom:18px;text-wrap:balance}
+.stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 36px;border-top:1px solid var(--line);padding-top:34px}
+.journal img{display:block;width:100%;height:auto;border-radius:6px}
+.journal .label,.journal .by,.story span,.back{font-size:14px;font-weight:600;color:var(--muted)}
+.journal .label{margin:26px 0 12px;color:#086c73;letter-spacing:.11em;font-size:12px;text-transform:uppercase}
+.journal h2{font-size:clamp(25px,2.4vw,32px);letter-spacing:-.035em;text-wrap:balance}
+.story p{color:var(--muted);font-size:17px;margin:14px 0}
+.story:hover h2,.story span,.journal a.back,.copy a{color:var(--blue)}
+.journal article{max-width:800px;margin:auto}
+.journal .by{margin:0 0 26px}
+.copy{max-width:680px;margin:34px auto;font:20px/1.75 Georgia,serif}
+.copy p{margin:0 0 1.2em}
+.copy h2{margin:42px 0 16px}
+.copy a,.back{text-decoration:underline;text-underline-offset:3px}
+.copy ol,.copy aside,.copy table{font:16px/1.6 'DM Sans',Arial,sans-serif}
+.copy li{margin-bottom:16px;overflow-wrap:anywhere}
+.copy aside{background:#eef7f8;border-left:3px solid var(--teal);padding:22px;margin:28px 0}
+.copy table{width:100%;border-collapse:collapse;text-align:left;margin:22px 0}
+.copy td,.copy th{padding:10px 6px;border-bottom:1px solid var(--line)}
+.copy th{background:#eef7f8}
+@media(max-width:720px){.stories{grid-template-columns:1fr}.copy{font-size:18px}.copy table{font-size:14px}.journal .by{font-size:12px}}
