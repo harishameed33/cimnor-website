@@ -13,8 +13,10 @@ An independent research initiative site for [cimnor.org](https://cimnor.org).
 ## Update content
 Edit the HTML files directly on GitHub, or clone locally. Shared styles are in `assets/style.css`.
 
-- **News & updates** (homepage ticker + slideshow, and `/updates.html`): add one line to `assets/updates.js`. It sorts itself newest first. Give it an `image` to show a picture in the slideshow (`logo: true` for small logos).
-- **Publications**: copy the commented template in `publications.html` into "In progress" or "Published" and set the status label (Submitted / Under review / Accepted / Published).
+- **News & updates**: the homepage ticker, news slideshow and `/updates.html` automatically read the blog index (`blog/index.html`), project cards (`projects.html`) and publication cards (`publications.html`) on each page load. The homepage reserves up to two slots for active research, alongside the newest entries. Add new blogs to the blog index as usual; the story date, title, summary, URL and topic illustration are read automatically. Optional `data-image` on a blog story supplies a custom image.
+- **Projects**: add a project card as `<article class="feature" id="project-name" data-project data-date="YYYY-MM-DD">` with a status `.tag`, heading and description. The homepage **Selected initiatives** also refreshes from these cards. Set `data-active="false"` or a Completed/Archived status for projects no longer running. Dates are optional; add an accurate date for newly launched or materially updated project entries.
+- **Other announcements** (talks, editorial appointments, memberships, news): add one line to `assets/updates.js`; the homepage and archive pick it up without any further edits. Optional `image` is shown in slides; use `logo: true` for small logos.
+- **Publications**: copy the commented template in `publications.html` into "In progress" or "Published", give it a unique `id` and a `data-date`, and set the status label (Submitted / Under review / Accepted / Published). The updates system discovers it automatically.
 
 ## Note
 The site is intentionally a launch-stage institution-style website: no invented publications, jobs, facilities or team members.

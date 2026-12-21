@@ -5,10 +5,10 @@
   Copy this block into the right group below (newest first) and edit it.
   Status class: status-submitted | status-review | status-accepted | status-published
   As the paper moves on, change the label, move it to "Published" and add the DOI.
-  Also add one line to assets/updates.js with type: "publication" so it shows on the homepage.
+  The homepage and updates archive automatically discover these cards. Set a unique id and ISO date (YYYY-MM-DD or YYYY-MM) when adding or updating a publication.
 
-  <article class="pub">
-    <div class="pub-meta"><span class="status status-submitted">Submitted</span><span>Dec 2026</span></div>
+  <article class="pub" id="example-paper" data-date="2026-12">
+    <div class="pub-meta"><span class="status status-submitted">Submitted</span><time datetime="2026-12">Dec 2026</time></div>
     <h3>Article title</h3>
     <p>H. H. Mian, co-authors</p>
     <p><em>Journal name</em> (submitted)</p>

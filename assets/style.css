@@ -129,3 +129,13 @@ a.news-slide:hover .news-title{color:var(--blue)}
 .iflowadapt-art{display:flex;align-items:center;justify-content:center;min-width:0;background:#0c2035;overflow:hidden}
 .iflowadapt-art img{display:block;width:100%;height:auto;object-fit:contain}
 @media(max-width:900px){.iflowadapt-feature{grid-template-columns:1fr}.iflowadapt-art img{width:100%}}
+
+/* Automatically populated CiMNor research and news */
+.feed-project{color:#087977;border-color:#b7dddd;background:#ecf8f7}
+.ticker-dot.feed-project{background:#43cec4}
+.news-media.is-project-art{background:#0b2034}
+.news-media.is-project-art img{width:100%;height:100%;object-fit:contain;transform:none}
+.news-slide.is-active .news-media.is-project-art img{animation:none}
+.active-projects .feature+.feature{margin-top:24px}
+.active-project-art{display:flex;align-items:center;justify-content:center;background:#0b2034;min-width:0;overflow:hidden}
+.active-project-art img{display:block;width:100%;height:auto;object-fit:contain}

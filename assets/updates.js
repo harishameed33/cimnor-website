@@ -1,28 +1,7 @@
-/*
-  CiMNor news & updates — the ONE place to add news.
-
-  To add an update, copy one line below and edit it. Order does not matter:
-  everything sorts itself newest first. Items with the same date keep the
-  order they have here (put the one you want on top first).
-
-    date : "2026-12-18" (day), "2026-12" (month) or "2023" (year)
-    type : blog | publication | membership | editorial | talk | news
-    title: short headline
-    url  : optional link (site path like "/blog/x.html" or a full https link)
-    note : optional one-line detail
-    label: optional text that replaces the date shown (e.g. "Since 2023")
-    image: optional picture for the homepage slideshow
-           (an illustration like "/blog/wake.svg" fills the card;
-            add logo: true for a small logo such as "/assets/icons/tekna.png")
-
-  Where it appears:
-    homepage slideshow + list  -> newest 6
-    scrolling ticker on top    -> newest 6
-    /updates.html              -> everything
-*/
+/* CiMNor updates: automatic blog, project and publication entries. Add only other announcements to CIMNOR_UPDATES. */
 window.CIMNOR_UPDATES = [
-  { date: "2026-12-18", type: "blog", title: "Five new engineering guides on AI and CFD", url: "/blog/", image: "/blog/wake.svg", note: "AI agents in CFD, neural-operator surrogates, reinforcement-learning flow control, machine-tuned turbulence constants and PINN time normalisation." },
-  { date: "2026-12-18", type: "blog", title: "CiMNor blog launched", url: "/blog/", image: "/blog/signal.svg", note: "First guides on validating CFD wake predictions and testing bearing-fault alarm thresholds." },
+  { date: "2026-12-18", archiveOnly: true, type: "news", title: "Five new engineering guides on AI and CFD", url: "/blog/", image: "/blog/wake.svg", note: "AI agents in CFD, neural-operator surrogates, reinforcement-learning flow control, machine-tuned turbulence constants and PINN time normalisation." },
+  { date: "2026-12-18", archiveOnly: true, type: "news", title: "CiMNor blog launched", url: "/blog/", image: "/blog/signal.svg", note: "First guides on validating CFD wake predictions and testing bearing-fault alarm thresholds." },
   { date: "2026-12", type: "membership", title: "Registered expert, European Commission", url: "/people.html#memberships", image: "/assets/eu-emblem.svg", logo: true, note: "EU Funding & Tenders Portal, database of external experts." },
   { date: "2026", type: "editorial", title: "Guest Associate Editor, Frontiers", url: "/people.html#memberships", image: "/assets/icons/frontiers.png", logo: true, note: "Research Topic: Machine Learning for Time-Dependent Multiphysics Systems." },
   { date: "2023", type: "membership", title: "Member, Tekna", url: "/people.html#memberships", image: "/assets/icons/tekna.png", logo: true, note: "The Norwegian Society of Graduate Technical and Scientific Professionals.", label: "Since 2023" }
@@ -31,13 +10,16 @@ window.CIMNOR_UPDATES = [
 (function () {
   var TYPES = {
     blog: "Blog", publication: "Publication", membership: "Membership",
-    editorial: "Editorial", talk: "Talk", news: "News"
+    editorial: "Editorial", talk: "Talk", project: "Project", news: "News"
   };
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   var DELAY = 7000; // ms each slide stays up
+  var automaticItems = [];
+  var projects = [];
 
   function shownDate(it) {
     if (it.label) return it.label;
+    if (!it.date) return it.type === "project" ? (it.status || "Current project") : "Undated";
     var p = String(it.date).split("-");
     if (p.length === 3) return Number(p[2]) + " " + MONTHS[p[1] - 1] + " " + p[0];
     if (p.length === 2) return MONTHS[p[1] - 1] + " " + p[0];
@@ -58,19 +40,109 @@ window.CIMNOR_UPDATES = [
     }
     return a;
   }
+  function sortItems(items) {
+    return items.map(function (it, i) { return { it: it, i: i }; })
+      .sort(function (a, b) {
+        var da = (String(a.it.date || "") + "-00-00").slice(0, 10);
+        var db = (String(b.it.date || "") + "-00-00").slice(0, 10);
+        return da < db ? 1 : da > db ? -1 : a.i - b.i;
+      }).map(function (x) { return x.it; });
+  }
   function sorted(limit) {
-    var items = (window.CIMNOR_UPDATES || []).map(function (it, i) { return { it: it, i: i }; });
-    items.sort(function (a, b) {
-      var da = (a.it.date + "-00-00").slice(0, 10), db = (b.it.date + "-00-00").slice(0, 10);
-      return da < db ? 1 : da > db ? -1 : a.i - b.i;
+    var seen = new Set();
+    var items = sortItems(automaticItems.concat(window.CIMNOR_UPDATES || [])).filter(function (it) {
+      var key = it.type + "|" + (it.url || "") + (it.type === "blog" && it.url ? "" : "|" + it.title);
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
     });
-    items = items.map(function (x) { return x.it; });
     return limit > 0 ? items.slice(0, limit) : items;
   }
+  // Hold space for active research even when the blog publishes frequently.
+  function homeItems(limit) {
+    var items = sorted(0).filter(function (it) { return !it.archiveOnly && (it.type !== "project" || it.active); });
+    var active = items.filter(function (it) { return it.type === "project"; });
+    var recent = items.filter(function (it) { return it.type !== "project"; });
+    var projectSlots = Math.min(active.length, Math.max(1, Math.floor(limit / 3)));
+    var featured = recent.slice(0, limit - projectSlots).concat(active.slice(0, projectSlots));
+    if (featured.length < limit) {
+      featured = featured.concat(active.slice(projectSlots, projectSlots + limit - featured.length));
+    }
+    return sortItems(featured).slice(0, limit);
+  }
+
+  // Read only content already published on CiMNor. No external APIs or scraped news.
+  function clean(node) { return node ? (node.textContent || "").replace(/\s+/g, " ").trim() : ""; }
+  function dateValue(value) { return /^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(value || "") ? value : ""; }
+  function localURL(value, base) {
+    if (!value) return "";
+    try {
+      var u = new URL(value, new URL(base, location.origin));
+      return u.origin === location.origin && /^https?:$/.test(u.protocol) ? u.pathname + u.search + u.hash : "";
+    } catch (_) { return ""; }
+  }
+  function loadPage(path) {
+    return fetch(path, { cache: "no-cache", credentials: "same-origin" }).then(function (response) {
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      return response.text();
+    }).then(function (html) {
+      return new DOMParser().parseFromString(html, "text/html");
+    }).catch(function () { return null; });
+  }
+  function readBlogs(doc) {
+    if (!doc) return [];
+    return Array.from(doc.querySelectorAll(".stories a.story[href]")).map(function (story) {
+      var url = localURL(story.getAttribute("href"), "/blog/");
+      var title = clean(story.querySelector("h2"));
+      var day = story.querySelector("time[datetime]");
+      var date = dateValue(day && day.getAttribute("datetime"));
+      var imageNode = story.querySelector("img[src]");
+      var topics = (story.getAttribute("data-topics") || "").split(/\s+/);
+      var image = localURL(story.getAttribute("data-image") || (imageNode && imageNode.getAttribute("src")), "/blog/");
+      if (!image) image = topics.includes("maintenance") ? "/blog/signal.svg" : "/blog/wake.svg";
+      return { type: "blog", title: title, date: date, url: url, note: clean(story.querySelector("p")), image: image };
+    }).filter(function (it) { return it.title && it.url; });
+  }
+  function readProjects(doc) {
+    if (!doc) return [];
+    return Array.from(doc.querySelectorAll("main .pagebody article.feature, main article[data-project]")).map(function (card) {
+      var titleNode = card.querySelector("h2, h3");
+      var wordmark = titleNode && titleNode.querySelector("img[alt]");
+      var title = clean(titleNode) || (wordmark && wordmark.getAttribute("alt")) || "";
+      var status = clean(card.querySelector(".tag")) || "In development";
+      // Existing cards may omit a date; do not invent one.
+      var dateNode = card.querySelector("time[datetime]");
+      var date = dateValue(card.getAttribute("data-date") || (dateNode && dateNode.getAttribute("datetime")));
+      var active = card.getAttribute("data-active") !== "false" && !/\b(completed|archived|closed)\b/i.test(status);
+      var paragraphs = Array.from(card.querySelectorAll(".feature-copy p")).map(clean);
+      var description = paragraphs.find(function (p) { return p.length > 65; }) || paragraphs[0] || "";
+      var art = card.querySelector(".iflowadapt-art img[src], .feature-art img[src], [data-project-image]");
+      var image = art && localURL(art.getAttribute("src") || art.getAttribute("data-project-image"), "/projects.html");
+      var url = "/projects.html" + (card.id ? "#" + encodeURIComponent(card.id) : "");
+      return { type: "project", title: title, status: status, active: active, date: date, url: url,
+               note: status + (description ? " — " + description : ""), description: description,
+               image: image || "/assets/flow.svg", artwork: Boolean(card.querySelector(".iflowadapt-art")) };
+    }).filter(function (it) { return it.title; });
+  }
+  function readPublications(doc) {
+    if (!doc) return [];
+    return Array.from(doc.querySelectorAll("main article.pub")).map(function (card) {
+      var title = clean(card.querySelector("h3"));
+      var status = clean(card.querySelector(".status"));
+      var dateNode = card.querySelector("time[datetime]");
+      var date = dateValue(card.getAttribute("data-date") || (dateNode && dateNode.getAttribute("datetime")));
+      var doi = card.querySelector('a[href^="https://doi.org/"]');
+      var url = card.id ? "/publications.html#" + encodeURIComponent(card.id) : (doi ? doi.getAttribute("href") : "/publications.html");
+      var detail = clean(card.querySelector("p em"));
+      return { type: "publication", title: title, date: date, url: url,
+               note: [status, detail].filter(Boolean).join(" — "), image: "/assets/cimnor-share.png" };
+    }).filter(function (it) { return it.title; });
+  }
+
   function tag(it) { return el("span", "feed-type feed-" + typeOf(it), TYPES[typeOf(it)]); }
   function time(it) {
     var t = el("time", "feed-date", shownDate(it));
-    t.setAttribute("datetime", it.date);
+    if (it.date) t.setAttribute("datetime", it.date);
     return t;
   }
 
@@ -93,10 +165,10 @@ window.CIMNOR_UPDATES = [
 
   /* ---- scrolling ticker (under the homepage hero) ---- */
   function renderTicker(box) {
-    var items = sorted(parseInt(box.getAttribute("data-limit"), 10) || 6);
+    var items = homeItems(parseInt(box.getAttribute("data-limit"), 10) || 6);
     if (!items.length) return;
     var inner = el("div", "ticker-inner container");
-    inner.appendChild(el("span", "ticker-label", "Latest"));
+    inner.appendChild(el("span", "ticker-label", "Updates"));
     var view = el("div", "ticker-view");
     var track = el("div", "ticker-track");
     for (var copy = 0; copy < 2; copy++) { // two copies make a seamless loop
@@ -126,7 +198,7 @@ window.CIMNOR_UPDATES = [
 
   /* ---- slideshow + list (homepage) ---- */
   function renderNews(box) {
-    var items = sorted(parseInt(box.getAttribute("data-limit"), 10) || 6);
+    var items = homeItems(parseInt(box.getAttribute("data-limit"), 10) || 6);
     if (!items.length) return;
     var stage = el("div", "news-stage");
     stage.setAttribute("aria-roledescription", "carousel");
@@ -139,7 +211,7 @@ window.CIMNOR_UPDATES = [
       s.setAttribute("role", "group");
       s.setAttribute("aria-roledescription", "slide");
       s.setAttribute("aria-label", (i + 1) + " of " + items.length);
-      var media = el("div", "news-media" + (it.logo ? " is-logo" : "") + (it.image ? "" : " no-image"));
+      var media = el("div", "news-media" + (it.logo ? " is-logo" : "") + (it.artwork ? " is-project-art" : "") + (it.image ? "" : " no-image"));
       media.appendChild(el("span", "news-mesh"));
       if (it.image) {
         var img = el("img");
@@ -242,10 +314,44 @@ window.CIMNOR_UPDATES = [
     go(0);
   }
 
+  /* ---- active research portfolio (homepage) ---- */
+  function renderProjects(box) {
+    var active = sortItems(projects.filter(function (it) { return it.active; }));
+    if (!active.length) return; // preserve the static fallback
+    var fragment = document.createDocumentFragment();
+    active.forEach(function (it) {
+      var article = el("article", "feature active-project");
+      var copy = el("div", "feature-copy");
+      copy.appendChild(el("span", "tag", it.status));
+      copy.appendChild(el("h3", "", it.title));
+      if (it.description) copy.appendChild(el("p", "", it.description));
+      copy.appendChild(link(it, "textlink", "Discover the project →"));
+      article.appendChild(copy);
+      if (it.image) {
+        var art = el("div", it.artwork ? "active-project-art" : "feature-art");
+        var img = el("img");
+        img.src = it.image;
+        img.alt = it.title + " — project illustration";
+        img.loading = "lazy";
+        if (it.artwork) { img.width = 1800; img.height = 1000; }
+        else { img.width = 230; img.height = 177; }
+        art.appendChild(img);
+        article.appendChild(art);
+      }
+      fragment.appendChild(article);
+    });
+    box.replaceChildren(fragment);
+  }
   function init() {
-    document.querySelectorAll("[data-updates]").forEach(renderList);
-    document.querySelectorAll("[data-ticker]").forEach(renderTicker);
-    document.querySelectorAll("[data-news]").forEach(renderNews);
+    if (!document.querySelector("[data-updates], [data-ticker], [data-news], [data-active-projects]")) return;
+    Promise.all([loadPage("/blog/"), loadPage("/projects.html"), loadPage("/publications.html")]).then(function (docs) {
+      projects = readProjects(docs[1]);
+      automaticItems = projects.concat(readBlogs(docs[0]), readPublications(docs[2]));
+      document.querySelectorAll("[data-updates]").forEach(renderList);
+      document.querySelectorAll("[data-ticker]").forEach(renderTicker);
+      document.querySelectorAll("[data-news]").forEach(renderNews);
+      document.querySelectorAll("[data-active-projects]").forEach(renderProjects);
+    });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();
