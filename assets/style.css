@@ -139,3 +139,6 @@ a.news-slide:hover .news-title{color:var(--blue)}
 .active-projects .feature+.feature{margin-top:24px}
 .active-project-art{display:flex;align-items:center;justify-content:center;background:#0b2034;min-width:0;overflow:hidden}
 .active-project-art img{display:block;width:100%;height:auto;object-fit:contain}
+
+/* Compact superscript trademark notation for the existing brand wordmark. */
+.wordmark .tm-mark{font:700 .44em/1 Arial,sans-serif;letter-spacing:0;vertical-align:super;margin-left:.16em;white-space:nowrap}
