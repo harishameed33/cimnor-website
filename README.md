@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://cimnor.org">
-  <img src="assets/cimnor_logo_trademark.png" alt="CiMNor logo" width="230">
+  <img src="assets/CiMNor_logo_trademark.png" alt="CiMNor logo" width="230">
 </a>
 
 # CiMNor
