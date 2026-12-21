@@ -121,3 +121,11 @@ a.news-slide:hover .news-title{color:var(--blue)}
 /* Reduced motion: keep the content changing, drop the decorative movement */
 @media(prefers-reduced-motion:reduce){.news-slide.is-active .news-media img,.news-mesh,.news-slide.is-active .news-copy>*{animation:none!important}.ticker-track{animation-duration:90s!important}}
 .ticker-dot.feed-blog{background:#6cb6f0}.ticker-dot.feed-publication{background:#f2b45c}.ticker-dot.feed-membership{background:#4fd1c5}.ticker-dot.feed-editorial{background:#b79cf0}.ticker-dot.feed-talk{background:#f08c7c}.ticker-dot.feed-news{background:#c5d3de}
+
+/* iFlowAdapt project feature */
+.iflowadapt-feature{margin-top:24px;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.iflowadapt-wordmark{display:block;width:clamp(210px,100%,320px);max-width:100%;height:auto;margin-left:-3px}
+.iflowadapt-feature .feature-copy h3{margin:17px 0 10px}
+.iflowadapt-art{display:flex;align-items:center;justify-content:center;min-width:0;background:#0c2035;overflow:hidden}
+.iflowadapt-art img{display:block;width:100%;height:auto;object-fit:contain}
+@media(max-width:900px){.iflowadapt-feature{grid-template-columns:1fr}.iflowadapt-art img{width:100%}}
