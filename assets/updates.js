@@ -1,5 +1,6 @@
 /* CiMNor updates: automatic blog, project and publication entries. Add only other announcements to CIMNOR_UPDATES. */
 window.CIMNOR_UPDATES = [
+  { date: "2026-12-22", type: "news", title: "Try CiMFlow in your browser", url: "/products.html#cimflow", image: "/assets/cimflow-wake.jpg", note: "Our open-source 2D flow solver now has a live online demo, with the code on GitHub." },
   { date: "2026-12-18", archiveOnly: true, type: "news", title: "Five new engineering guides on AI and CFD", url: "/blog/", image: "/blog/wake.svg", note: "AI agents in CFD, neural-operator surrogates, reinforcement-learning flow control, machine-tuned turbulence constants and PINN time normalisation." },
   { date: "2026-12-18", archiveOnly: true, type: "news", title: "CiMNor blog launched", url: "/blog/", image: "/blog/signal.svg", note: "First guides on validating CFD wake predictions and testing bearing-fault alarm thresholds." },
   { date: "2026-12", type: "membership", title: "Registered expert, European Commission", url: "/people.html#memberships", image: "/assets/eu-emblem.svg", logo: true, note: "EU Funding & Tenders Portal, database of external experts." },
