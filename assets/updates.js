@@ -135,7 +135,8 @@ window.CIMNOR_UPDATES = [
       var url = card.id ? "/publications.html#" + encodeURIComponent(card.id) : (doi ? doi.getAttribute("href") : "/publications.html");
       var detail = clean(card.querySelector("p em"));
       return { type: "publication", title: title, date: date, url: url,
-               note: [status, detail].filter(Boolean).join(" — "), image: "/assets/cimnor-share.png" };
+               note: [status, detail].filter(Boolean).join(" — "),
+               image: localURL(card.getAttribute("data-image"), "/publications.html") || "/assets/cimnor-share.png" };
     }).filter(function (it) { return it.title; });
   }
 
@@ -346,7 +347,7 @@ window.CIMNOR_UPDATES = [
     if (!document.querySelector("[data-updates], [data-ticker], [data-news], [data-active-projects]")) return;
     Promise.all([loadPage("/blog/"), loadPage("/projects.html"), loadPage("/publications.html")]).then(function (docs) {
       projects = readProjects(docs[1]);
-      automaticItems = projects.concat(readBlogs(docs[0]), readPublications(docs[2]));
+      automaticItems = projects.concat(readPublications(docs[2]), readBlogs(docs[0])); // on the same day a paper ranks above a blog post
       document.querySelectorAll("[data-updates]").forEach(renderList);
       document.querySelectorAll("[data-ticker]").forEach(renderTicker);
       document.querySelectorAll("[data-news]").forEach(renderNews);
