@@ -31,7 +31,7 @@ a.feed-title:hover{color:var(--blue);text-decoration:underline}
 @media(max-width:600px){.latest{padding:48px 0}.feed-item{grid-template-columns:auto 1fr;gap:6px 12px;padding:15px 0}.feed-body{grid-column:1/-1}.feed-type{justify-self:end}}
 
 /* Publications with status labels */
-.status-legend{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 54px}
+.status-legend{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:0 0 54px}
 .status-legend div{border:1px solid var(--line);padding:16px 16px 14px;background:#fff}
 .status-legend p{margin:10px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
 .status{display:inline-block;font:700 10.5px/1 'Manrope',sans-serif;letter-spacing:1px;text-transform:uppercase;padding:6px 8px;border-radius:3px;border:1px solid}
@@ -39,6 +39,7 @@ a.feed-title:hover{color:var(--blue);text-decoration:underline}
 .status-review{color:#7a4a00;border-color:#ecd3a6;background:#fdf6ea}
 .status-accepted{color:#087e8b;border-color:#b6dcdf;background:#eff8f8}
 .status-published{color:#fff;border-color:#123d6e;background:#123d6e}
+.status-preprint{color:#5b3f8f;border-color:#d6cbe8;background:#f6f2fb}
 .pub-group{margin:0 0 50px}
 .pub-group>h2{font:750 24px/1.3 'Manrope',sans-serif;letter-spacing:-.7px;margin:0 0 6px}
 .pub-group>p.muted{margin:0 0 18px;font-size:15px}
@@ -48,7 +49,7 @@ a.feed-title:hover{color:var(--blue);text-decoration:underline}
 .pub h3{font:700 19px/1.45 'Manrope',sans-serif;letter-spacing:-.3px;margin:10px 0 6px}
 .pub p{margin:0;color:#43566b;font-size:15px}
 .pub-empty{border:1px dashed #c9d4dc;padding:20px 22px;color:var(--muted);font-size:15px}
-@media(max-width:900px){.status-legend{grid-template-columns:1fr 1fr}}
+@media(max-width:1100px){.status-legend{grid-template-columns:repeat(3,1fr)}}@media(max-width:900px){.status-legend{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.status-legend{grid-template-columns:1fr}}
 
 /* Hero animation pause button */
