@@ -44,6 +44,8 @@ Our approach emphasises physical consistency, transparent methodology, rigorous 
 | [**FEG-NET**](https://cimnor.org/projects.html#feg-net) | Flow Evolution Grammar Network — an investigation into structured representations of fluid-flow evolution for unsteady wake forecasting. |
 | [**iFlowAdapt**](https://cimnor.org/projects.html#iflowadapt) | Intelligent and Adaptive Flow Modelling — an early-stage research initiative exploring more efficient, reliable and intelligent approaches to complex fluid-flow prediction. |
 
+**Software:** [CiMFlow](https://cimnor.org/products.html), a compact, open-source Python solver for two-dimensional incompressible flow ([code](https://github.com/harishameed33/cimflow), [live demo](https://cimflow-v1.streamlit.app/)).
+
 Explore the [research portfolio](https://cimnor.org/projects.html) for project developments and the [publications page](https://cimnor.org/publications.html) for research outputs and their publication status. Research ideas and ongoing projects are not presented as validated or commercially available products.
 
 ## Collaboration
@@ -67,6 +69,7 @@ This repository contains the website source and public-facing materials for [cim
 | --- | --- |
 | [Research](https://cimnor.org/research.html) | Scientific themes and research directions |
 | [Projects](https://cimnor.org/projects.html) | Ongoing initiatives and computational demonstrations |
+| [Products](https://cimnor.org/products.html) | Software released by CiMNor |
 | [Publications](https://cimnor.org/publications.html) | Research manuscripts and published outputs |
 | [Blog](https://cimnor.org/blog/) | Technical insights and research discussions |
 | [News & updates](https://cimnor.org/updates.html) | Developments across CiMNor |

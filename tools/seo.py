@@ -51,8 +51,13 @@ PAGES = {
     ),
     "projects.html": (
         "Projects: Machine Learning for Unsteady Flows | CiMNor",
-        "Current CiMNor projects, including FEG-NET, which tests whether local patterns "
-        "of fluid-flow evolution can be learned for unsteady wake forecasting.",
+        "Explore CiMNor research projects, including FEG-NET for unsteady wake forecasting "
+        "and iFlowAdapt for intelligent, adaptive flow modelling.",
+    ),
+    "products.html": (
+        "Products: CiMFlow, an Open-Source 2D Flow Solver in Python | CiMNor",
+        "CiMFlow is a free Python CFD solver for 2D incompressible flow, with a live "
+        "browser demo and built-in benchmarks. Code on GitHub, preprint on Zenodo.",
     ),
     "publications.html": (
         "Publications | CiMNor",
@@ -74,6 +79,25 @@ PAGES = {
         "Practical engineering guides to new research in CFD, scientific machine "
         "learning, flow control and predictive maintenance, from CiMNor.",
     ),
+}
+
+# Fixed pages with their own share image instead of the CiMNor one.
+SHARE_IMAGES = {
+    "products.html": (SITE + "/assets/cimflow-share.png", "CiMFlow: open-source 2D flow solver in Python"),
+}
+CIMFLOW_CODE = {
+    "@type": "SoftwareSourceCode",
+    "@id": SITE + "/products.html#cimflow",
+    "name": "CiMFlow",
+    "description": PAGES["products.html"][1],
+    "url": SITE + "/products.html#cimflow",
+    "codeRepository": "https://github.com/harishameed33/cimflow",
+    "programmingLanguage": "Python",
+    "version": "0.4.0",
+    "license": "https://opensource.org/license/mit",
+    "author": {"@id": SITE + "/people.html#haris"},
+    "publisher": {"@id": SITE + "/#organization"},
+    "citation": "https://doi.org/10.5281/zenodo.25520988",
 }
 
 # Shorter descriptions for posts whose own description runs long.
@@ -212,6 +236,8 @@ def process(path, post_order):
     if published and modified and modified < published:
         modified = published
 
+    share, share_alt = SHARE_IMAGES.get(rel, (SHARE_IMAGE, FULL_NAME))
+
     tags = ["<!-- seo -->", f"<title>{title}</title>",
             f'<meta name="description" content="{attr(desc)}">']
     if is_404:
@@ -226,10 +252,10 @@ def process(path, post_order):
             f'<meta property="og:title" content="{attr(og_title)}">',
             f'<meta property="og:description" content="{attr(desc)}">',
             f'<meta property="og:url" content="{url}">',
-            f'<meta property="og:image" content="{SHARE_IMAGE}">',
+            f'<meta property="og:image" content="{share}">',
             '<meta property="og:image:width" content="1200">',
             '<meta property="og:image:height" content="630">',
-            f'<meta property="og:image:alt" content="{attr(FULL_NAME)}">',
+            f'<meta property="og:image:alt" content="{attr(share_alt)}">',
             '<meta property="og:locale" content="en_GB">',
             '<meta name="twitter:card" content="summary_large_image">',
         ]
@@ -273,6 +299,8 @@ def process(path, post_order):
                        "description": plain(desc), "isPartOf": {"@id": SITE + "/#website"},
                        "about": {"@id": SITE + "/#organization"}},
                       crumbs([("Home", SITE + "/"), (headline, url)])]
+            if rel == "products.html":
+                graph.append(CIMFLOW_CODE)
         if graph:
             tags.append(jsonld({"@context": "https://schema.org", "@graph": graph}))
     tags.append("<!-- /seo -->")
