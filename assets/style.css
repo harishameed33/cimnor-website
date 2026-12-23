@@ -143,3 +143,8 @@ a.news-slide:hover .news-title{color:var(--blue)}
 
 /* Compact superscript trademark notation for the existing brand wordmark. */
 .wordmark .tm-mark{font:700 .44em/1 Arial,sans-serif;letter-spacing:0;vertical-align:super;margin-left:.16em;white-space:nowrap}
+
+.nav a[aria-current=page]{color:var(--blue)}
+@media(min-width:901px){.nav{gap:clamp(10px,1.65vw,26px)}}
+@media(min-width:901px) and (max-width:1050px){.nav{gap:10px}.nav a{font-size:12px}.nav .contact-nav{padding:9px}.head-inner{gap:8px}.brandmark{width:52px}}
+@media(max-width:380px){.head-inner{gap:4px}.brandmark{width:44px}.brand{gap:6px}.brand small{font-size:9px}.menu{padding:8px;white-space:nowrap}.footer-logo-image{max-width:100%}}
