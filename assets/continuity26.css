@@ -1,0 +1,20 @@
+/* Shared navigation and page typography for publications, projects and articles. */
+body{--ink:#0a3154;--blue:#075da1;--line:#cedfe7;--muted:#415d71;--max:1180px;font-family:Arial,sans-serif}
+body>header,body>footer{font:17px/1.58 Arial,sans-serif;color:#0a3154}
+body>header .brandmark{height:auto}
+body>header button.menu{border:none;padding:1px 6px;cursor:pointer}
+body>header a:hover{color:#007a88}
+body>header .btn:hover{color:white}
+header{border-bottom:1px solid var(--line)}.wrap{width:min(1180px,89%);margin:auto}body>header nav,body>header .brand,body>header .links,body>footer .links,body>footer .row{display:flex;align-items:center;gap:28px}body>header nav,body>footer .row{justify-content:space-between}body>header nav{min-height:88px}body>header .brand{gap:8px;font-size:30px;letter-spacing:-1.4px;font-weight:bold;color:#0a477c}body>header .brand svg{width:63px}body>header sup{font-size:10px;vertical-align:top;line-height:3}body>header .links,body>header .btn,body>footer .links{font-size:15px;font-weight:600}.links [aria-current]{text-decoration:underline 2px #139499;text-underline-offset:9px} 
+body>header .btn{display:inline-block;background:var(--blue);color:white;padding:13px 21px;border-radius:5px;font-weight:600;font-size:15px}
+body>header .btn:hover{background:#073a67}
+body>footer{background:#092e50;color:white;padding:46px 0}body>footer a:hover{color:#70dedb}body>footer .links{flex-wrap:wrap;gap:16px 24px;margin:24px 0}body>footer small{color:#c0d6e6}body>header .menu{display:none}
+body main :is(h1,h2,h3,h4,.eyebrow,.btn),body main.journal h1{font-family:Arial,sans-serif}
+body main .pagehead{background:white;padding:72px 0}
+body main .container,body main.journal.container{width:min(1180px,89%)}
+body main .pagehead h1,body main.journal>h1{font-size:clamp(41px,4.3vw,64px);letter-spacing:-.052em;line-height:1.05;margin:22px 0}
+body main .eyebrow{display:flex;align-items:center;gap:10px;font:bold 12px/1.5 Arial;letter-spacing:1.65px;color:#006f79;text-transform:uppercase}
+body main .eyebrow:before{content:"";width:26px;height:2px;background:#11a1a4}
+body main .pagehead .intro{font:clamp(18px,1.45vw,21px)/1.58 Arial,sans-serif;color:#415d71;max-width:660px}
+@media(max-width:980px){body>header .menu{display:block;background:white;color:inherit;font:bold 16px Arial}body>header nav{flex-wrap:wrap;gap:0;min-height:72px}body>header nav .links{display:none;width:100%;padding:20px 0;align-items:start;gap:19px}body>header nav.open .links{display:flex;flex-direction:column}}
+@media(max-width:750px){body>header .btn{padding:12px 14px}body>footer .row{align-items:start;flex-direction:column;gap:12px}body>header .brand{font-size:26px}body main .pagehead{padding:42px 0}}
