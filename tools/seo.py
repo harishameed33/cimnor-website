@@ -59,6 +59,11 @@ PAGES = {
         "CiMFlow is a free Python CFD solver for 2D incompressible flow, with a live "
         "browser demo and built-in benchmarks. Code on GitHub, preprint on Zenodo.",
     ),
+    "cimflow3d.html": (
+        "CiMFlow3D: 3D Wake Simulation for Floating Wind Turbines | CiMNor",
+        "CiMFlow3D simulates the 3D wakes of fixed and floating wind turbines on one "
+        "graphics card, with a browser app to set up, run and explore each case.",
+    ),
     "publications.html": (
         "Publications | CiMNor",
         "Peer-reviewed publications, manuscripts and open research outputs from CiMNor "
@@ -84,6 +89,7 @@ PAGES = {
 # Fixed pages with their own share image instead of the CiMNor one.
 SHARE_IMAGES = {
     "products.html": (SITE + "/assets/cimflow-share.png", "CiMFlow: open-source 2D flow solver in Python"),
+    "cimflow3d.html": (SITE + "/assets/cimflow3d-share.jpg", "CiMFlow3D: wake of a wind turbine in motion"),
 }
 CIMFLOW_CODE = {
     "@type": "SoftwareSourceCode",
@@ -189,7 +195,7 @@ PERSON = {
     "@id": SITE + "/people.html#haris",
     "name": "Haris Hameed Mian",
     "honorificPrefix": "Dr.",
-    "jobTitle": "Founder and Principal Research Scientist",
+    "jobTitle": "Founder and Research Lead",
     "url": SITE + "/people.html",
     "worksFor": {"@id": SITE + "/#organization"},
     "sameAs": [ORCID, SCHOLAR],
