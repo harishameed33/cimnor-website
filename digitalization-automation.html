@@ -1,0 +1,131 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><!-- seo --><title>CiMNor | Digitalization and automation</title><meta name="description" content="Explore AI order approval with limited human review. Compare confidence scores and supplier checks on 240 simulated spare-parts orders."><link rel="canonical" href="https://cimnor.org/digitalization-automation.html"><link rel="alternate" type="application/rss+xml" title="CiMNor blog" href="https://cimnor.org/feed.xml"><meta property="og:site_name" content="CiMNor"><meta property="og:type" content="website"><meta property="og:title" content="CiMNor | Digitalization and automation"><meta property="og:description" content="Explore AI order approval with limited human review. Compare confidence scores and supplier checks on 240 simulated spare-parts orders."><meta property="og:url" content="https://cimnor.org/digitalization-automation.html"><meta property="og:image" content="https://cimnor.org/assets/cimnor-share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CiMNor: Computational Intelligence, Mechanics and Modelling"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ResearchOrganization","@id":"https://cimnor.org/#organization","name":"CiMNor","alternateName":"Computational Intelligence, Mechanics and Modelling","url":"https://cimnor.org/","logo":"https://cimnor.org/assets/cimnorlogo.jpg","image":"https://cimnor.org/assets/cimnor-share.png","email":"contact@cimnor.org","description":"CiMNor is an independent research initiative in Norway focused on intelligent computing and digitalization.","address":{"@type":"PostalAddress","addressLocality":"Ås","addressCountry":"NO"},"founder":{"@id":"https://cimnor.org/people.html#haris"},"knowsAbout":["Data management","Artificial intelligence","Machine learning","Digitalization","Computational mechanics","Optimization","Scientific software"]},{"@type":"WebSite","@id":"https://cimnor.org/#website","url":"https://cimnor.org/","name":"CiMNor","alternateName":"CiMNor: Computational Intelligence, Mechanics and Modelling","inLanguage":"en","publisher":{"@id":"https://cimnor.org/#organization"}}]}</script><!-- /seo --><meta name="theme-color" content="#ffffff"><meta name="color-scheme" content="light"><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="stylesheet" href="/assets/design26.css"><script src="/assets/script.js" defer></script><script src="/assets/wave.js" defer></script><style>
+.au{padding:46px 0 30px}.au h1{font-size:clamp(37px,4.5vw,65px);letter-spacing:-.05em;line-height:1.06;margin:16px 0}.au .lead{max-width:74ch}
+.lab{background:linear-gradient(115deg,#071e3a,#0b385b);color:white;border-radius:14px;padding:clamp(17px,3vw,38px);box-shadow:0 14px 38px #173e531f}
+.lab h2{margin:0;font-size:clamp(22px,2.2vw,30px)}.lab p,.lab small{color:#c9dfe9}.lab small{font-size:14px}.top,.pair,.pol,.batch,.casehead,.casebuttons{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.top,.pair,.casehead{justify-content:space-between}.top{padding-bottom:20px;border-bottom:1px solid #43637d}
+.lab button,.casebuttons button{font:600 14px Arial;padding:10px 14px;border-radius:6px;border:1px solid #5b7a92;color:inherit;background:transparent}
+.lab button:hover,.lab button[aria-pressed=true]{background:#adf6e9;color:#062744;border-color:#adf6e9}.lab :focus-visible{outline:3px solid #ffbc75;outline-offset:2px}
+.layout{display:grid;grid-template-columns:28% 1fr;gap:5%;padding:25px 0}.layout>*{min-width:0}.pair,.lab label{font-size:15px;font-weight:600}.lab output{color:#8df4df}.lab input{accent-color:#6fe3d2;cursor:pointer;padding:0;margin:12px 0 23px}.pol{margin:10px 0 22px;gap:7px}.pol button{width:100%;text-align:left}.lab .desc{font-size:15px;line-height:1.45}
+.flow{height:330px;position:relative;isolation:isolate}.flow svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:-1}.flow .node{position:absolute;top:var(--y);left:var(--x);width:var(--w);transform:translateY(-50%);padding:10px 12px;border-radius:9px;background:#103959;border:1px solid #ffffff44;line-height:1.2}.node b{display:block;font-size:clamp(20px,2vw,30px);letter-spacing:-.04em;color:var(--ink,#f6ffff)}.node small{font-size:14px}.flow button.node{text-align:left;background:#103959;border-left:4px solid var(--ink);font-weight:400}.flow button.node:hover{background:#1b4e71;color:white;border-color:var(--ink)}.flow .wire{stroke-dasharray:3 14;animation:travel 2s linear infinite;stroke-linecap:round}@keyframes travel{to{stroke-dashoffset:-68}}@media(prefers-reduced-motion:reduce){.flow .wire{animation:none}}
+.lab .summary{color:white;max-width:none;border-top:1px solid #43637d;padding-top:19px}.lab .note{display:block;margin-top:8px}.casehead h2{margin:10px 0}.casebuttons button{border-color:#b3cedd}.casebuttons button:hover{background:#e1f3f7}.sheet{display:grid;grid-template-columns:1fr 1fr;gap:4%;margin-top:22px}.sheet>div{border-radius:10px;background:#eff6fa;padding:clamp(16px,2.5vw,30px)}.sheet h3{margin-top:10px}.sheet .pair{border-top:1px solid #c2dae5;margin-top:14px;padding-top:12px;color:#365974;font-weight:400}.sheet b{color:#0a3154}.sheet p{margin-top:12px}.sheet select{font-size:15px;max-width:100%;margin:0 0 15px}.sheet .more{background:none;padding:0;margin-top:15px}.explainer a{display:inline-block;margin-bottom:10px}.lab .flowhint{font-size:13px;text-align:right;margin-top:4px}.lab .batch button,.casebuttons button{white-space:nowrap}
+@media(max-width:920px){.layout{grid-template-columns:1fr;gap:12px}.settings{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}.settings>div:first-child,.settings .desc{grid-column:1/-1}.pol{flex-wrap:nowrap;margin:6px 0 16px}.pol button{text-align:center}.lab input{margin-bottom:15px}.layout{padding:18px 0}.flow{height:300px}.sheet{grid-template-columns:1fr;gap:12px}}
+@media(max-width:600px){.au{padding:28px 0 22px}.lab button,.casebuttons button{font-size:13px;padding:9px}.lab .batch{gap:6px}.lab label,.lab .pair{font-size:14px}.lab .pair{gap:2px}.settings{gap:0 12px}.lab .desc,.lab small{font-size:13px}.flow .node{padding:7px 5px}.node small{font-size:11px}.flow button.node{border-left-width:2px}.flow{height:268px}.lab .flowhint{text-align:left}.top{padding-bottom:14px}.lab .summary{font-size:15px}.sheet .pair{font-size:14px}.node b{font-size:19px}.lab .settings output{display:block;width:100%}.lab .node small{font-size:11px}}
+</style></head>
+<body><header><nav class="wrap"><a class="brand" href="/" aria-label="CiMNor home"><svg class="brandmark" viewBox="0 0 110 64" aria-hidden="true"><rect x="4" y="39" width="5" height="5" fill="#286f9f"/><rect x="15" y="30" width="7" height="7" fill="#286f9f"/><rect x="25" y="39" width="6" height="6" fill="#286f9f"/><rect x="33" y="26" width="7" height="7" fill="#286f9f"/><path d="M33 37 50 28 70 10 79 19 90 2 106 19 110 24 91 14 83 20 90 9 78 25 70 21 64 30 60 27 48 38Z" fill="#0a477c"/><path d="M23 47Q45 58 69 43T109 41M24 50Q51 61 75 48T109 46M25 53Q54 63 80 52T109 50" fill="none" stroke="#2677af" stroke-width="1.4"/><path d="M35 53Q48 43 56 34M47 57Q60 41 70 33M61 57Q74 40 83 33M75 54Q88 40 95 36M87 50Q99 43 108 42" stroke="#2677af" stroke-width="1" fill="none"/><path d="M106 41H110M106 46H110M106 50H110" stroke="#0a477c" stroke-width="1.6"/><circle cx="109" cy="41" r="1.7" fill="white" stroke="#0a477c"/><circle cx="109" cy="46" r="1.7" fill="#0a477c"/></svg><span>CiMNor<sup>™</sup></span></a><button class="menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',this.parentNode.classList.toggle('open'))">Menu ☰</button><div class="links"><a href="/capabilities.html" class="" aria-current="page">Capabilities</a><a href="/industries.html" class="" >Industries</a><a href="/research.html" class="" >Research</a><a href="/about.html" class="" >About</a><a href="/collaborate.html" class="btn" >Collaborate ↗</a></div></nav></header><main>
+<section class="wrap au"><a class="label" href="/capabilities.html#automation">Digitalization and automation</a>
+<h1>Which orders need <em>a human?</em></h1>
+<p class="lead">An AI agent drafts 240 spare-parts orders. One request says three packs of ten filters. The draft says three filters. Can your team catch the mistake with only 60 reviews?</p></section>
+<div class="wrap lab">
+<div class="top"><h2>Order approval simulator</h2><div class="batch" role="group" aria-label="Supplier scenario"><button aria-pressed="false">Routine shift</button><button aria-pressed="true">Catalogue change</button></div></div>
+<div class="layout"><div class="settings"><div><span class="pair">Review policy</span><div class="pol" role="group" aria-label="Review policy"><button aria-pressed="false">Confidence only</button><button aria-pressed="true">Confidence + checks</button></div></div>
+<div><div class="pair"><label for="floor">Auto-release score</label><output for="floor" id="score"></output></div><input id="floor" type="range" min="70" max="100" value="85"></div>
+<div><div class="pair"><label for="slots">Reviews per shift</label><output for="slots" id="capacity"></output></div><input id="slots" type="range" min="0" max="240" step="5" value="60"></div>
+<p class="desc" id="rule"></p></div>
+<div><div class="flow"><svg id="wires" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+<div class="node" style="--x:0%;--y:50%;--w:19%;--ink:#fff" ><b id="start"></b><small>Drafts</small></div><div class="node" style="--x:30%;--y:25%;--w:27%;--ink:#88e4ff" ><b id="auto"></b><small>Auto-release</small></div><div class="node" style="--x:30%;--y:75%;--w:27%;--ink:#c1baff" ><b id="manual"></b><small>Review</small></div><button class="node" style="--x:69%;--y:12.5%;--w:31%;--ink:#65ebce" data-state="clean"><b id="clean"></b><small>Correct</small></button><button class="node" style="--x:69%;--y:37.5%;--w:31%;--ink:#ff9e97" data-state="escaped"><b id="escaped"></b><small>Errors missed</small></button><button class="node" style="--x:69%;--y:62.5%;--w:31%;--ink:#abcfff" data-state="reviewed"><b id="reviewed"></b><small>Reviewed</small></button><button class="node" style="--x:69%;--y:87.5%;--w:31%;--ink:#ffd081" data-state="waiting"><b id="waiting"></b><small>On hold</small></button></div>
+<p class="flowhint">Select an outcome on the right to inspect its orders.</p></div></div>
+<p class="summary" id="summary" aria-live="polite"></p><small class="note">Simulated orders and scores · No live AI or purchasing system · Orders awaiting review stay on hold.</small>
+</div>
+<section class="wrap" id="audit"><div class="casehead"><div><div class="label">Decision log</div><h2>Trace a single order</h2></div><div class="casebuttons"><button id="previous">← Previous</button><button id="next">Next →</button><button id="csv">Download CSV ↓</button></div></div>
+<div class="sheet"><div><label for="filter">Show orders</label><select id="filter"><option value="all">All orders</option><option value="escaped">Errors missed</option><option value="clean">Correct auto-releases</option><option value="reviewed">Reviewed</option><option value="waiting">On hold</option></select><div id="record"></div></div>
+<div aria-live="polite" id="audittext"></div></div></section>
+<section class="tint explainer"><div class="wrap split"><div><div class="label">From simulation to practice</div><h2>What should the workflow check?</h2><p>Watch for the cases where an agent sounds certain but its source has changed. Try the same order under both policies, then check how many other orders are left waiting.</p><br><a class="btn" href="/collaborate.html">Discuss a workflow ↗</a></div>
+<div><details open><summary>How the queue works</summary><p>Orders below the score threshold need review. With additional checks enabled, a revision change, a new pack size or a possible duplicate also triggers review at any score. Flagged orders go first, then lower scores. Ties follow draft order. Review slots are allocated across the whole batch.</p>
+<p>Reviewers are assumed to catch every error they inspect. Waiting orders are excluded from both released and corrected totals. The score is a simulated confidence estimate, not a calibrated probability.</p></details>
+<details><summary>What the numbers mean</summary><p>The scenarios use a fixed random seed so you can repeat every comparison. After the first 120 orders, catalogue changes increase conflicts and simulated errors among affected orders in the second half. The example deliberately includes a high-confidence revision mistake. The data generator makes flagged orders more likely to contain errors, so the apparent benefit of checking them is an assumption to test with real records.</p>
+<p>The decision log reveals the simulated answer after routing. The policy never sees that answer. A real pilot would need independently audited orders, measured reviewer accuracy, review times and tests on new suppliers.</p></details>
+<details><summary>Research behind the question</summary><p>Recent enterprise AI research evaluates the combined performance of agents and reviewers. CiMNor built this independent procurement simulation to illustrate how limited review time changes the decision.</p>
+<a class="more" href="https://labs.scale.com/papers/reliable-enterprise-agent-deployment">Scale Labs · READY or Not, 2026 ↗</a><br>
+<a class="more" href="https://www.ai.gov.au/sites/default/files/2026-11/Understanding%20and%20using%20agentic%20AI_ai.gov_.au_.pdf">Australian Government · Understanding and using agentic AI, 2026 ↗</a></details></div></div></section></main><script>
+(()=>{
+function batch(changed){
+ let seed=41372;
+ function random(){seed=seed*16807%2147483647;return seed/2147483647}
+ return Array.from({length:240},(_,i)=>{
+  const [a,b,c,d,e,f,g]=Array.from({length:7},random)
+  const mode=i%4;
+  const shift=changed&&i>=120&&a<.52;
+  const flag=i===124?'revision':(b<.075||shift)?['revision','pack','duplicate'][i%3]:'';
+  const confidence=i===124?99:Math.min(99,Math.floor(100-30*c**3));
+  const wrong=i===124||d<(flag?(shift ? .55 : .32):(.009+(100-confidence)*.007));
+  const code=['BR','FL','SE','BL'][mode]+'-'+(100+Math.floor(e*800));
+  const name=['Bearing','Oil filter','Seal kit','Drive belt'][mode];
+  const qty=1+Math.floor(f*7),rev=3+Math.floor(g*6);
+  const id='PO-'+(7001+i);
+  let signal='No conflict detected',source='Rev '+rev+' · '+qty+' pcs',draft=source;
+  if(flag==='revision'){
+   signal='New supplier revision';
+   source='Rev '+rev+' · '+qty+' pcs';
+   draft='Rev '+(rev-1)+' · '+qty+' pcs';
+  }else if(flag==='pack'){
+   signal='Unit changed to packs of 10';
+   source=qty+' packs of 10';draft=(wrong?qty:qty*10)+' pcs';
+  }else if(flag==='duplicate'){
+   signal='Similar order already open';
+   source='Open order · '+qty+' pcs';draft='New order · '+qty+' pcs';
+  }else if(wrong){draft='Rev '+rev+' · '+(qty+1)+' pcs'}
+  const finding=flag==='revision'?(wrong?'The new revision changes the fit. The old part is incompatible.':'The supplier changed the drawing notes only. The part still fits.'):
+   flag==='duplicate'?(wrong?'Both orders cover the same request. The second is a duplicate.':'The open order belongs to another asset. Both orders are needed.'):
+   flag==='pack'?(wrong?'The draft counts packs as individual pieces.':'The pack quantity was converted correctly.'):
+   wrong?'The quantity differs from the request. No automated check flagged it.':'The draft matches the request.';
+  return {id,name,code,confidence,flag,signal,source,draft,wrong,finding}
+ });
+}
+function route(data,guard,floor,slots){
+ const rows=data.map(r=>({...r,review:r.confidence<floor||(guard&&!!r.flag)}));
+ const queue=rows.filter(r=>r.review);
+ if(guard)queue.sort((a,b)=>Number(!!b.flag)-Number(!!a.flag)||a.confidence-b.confidence);
+ else queue.sort((a,b)=>a.confidence-b.confidence);
+ queue.forEach((r,i)=>r.state=i<slots?'reviewed':'waiting');
+ for(const r of rows)if(!r.review)r.state=r.wrong?'escaped':'clean';
+ const count=s=>rows.filter(r=>r.state===s).length;
+ return {rows,clean:count('clean'),escaped:count('escaped'),reviewed:count('reviewed'),waiting:count('waiting'),caught:rows.filter(r=>r.wrong&&r.state==='reviewed').length}
+}
+const $=id=>document.getElementById(id),all=s=>[...document.querySelectorAll(s)];
+const labels={escaped:'Released with an error',clean:'Released correctly',reviewed:'Reviewed',waiting:'On hold'};
+let guard=true,changed=true,result,selected='PO-7122',matches=[];
+function bind(selector,set){
+ const items=all(selector+' button');
+ items.forEach((b,i)=>b.onclick=()=>{items.forEach(el=>el.setAttribute('aria-pressed',String(el===b)));set(Boolean(i));run()})
+}
+function audit(){
+ const filter=$('filter').value;
+ matches=result.rows.filter(r=>filter==='all'||r.state===filter);
+ const r=matches.find(r=>r.id===selected)||matches[0];
+ $('next').disabled=$('previous').disabled=matches.length<2;
+ if(!r){$('record').textContent='No orders in this group.';$('audittext').textContent='Select another outcome or change the policy.';return}
+ selected=r.id;
+ $('record').innerHTML='<small>'+(matches.indexOf(r)+1)+' of '+matches.length+'</small><h3>'+r.id+' · '+r.name+' '+r.code+'</h3>'+[['Request',r.source],['Agent draft',r.draft],['Confidence',r.confidence+'%']].map(([k,v])=>'<div class="pair">'+k+'<b>'+v+'</b></div>').join('');
+ const reason=[r.confidence<+$('floor').value?'Score below threshold':'Score meets threshold',r.flag?r.signal+(guard?' triggers review':' is ignored by this policy'):r.signal].join('. ');
+ $('audittext').innerHTML='<div class="label">Routing decision</div><h3>'+labels[r.state]+'</h3><p>'+reason+'. '+(r.state==='waiting'?'All review slots are taken.':r.state==='reviewed'?(r.wrong?'The reviewer corrects the draft.':'The reviewer accepts the draft.'):'The order bypasses review.')+'</p><div class="pair">Simulated audit <b>'+(r.wrong?'Error in draft':'Valid draft')+'</b></div><p>'+r.finding+'</p><button class="more" id="compare">Compare this order under the other policy ↗</button>';
+ $('compare').onclick=()=>{$('filter').value='all';all('.pol button')[Number(!guard)].click()};
+}
+function run(){
+ const data=batch(changed),floor=+$('floor').value,slots=+$('slots').value;
+ result=route(data,guard,floor,slots);
+ const other=route(data,!guard,floor,slots);
+ const {clean,escaped,reviewed,waiting,caught}=result;
+ $('score').textContent=floor+'%';$('capacity').textContent=slots+' orders';
+ $('rule').textContent=guard?'Review low scores and flag revision changes, pack sizes and possible duplicates at any score.':'Review only drafts below the threshold. High scores bypass all other checks.';
+ const auto=clean+escaped,manual=reviewed+waiting;
+ for(const [key,val] of Object.entries({start:240,auto,manual,clean,escaped,reviewed,waiting}))$(key).textContent=val;
+ $('wires').innerHTML=[[19,50,30,25,auto,'#88e4ff'],[19,50,30,75,manual,'#bbb1ff'],[57,25,69,12.5,clean,'#65ebce'],[57,25,69,37.5,escaped,'#ff9e97'],[57,75,69,62.5,reviewed,'#abcfff'],[57,75,69,87.5,waiting,'#ffd081']].map(([x,y,X,Y,n,c])=>{
+ const mid=(x+X)/2,d='M'+x+' '+y+' C'+mid+' '+y+' '+mid+' '+Y+' '+X+' '+Y;
+ return '<path d="'+d+'" stroke="'+c+'" stroke-opacity=".28" stroke-width="'+(n?3+Math.sqrt(n)*1.2:1)+'" vector-effect="non-scaling-stroke" fill="none"/>'+(n?'<path class="wire" d="'+d+'" stroke="'+c+'" stroke-width="2" vector-effect="non-scaling-stroke" fill="none"/>':'')
+ }).join('');
+ $('summary').textContent='Reviewers caught '+caught+' of '+data.filter(r=>r.wrong).length+' draft errors. '+escaped+' slipped through and '+waiting+' orders are waiting, including '+result.rows.filter(r=>r.state==='waiting'&&r.wrong).length+' with errors. '+(guard?'Confidence alone':'Adding checks')+' would release '+other.escaped+' incorrect orders and hold '+other.waiting+'.';
+ audit()
+}
+bind('.batch',v=>changed=v);bind('.pol',v=>guard=v);
+$('slots').oninput=$('floor').oninput=run;
+$('filter').onchange=audit;
+all('[data-state]').forEach(b=>b.onclick=()=>{$('filter').value=b.dataset.state;audit();$('audit').scrollIntoView();$('filter').focus({preventScroll:true})});
+function move(i){selected=matches[(matches.findIndex(r=>r.id===selected)+i+matches.length)%matches.length].id;audit()}
+$('next').onclick=()=>move(1);$('previous').onclick=()=>move(-1);
+$('csv').onclick=()=>{
+ const data=result.rows.map(r=>({scenario:changed?'Catalogue change':'Routine',policy:guard?'Checks':'Confidence',threshold:$('floor').value,capacity:$('slots').value,...r}));
+ const csv=[Object.keys(data[0]),...data.map(r=>Object.values(r))].map(row=>row.map(v=>JSON.stringify(String(v))).join(',')).join('\r\n');
+ const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));link.download='CiMNor-simulated-orders.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000);
+};
+run()
+})();
+</script><footer><div class="wrap"><div class="row"><b>CiMNor™ · Ås, Norway</b><a href="mailto:contact@cimnor.org">contact@cimnor.org ↗</a></div><div class="links"><a href="/projects.html">Projects ↗</a><a href="/products.html">Software ↗</a><a href="/labs.html">Labs ↗</a><a href="/publications.html">Publications ↗</a><a href="/blog/">Blog ↗</a><a href="/updates.html">News ↗</a><a href="/people.html">People ↗</a><a href="/contact.html">Contact ↗</a></div><small>© 2026 CiMNor. Independent research initiative. CiMNor™ is an unregistered trademark.</small></div></footer></body></html>
