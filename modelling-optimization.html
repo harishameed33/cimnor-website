@@ -1,0 +1,129 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><!-- seo --><title>CiMNor | Modelling and optimization</title><meta name="description" content="Explore data centre grid flexibility with robust optimization of computing workloads and battery dispatch across repeated calls."><link rel="canonical" href="https://cimnor.org/modelling-optimization.html"><link rel="alternate" type="application/rss+xml" title="CiMNor blog" href="https://cimnor.org/feed.xml"><meta property="og:site_name" content="CiMNor"><meta property="og:type" content="website"><meta property="og:title" content="CiMNor | Modelling and optimization"><meta property="og:description" content="Explore data centre grid flexibility with robust optimization of computing workloads and battery dispatch across repeated calls."><meta property="og:url" content="https://cimnor.org/modelling-optimization.html"><meta property="og:image" content="https://cimnor.org/assets/cimnor-share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CiMNor: Computational Intelligence, Mechanics and Modelling"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ResearchOrganization","@id":"https://cimnor.org/#organization","name":"CiMNor","alternateName":"Computational Intelligence, Mechanics and Modelling","url":"https://cimnor.org/","logo":"https://cimnor.org/assets/cimnorlogo.jpg","image":"https://cimnor.org/assets/cimnor-share.png","email":"contact@cimnor.org","description":"CiMNor is an independent research initiative in Norway focused on intelligent computing and digitalization.","address":{"@type":"PostalAddress","addressLocality":"Ås","addressCountry":"NO"},"founder":{"@id":"https://cimnor.org/people.html#haris"},"knowsAbout":["Modelling and optimization","Artificial intelligence","Machine learning","Digitalization","Computational mechanics","Optimization","Scientific software"]},{"@type":"WebSite","@id":"https://cimnor.org/#website","url":"https://cimnor.org/","name":"CiMNor","alternateName":"CiMNor: Computational Intelligence, Mechanics and Modelling","inLanguage":"en","publisher":{"@id":"https://cimnor.org/#organization"}}]}</script><!-- /seo --><meta name="theme-color" content="#ffffff"><meta name="color-scheme" content="light"><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="stylesheet" href="/assets/design26.css"><script src="/assets/script.js" defer></script><script src="/assets/wave.js" defer></script><style>
+.oh{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:4%;padding:44px 0 30px}.oh h1{font-size:clamp(38px,4.2vw,66px);line-height:1.04;letter-spacing:-.05em;margin:18px 0}.oh svg{width:100%;display:block}.oh .lead{max-width:55ch}
+.sim{background:linear-gradient(115deg,#062341,#0b385b);color:#fff;padding:clamp(16px,3vw,40px);border-radius:14px;box-shadow:0 18px 36px #103c5817}
+.sim h2{font-size:clamp(22px,2vw,29px);margin:0}.sim small,.sim p,.sim label{color:#ccdfec}.sim p{font-size:16px}.sim strong{color:#fff}.bench,.actions,.values,.legend,.flexline{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.bench,.flexline{justify-content:space-between}.bench{padding-bottom:22px;border-bottom:1px solid #40617e}.sim button{background:transparent;border:1px solid #638099;color:white;font:600 14px Arial;border-radius:6px;padding:10px 14px}.sim button:hover,.sim button[aria-pressed=true]{background:#a9f5e8;color:#082b49;border-color:#a9f5e8}.sim button:focus-visible,.sim input:focus-visible{outline:3px solid #ffbc72}.work{display:grid;grid-template-columns:26% 1fr;gap:5%;margin-top:28px}.work>*{min-width:0}.sim input{padding:0;margin:14px 0 25px;accent-color:#68e4d0;cursor:pointer}.sim label,.sim output{font-size:15px}.sim output{font-weight:bold;color:#80f1df}.values{align-items:stretch;gap:0}.values>div{flex:1;padding-left:5%;border-left:1px solid #436581}.values>div:first-child{padding-left:0;border:0}.values b{display:block;font-size:clamp(23px,3vw,40px);line-height:1.25;letter-spacing:-.04em}.values>div:first-child b{color:#70eed3}.values small{display:block}.scenes{display:flex;flex-wrap:wrap;gap:7px;margin:22px 0 12px}.scenes button{flex:auto}.legend{font-size:13px;gap:6px 16px;color:#d8e8f5}.legend i{display:inline-block;height:10px;width:10px;margin-right:6px;border-radius:2px}.sim .insight{border-top:1px solid #44627a;margin-top:20px;padding-top:18px;max-width:none}.sim .bar{padding:0;border:0;position:relative;border-radius:3px;display:flex;height:100%;flex-direction:column-reverse;background:none;overflow:visible}.sim .bar:hover,.sim .bar[aria-pressed=true]{background:#ffffff0f;outline:1px solid #c8f9f4}.bar i{display:block;width:100%;transition:height .2s}.bar span{position:absolute;top:calc(100% + 5px);color:#d1e5ed;left:50%;transform:translateX(-50%);font-size:12px}.bars{display:grid;gap:2%;height:184px;margin:22px 0 35px 40px;position:relative}.tick{border-top:1px solid #ffffff24;position:absolute;left:0;right:0;pointer-events:none;z-index:1}.tick small{position:absolute;right:calc(100% + 6px);transform:translateY(-50%);font-size:12px}.sim .read{color:#fff;background:#001b334f;padding:12px 14px;margin-top:14px;border-radius:6px;max-width:none;font-size:15px}.explain{padding-top:54px;margin-top:20px}.explain a{display:inline-block;margin-bottom:12px}.flowline{stroke-dasharray:6 10;animation:move 2s linear infinite}@keyframes move{to{stroke-dashoffset:-64}}@media(prefers-reduced-motion:reduce){.flowline{animation:none}.bar i{transition:none}}
+@media(max-width:950px){.work{grid-template-columns:1fr;gap:14px}.inputs{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}.inputs small{grid-column:1/-1}.oh{grid-template-columns:1.25fr 1fr}.sim input{margin:8px 0 15px}.sim .flexline{gap:4px}}@media(max-width:700px){.oh{grid-template-columns:1fr;gap:4px;padding:28px 0 10px}.oh svg{max-width:340px;margin:auto}.sim button{font-size:13px;padding:9px}.bench{gap:10px;padding-bottom:14px}.work{margin-top:16px}.sim label,.sim output,.values small{font-size:13px}.values b{font-size:22px}.values>div{padding-left:3%}.inputs{gap:0 15px}.bars{gap:1.5%;height:145px;margin-left:30px}.bar span{font-size:10px}.sim .bar{padding:0}.sim .read{font-size:14px}.scenes{gap:5px}.scenes button{padding:9px 6px}.actions{gap:8px}.sim .flexline{display:block}.flexline output{display:block}.legend{font-size:12px}.values small{min-height:40px}.sim .values b{font-size:clamp(17px,5vw,23px)}} 
+</style></head><body><header><nav class="wrap"><a class="brand" href="/" aria-label="CiMNor home"><svg class="brandmark" viewBox="0 0 110 64" aria-hidden="true"><rect x="4" y="39" width="5" height="5" fill="#286f9f"/><rect x="15" y="30" width="7" height="7" fill="#286f9f"/><rect x="25" y="39" width="6" height="6" fill="#286f9f"/><rect x="33" y="26" width="7" height="7" fill="#286f9f"/><path d="M33 37 50 28 70 10 79 19 90 2 106 19 110 24 91 14 83 20 90 9 78 25 70 21 64 30 60 27 48 38Z" fill="#0a477c"/><path d="M23 47Q45 58 69 43T109 41M24 50Q51 61 75 48T109 46M25 53Q54 63 80 52T109 50" fill="none" stroke="#2677af" stroke-width="1.4"/><path d="M35 53Q48 43 56 34M47 57Q60 41 70 33M61 57Q74 40 83 33M75 54Q88 40 95 36M87 50Q99 43 108 42" stroke="#2677af" stroke-width="1" fill="none"/><path d="M106 41H110M106 46H110M106 50H110" stroke="#0a477c" stroke-width="1.6"/><circle cx="109" cy="41" r="1.7" fill="white" stroke="#0a477c"/><circle cx="109" cy="46" r="1.7" fill="#0a477c"/></svg><span>CiMNor<sup>™</sup></span></a><button class="menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',this.parentNode.classList.toggle('open'))">Menu ☰</button><div class="links"><a href="/capabilities.html" class="" aria-current="page">Capabilities</a><a href="/industries.html" class="" >Industries</a><a href="/research.html" class="" >Research</a><a href="/about.html" class="" >About</a><a href="/collaborate.html" class="btn" >Collaborate ↗</a></div></nav></header><main>
+<section class="wrap oh"><div><a class="label" href="/capabilities.html#modelling">Modelling and optimization</a>
+<h1>What if the grid <em>calls twice?</em></h1>
+<p class="lead">A 100 MW data centre can pause computing jobs and draw on a battery. How much power can it promise to cut if the grid asks again before the work is finished?</p></div><svg viewBox="0 0 510 290" role="img" aria-label="Illustration of a grid connection feeding server racks and battery storage">
+<defs><pattern id="mesh" width="40" height="20" patternUnits="userSpaceOnUse"><path d="M0 10L20 0 40 10 20 20Z" fill="none" stroke="#c5dfe9" stroke-width=".7"/></pattern>
+<linearGradient id="rack" x2="0" y2="1"><stop stop-color="#245f8d"/><stop offset="1" stop-color="#062c51"/></linearGradient>
+<g id="server"><path d="M0 0l36 -18 44 22 -36 18Z" fill="#639dc1"/><path d="M0 0l44 22v104L0 104Z" fill="url(#rack)"/><path d="M44 22L80 4v104l-36 18Z" fill="#0b3e68"/><g transform="skewY(26.565)"><rect x="4" y="4" width="36" height="7" rx="1" fill="#051f3c"/><path d="M8 7h19" stroke="#42779d"/><circle cx="35" cy="7" r="1.6" fill="#ffbb64"/><rect x="4" y="14" width="36" height="7" rx="1" fill="#051f3c"/><path d="M8 17h19" stroke="#42779d"/><circle cx="35" cy="17" r="1.6" fill="#4df5ce"/><rect x="4" y="24" width="36" height="7" rx="1" fill="#051f3c"/><path d="M8 27h19" stroke="#42779d"/><circle cx="35" cy="27" r="1.6" fill="#4df5ce"/><rect x="4" y="34" width="36" height="7" rx="1" fill="#051f3c"/><path d="M8 37h19" stroke="#42779d"/><circle cx="35" cy="37" r="1.6" fill="#4df5ce"/><rect x="4" y="44" width="36" height="7" rx="1" fill="#051f3c"/><path d="M8 47h19" stroke="#42779d"/><circle cx="35" cy="47" r="1.6" fill="#ffbb64"/><rect x="4" y="54" width="36" height="7" rx="1" fill="#051f3c"/><path d="M8 57h19" stroke="#42779d"/><circle cx="35" cy="57" r="1.6" fill="#4df5ce"/><rect x="4" y="64" width="36" height="7" rx="1" fill="#051f3c"/><path d="M8 67h19" stroke="#42779d"/><circle cx="35" cy="67" r="1.6" fill="#4df5ce"/><rect x="4" y="74" width="36" height="7" rx="1" fill="#051f3c"/><path d="M8 77h19" stroke="#42779d"/><circle cx="35" cy="77" r="1.6" fill="#4df5ce"/><rect x="4" y="84" width="36" height="7" rx="1" fill="#051f3c"/><path d="M8 87h19" stroke="#42779d"/><circle cx="35" cy="87" r="1.6" fill="#ffbb64"/><rect x="4" y="94" width="36" height="7" rx="1" fill="#051f3c"/><path d="M8 97h19" stroke="#42779d"/><circle cx="35" cy="97" r="1.6" fill="#4df5ce"/></g><path d="M49 26l26 -13v90l-26 13Z" fill="none" stroke="#3879a1"/></g>
+<g id="cell"><path d="M0 0l23 -12 42 21 -23 12Z" fill="#b1e8e6"/><path d="M0 0l42 21v45L0 45Z" fill="#1c9497"/><path d="M42 21L65 9v45L42 66Z" fill="#11647a"/><path d="M22 16l-10 11 8 4 -2 12 11 -13 -8 -4Z" fill="#bcfff0"/></g></defs>
+<path d="M5 158L260 30 505 152 249 282Z" fill="url(#mesh)"/>
+<path d="M45 163L214 248 461 125 296 43Z" fill="#dcebf3" stroke="#accada"/><path d="M45 163v9l169 85v-9Z" fill="#afccdf"/><path d="M214 248v9l247 -123v-9Z" fill="#8ab4d0"/>
+<g stroke-width="4" fill="none"><path d="M103 157L222 217 397 129M261 198L222 178" stroke="#fff" stroke-width="9"/><path d="M103 157L222 217 397 129M261 198L222 178" stroke="#1d779f"/><path class="flowline" d="M103 157L222 217 397 129M261 198L222 178" stroke="#59f9dd"/></g>
+<g stroke="#13517d" stroke-width="3" fill="none" stroke-linejoin="round"><path d="M76 168L97 68 108 26 119 68 140 168M91 168L108 80 125 168M82 139L130 111 94 84 119 66M134 139L86 111 122 84 97 66M76 168L134 139H82L140 168M55 82H161L120 66H96ZM67 52H149L113 38H103Z"/><path d="M55 82v14m106 -14v14M67 52v12m82 -12v12" stroke="#0eb19d" stroke-width="5"/></g>
+<use href="#server" x="286" y="21"/><use href="#server" x="244" y="42"/><use href="#server" x="202" y="63"/>
+<use href="#cell" x="385" y="114"/><use href="#cell" x="356" y="129"/><use href="#cell" x="327" y="144"/>
+<g font-family="Arial" font-size="13" font-weight="600" fill="#195078"><text x="47" y="213">Grid</text><text x="369" y="65">Compute</text><text x="364" y="232">Storage</text></g></svg></section>
+<div class="wrap sim"><div class="bench"><h2>Data centre flexibility</h2><div class="actions"><button id="reset">Reset</button><button id="export">Download plan ↓</button></div></div>
+<div class="work"><div class="inputs">
+<div><div class="flexline"><label for="flex">Pausable load</label><output id="flexVal" for="flex"></output></div><input type="range" id="flex" min="0" max="40" step="5" value="25"></div><div><div class="flexline"><label for="energy">Usable battery</label><output id="energyVal" for="energy"></output></div><input type="range" id="energy" min="0" max="100" step="5" value="40"></div><div><div class="flexline"><label for="head">Catch-up capacity</label><output id="headVal" for="head"></output></div><input type="range" id="head" min="5" max="30" step="5" value="15"></div><div><div class="flexline"><label for="end">Work deadline</label><output id="endVal" for="end"></output></div><input type="range" id="end" min="8" max="12" step="1" value="10"></div>
+<small>Illustrative site · 20 MW battery output limit. Backup reserves are excluded.</small></div>
+<div><div class="values" aria-live="polite"><div><small>All three scenarios</small><b id="rob"></b></div><div><small>Single call only</small><b id="one"></b></div><div><small>Offer reduction</small><b id="diff"></b></div></div>
+<div class="scenes" role="group" aria-label="Replay the robust offer"><button aria-pressed="false">08:00 only</button><button aria-pressed="false">08:00 + 11:00</button><button aria-pressed="true">08:00 + 13:00</button></div>
+<p>Hourly power balance (MW) · Select a bar to inspect that hour.</p>
+<div id="bars" class="bars" aria-label="Hourly power in MW"></div>
+<div class="legend"><span><i style="background:#50cfc5"></i>Grid supply</span><span><i style="background:#f7bd65"></i>Battery</span><span><i style="background:#9b93ef"></i>Paused work</span><span><i style="background:#6ebaff"></i>Catch-up load</span></div>
+<p class="read" id="read" aria-live="polite"></p></div></div>
+<p id="insight" class="insight"></p></div>
+<section class="wrap split explain"><div><div class="label">The Norwegian context</div><h2>Can the site keep its promise?</h2>
+<p>In October 2026, Statnett reported record interest in conditional grid connections. In November it announced a temporary pause on further grid capacity reservations for data centres.</p><br>
+<p>For an operator, the hard part is finding room to finish delayed jobs when a second request arrives. This experiment explores that trade-off under assumed conditions.</p><br>
+<a class="btn" href="/collaborate.html">Discuss a modelling project ↗</a></div>
+<div><details open><summary>How the optimizer handles uncertainty</summary>
+<p>We use multistage robust optimization. The model chooses the largest whole-MW reduction it can deliver in every call hour across three scenarios. At each hour it knows whether the grid has called, but cannot see future requests. Identical histories must lead to identical decisions.</p>
+<p>Dynamic programming finds the smallest worst-case battery requirement for each trial offer. A binary search finds the largest feasible offer. The single-call comparison assumes the operator knows that no second call will arrive.</p></details>
+<details><summary>What the chart measures</summary><p>Each bar represents one hour starting at the time shown. During a call, grid supply plus battery discharge plus paused load equals 100 MW. Purple shows work deferred, measured as equivalent power. Outside a call, blue shows extra grid power used to clear the queue. All deferred work must finish by the deadline.</p>
+<p>The first call runs from 08:00 to 10:00. A possible second call runs from 11:00 to 14:00 or 13:00 to 16:00. The site starts with an empty queue and the selected usable battery energy. Catch-up is limited by spare compute and grid capacity. No battery recharge is allowed during the study.</p></details>
+<details><summary>Limits and validation</summary><p>The site, call patterns and settings are synthetic. We checked 480 optimization results against a separate linear programming formulation. The model uses one-hour intervals and 1 MW steps, treats work as divisible and counts battery energy at the output. It omits cooling dynamics, job restart costs, individual deadlines, network constraints and equipment failures.</p><p>Actual grid agreements require a site-specific study. This illustration does not establish connection eligibility or predict Statnett’s dispatch.</p></details>
+<details><summary>Industry sources and research</summary>
+<a class="more" href="https://www.statnett.no/for-aktorer-i-kraftbransjen/nyhetsarkiv/rekordinteresse-for-tilknytning-med-vilkar.-nye-kriterier-innfores/">Statnett · Conditional connections, 15 October 2026 ↗</a><br>
+<a class="more" href="https://www.statnett.no/om-statnett/nyheter-og-pressemeldinger/nyhetsarkiv-2026/midlertidige-tiltak-for-fortsatt-forsvarlig-systemdrift">Statnett · Temporary measures, 9 November 2026 ↗</a><br>
+<a class="more" href="https://arxiv.org/abs/2611.22814">Ren et al. · Workload deadlines and usable battery energy, November 2026 preprint ↗</a>
+<p>The research motivates the question. CiMNor designed this simplified scenario independently.</p></details></div></section></main><script>
+(()=>{
+// Each bit represents one possible sequence of observed grid calls.
+function called(t,s){return t<2||(s===1&&t>=3&&t<6)||(s===2&&t>=5&&t<8)}
+function solve(flex,energy,head,end,root=7){
+ function policy(cut){
+  const memo=new Map(),actions=new Map();
+  function need(t,q,mask){
+   if(t===end)return q===0?0:Infinity;
+   const key=(t*512+q)*8+mask;
+   if(memo.has(key))return memo.get(key);
+   let on=0;
+   for(let s=0;s<3;s++)if((mask&(1<<s))&&called(t,s))on|=1<<s;
+   const off=mask^on;
+   let worst=off?need(t+1,Math.max(0,q-head),off):0;
+   if(on){
+    let best=Infinity;
+    for(let b=Math.max(0,cut-flex);b<=Math.min(20,cut);b++){
+     const v=b+need(t+1,q+cut-b,on);
+     if(v<best){best=v;actions.set(key,b)}
+    }
+    worst=Math.max(worst,best);
+   }
+   memo.set(key,worst);return worst;
+  }
+  const required=need(0,0,root);
+  function replay(s){
+   let mask=root,q=0,left=energy;
+   return Array.from({length:end},(_,t)=>{
+    const on=called(t,s),key=(t*512+q)*8+mask;
+    for(let i=0;i<3;i++)if(called(t,i)!==on)mask&=~(1<<i);
+    const battery=on?actions.get(key):0,delay=on?cut-battery:0,catchup=on?0:Math.min(q,head);
+    left-=battery;q+=delay-catchup;
+    return {hour:t+8,on,grid:on?100-cut:100+catchup,battery,delay,catchup,q,left};
+   });
+  }
+  return {cut,required,replay};
+ }
+ let l=0,h=flex+20;
+ while(l<h){const mid=Math.ceil((l+h)/2);if(policy(mid).required<=energy)l=mid;else h=mid-1}
+ return policy(l);
+}
+const $=id=>document.getElementById(id),inputs=[...document.querySelectorAll('.inputs input')],tabs=[...document.querySelectorAll('.scenes button')];
+let scenario=2,index=5,plan,rows,values;
+const time=t=>String(t).padStart(2,'0')+':00';
+function inspect(i){
+ index=i;
+ const r=rows[i];
+ document.querySelectorAll('.bar').forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ $('read').textContent=time(r.hour)+'–'+time(r.hour+1)+' · '+r.grid+' MW grid · '+r.battery+' MW battery · '+(r.on?r.delay+' MW paused':r.catchup+' MW catch-up')+' · End of hour: '+r.q+' MWh queued, '+r.left+' MWh battery left.';
+}
+function replay(){
+ tabs.forEach((b,i)=>b.setAttribute('aria-pressed',String(scenario===i)));
+ rows=plan.replay(scenario);
+ const graph=$('bars');graph.style.gridTemplateColumns='repeat('+rows.length+',1fr)';
+ graph.innerHTML=[0,50,100,130].map(x=>'<div class="tick" style="bottom:'+x/1.3+'%"><small>'+x+'</small></div>').join('');
+ rows.forEach((r,i)=>{
+  const b=document.createElement('button');b.className='bar';b.setAttribute('aria-label',time(r.hour)+' · '+r.grid+' MW grid supply');
+  b.innerHTML=[Math.min(100,r.grid),r.battery,r.delay,r.catchup].map((x,k)=>'<i style="height:'+x/1.3+'%;background:'+['#50cfc5','#f7bd65','#9b93ef','#6ebaff'][k]+'"></i>').join('')+'<span>'+time(r.hour).slice(0,2)+'</span>';
+  b.onclick=()=>inspect(i);b.onfocus=()=>inspect(i);graph.append(b)
+ });
+ inspect(index);
+}
+function run(){
+ values=inputs.map(x=>+x.value);
+ const [f,e,h,n]=values;
+ inputs.forEach((el,i)=>$(el.id+'Val').textContent=i===3?time(n+8):values[i]+(i===1?' MWh':' MW'));
+ plan=solve(...values);
+ const one=solve(...values,1).cut,gap=one-plan.cut;
+ $('rob').textContent=plan.cut+' MW';$('one').textContent=one+' MW';$('diff').textContent=gap+' MW';
+ $('insight').textContent=(gap?'Planning for a repeat call reduces the offer by '+gap+' MW. ':'The single-call offer also works across both repeat calls. ' )+'The site can limit grid draw to '+(100-plan.cut)+' MW during calls and clear its queue by '+time(n+8)+'. The most demanding scenario uses '+plan.required+' of '+e+' MWh of usable battery energy.';
+ replay()
+}
+inputs.forEach(el=>el.oninput=run);
+tabs.forEach((b,i)=>b.onclick=()=>{scenario=i;index=[0,3,5][i];replay()});
+$('reset').onclick=()=>{inputs.forEach(el=>el.value=el.defaultValue);scenario=2;index=5;run()};
+$('export').onclick=()=>{
+ const lines=['synthetic_scenario,pausable_MW,usable_MWh,catchup_limit_MW,deadline_hour,offer_MW,hour_start,grid_call,grid_MW,battery_MW,paused_MW,catchup_MW,queue_end_MWh,battery_end_MWh'];
+ for(let s=0;s<3;s++)for(const r of plan.replay(s))lines.push([['single','repeat_11','repeat_13'][s],...values.slice(0,3),values[3]+8,plan.cut,...Object.values(r)].join(','));
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([lines.join('\r\n')],{type:'text/csv'}));a.download='CiMNor-flexibility.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+};
+run()
+})();
+</script><footer><div class="wrap"><div class="row"><b>CiMNor™ · Ås, Norway</b><a href="mailto:contact@cimnor.org">contact@cimnor.org ↗</a></div><div class="links"><a href="/projects.html">Projects ↗</a><a href="/products.html">Software ↗</a><a href="/labs.html">Labs ↗</a><a href="/publications.html">Publications ↗</a><a href="/blog/">Blog ↗</a><a href="/updates.html">News ↗</a><a href="/people.html">People ↗</a><a href="/contact.html">Contact ↗</a></div><small>© 2026 CiMNor. Independent research initiative. CiMNor™ is an unregistered trademark.</small></div></footer></body></html>
