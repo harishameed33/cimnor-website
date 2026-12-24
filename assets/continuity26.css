@@ -1,3 +1,4 @@
+@import url("/assets/navigation.css");
 /* Shared navigation and page typography for publications, projects and articles. */
 body{--ink:#0a3154;--blue:#075da1;--line:#cedfe7;--muted:#415d71;--max:1180px;font-family:Arial,sans-serif}
 body>header,body>footer{font:17px/1.58 Arial,sans-serif;color:#0a3154}
