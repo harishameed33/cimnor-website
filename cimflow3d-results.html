@@ -5,8 +5,8 @@
 <p class="lead">We test CiMFlow3D against wind tunnel measurements and exact solutions in four areas. The page grows as more tests are finished, and it says what is still open.</p>
 <nav class="chips" aria-label="Areas"><a href="#wind-turbine">Wind turbine</a><a href="#buildings">Buildings</a><a href="#ventilation">Ventilation</a><a href="#floods">Floods</a></nav>
 </div>
-<figure><div class="ph-media"><img src="/assets/cimflow3d-turbine-swing.gif" data-still="/assets/cimflow3d-turbine-swing.jpg" width="1440" height="900" alt="Animation of wind speed behind a turbine standing still and behind one that sways, whose wake swings from side to side"><button type="button" class="motion-toggle" data-gif aria-label="Pause animation">❚❚</button></div>
-<figcaption>A floating wind turbine that sways by less than 1 % of its diameter makes its whole wake swing. Wind speed seen from above, computed with CiMFlow3D. One period of the motion, repeated.</figcaption></figure>
+<figure><div class="ph-media"><img src="/assets/cimflow3d-building-city.gif" data-still="/assets/cimflow3d-building-city.jpg" width="1440" height="900" alt="Animation of wind streaks around towers in a city block at night, coloured by wind speed"><button type="button" class="motion-toggle mid" data-gif aria-label="Pause animation">❚❚</button></div>
+<figcaption>Gusty wind in a city block, computed with CiMFlow3D. Near the ground the wind is fastest around the sides of the towers and slower behind them. An example with invented buildings, not compared with measurements.</figcaption></figure>
 </div></section>
 <section class="pj" id="wind-turbine" data-area>
 <div class="container">
@@ -19,6 +19,10 @@
 <figure class="res">
 <div class="res-pic"><img src="/assets/cimflow3d-turbine-sway.png" width="1440" height="900" loading="lazy" alt="Wake speed against motion frequency for a turbine moving side to side, computed and measured"></div>
 <figcaption><div class="res-top"><span class="st part">Partly agrees</span><button type="button" class="res-open" aria-label="Enlarge: Turbine moving side to side">Enlarge ⤢</button></div><h3>Turbine moving side to side</h3><p>CiMFlow3D finds the motion frequency that helps the wake recover most, near a Strouhal number of 0.4. All 15 values are within 0.09 of the measurement. At the fastest motion the benefit fades too early.</p><p class="src">Measured: Messmer et al. 2024, <a href="https://doi.org/10.1017/jfm.2024.175">J. Fluid Mech. 984, A66</a> (CC BY 4.0), values read from the published figures.</p></figcaption>
+</figure>
+<figure class="res">
+<div class="res-pic"><img src="/assets/cimflow3d-turbine-swing.jpg" data-film="/assets/cimflow3d-turbine-swing.gif" data-still="/assets/cimflow3d-turbine-swing.jpg" width="1440" height="900" loading="lazy" alt="Animation of wind speed behind a turbine standing still and behind one that sways, whose wake swings from side to side"><button type="button" class="motion-toggle" data-gif aria-label="Pause animation">❚❚</button></div>
+<figcaption><div class="res-top"><span class="st demo">Example</span><button type="button" class="res-open" aria-label="Enlarge: A swaying turbine swings its wake">Enlarge ⤢</button></div><h3>A swaying turbine swings its wake</h3><p>The turbine moves sideways by less than 1 % of its diameter, and its whole wake starts to swing. Wind speed seen from above. One period of the motion, repeated.</p><p class="src">Computed with CiMFlow3D, not a comparison.</p></figcaption>
 </figure>
 <figure class="res">
 <div class="res-pic"><img src="/assets/cimflow3d-turbine-3d.png" width="1440" height="900" loading="lazy" alt="Average wake behind a turbine in 3D, standing still and swaying, with planes across the wake"></div>
@@ -61,7 +65,7 @@
 <figcaption><div class="res-top"><span class="st ok">Passes</span><button type="button" class="res-open" aria-label="Enlarge: Tall, narrow box">Enlarge ⤢</button></div><h3>Tall, narrow box</h3><p>Turbulent air between a warm and a cold wall. The heat carried across is 2.9 % below the measurement, with a limit of 10 %. The temperature agrees closely, but the highest speed at the warm wall is 11 % too low.</p><p class="src">Measured: Betts &amp; Bokhari 2000, <a href="https://doi.org/10.1016/S0142-727X(00)00033-3">Int. J. Heat Fluid Flow 21, 675–683</a>, values from the ERCOFTAC database.</p></figcaption>
 </figure>
 <figure class="res">
-<div class="res-pic"><img src="/assets/cimflow3d-ventilation-room.gif" data-still="/assets/cimflow3d-ventilation-room.jpg" width="1440" height="900" loading="lazy" alt="Meeting room in 3D, turning slowly, with a cut that shows cool air sinking from the supply and warm air rising from a computer"><button type="button" class="motion-toggle" data-gif aria-label="Pause animation">❚❚</button></div>
+<div class="res-pic"><img src="/assets/cimflow3d-ventilation-room.jpg" data-film="/assets/cimflow3d-ventilation-room.gif" data-still="/assets/cimflow3d-ventilation-room.jpg" width="1440" height="900" loading="lazy" alt="Meeting room in 3D, turning slowly, with a cut that shows cool air sinking from the supply and warm air rising from a computer"><button type="button" class="motion-toggle" data-gif aria-label="Pause animation">❚❚</button></div>
 <figcaption><div class="res-top"><span class="st demo">Example</span><button type="button" class="res-open" aria-label="Enlarge: Fresh air in a meeting room">Enlarge ⤢</button></div><h3>Fresh air in a meeting room</h3><p>Cool air enters under the ceiling and sinks, while warm air rises from a computer on the table. The average temperature is 20.8 °C where people sit. Two people, one of them behind the cut, are drawn as simple blocks.</p><p class="src">Computed with CiMFlow3D on 5 cm cells, not a comparison.</p></figcaption>
 </figure></div><div class="todo"><p><span class="st wait">Still open</span> We are still working on this case.</p><ul><li><b>Room with a supply jet</b><span>the air jet under the ceiling, against measurements</span></li></ul></div>
 </div>
@@ -71,11 +75,11 @@
 <h2 class="pj-h">Floods</h2>
 <p>Dam breaks and rivers have cases with an exact answer, so any error is easy to see.</p><div class="res-grid">
 <figure class="res">
-<div class="res-pic"><img src="/assets/cimflow3d-flood-dam-break.gif" data-still="/assets/cimflow3d-flood-dam-break.jpg" width="1440" height="900" loading="lazy" alt="Animation of a dam break over dry and wet ground, CiMFlow3D on top of the exact solution"><button type="button" class="motion-toggle" data-gif aria-label="Pause animation">❚❚</button></div>
+<div class="res-pic"><img src="/assets/cimflow3d-flood-dam-break.jpg" data-film="/assets/cimflow3d-flood-dam-break.gif" data-still="/assets/cimflow3d-flood-dam-break.jpg" width="1440" height="900" loading="lazy" alt="Animation of a dam break over dry and wet ground, CiMFlow3D on top of the exact solution"><button type="button" class="motion-toggle" data-gif aria-label="Pause animation">❚❚</button></div>
 <figcaption><div class="res-top"><span class="st ok">Passes</span><button type="button" class="res-open" aria-label="Enlarge: A dam breaks">Enlarge ⤢</button></div><h3>A dam breaks</h3><p>Water rushes over dry ground, and over ground that is already wet. After 8 seconds the depth differs from the exact solution by 0.3 % on average in both cases. The limit we set beforehand was 2 %.</p><p class="src">Exact solution: Ritter 1892 (dry), Stoker 1957 (wet).</p></figcaption>
 </figure>
 <figure class="res">
-<div class="res-pic"><img src="/assets/cimflow3d-flood-swinging-water.gif" data-still="/assets/cimflow3d-flood-swinging-water.jpg" width="1440" height="900" loading="lazy" alt="Animation of water swinging round in a bowl, CiMFlow3D and the exact solution from above and in a cut"><button type="button" class="motion-toggle" data-gif aria-label="Pause animation">❚❚</button></div>
+<div class="res-pic"><img src="/assets/cimflow3d-flood-swinging-water.jpg" data-film="/assets/cimflow3d-flood-swinging-water.gif" data-still="/assets/cimflow3d-flood-swinging-water.jpg" width="1440" height="900" loading="lazy" alt="Animation of water swinging round in a bowl, CiMFlow3D and the exact solution from above and in a cut"><button type="button" class="motion-toggle" data-gif aria-label="Pause animation">❚❚</button></div>
 <figcaption><div class="res-top"><span class="st ok">Passes</span><button type="button" class="res-open" aria-label="Enlarge: Water swinging in a round bowl">Enlarge ⤢</button></div><h3>Water swinging in a round bowl</h3><p>A hard test for the moving edge between wet and dry. After three full turns the depth differs from the exact solution by 2.5 %, with a limit of 8 %. A thin film of water stays behind on the bowl.</p><p class="src">Exact solution: Thacker 1981.</p></figcaption>
 </figure>
 <figure class="res">
@@ -91,7 +95,7 @@
 <figcaption><div class="res-top"><span class="st ok">Passes</span><button type="button" class="res-open" aria-label="Enlarge: Even flow down a rough channel">Enlarge ⤢</button></div><h3>Even flow down a rough channel</h3><p>The depth of a steady river is within 0.02 % of the value from Manning's formula, with a limit of 2 %. The small rise at the left edge is where the water enters.</p><p class="src">Reference: Manning's formula for even flow.</p></figcaption>
 </figure>
 <figure class="res">
-<div class="res-pic"><img src="/assets/cimflow3d-flood-village.gif" data-still="/assets/cimflow3d-flood-village.jpg" width="1440" height="900" loading="lazy" alt="Animation of water from a broken dam flowing through a village, coloured by depth"><button type="button" class="motion-toggle" data-gif aria-label="Pause animation">❚❚</button></div>
+<div class="res-pic"><img src="/assets/cimflow3d-flood-village.jpg" data-film="/assets/cimflow3d-flood-village.gif" data-still="/assets/cimflow3d-flood-village.jpg" width="1440" height="900" loading="lazy" alt="Animation of water from a broken dam flowing through a village, coloured by depth"><button type="button" class="motion-toggle" data-gif aria-label="Pause animation">❚❚</button></div>
 <figcaption><div class="res-top"><span class="st demo">Example</span><button type="button" class="res-open" aria-label="Enlarge: A dam breaks above a village">Enlarge ⤢</button></div><h3>A dam breaks above a village</h3><p>The water spreads along the river and between the houses. The village and the valley are invented, and the grid has 1 m cells.</p><p class="src">Computed with CiMFlow3D, not a comparison.</p></figcaption>
 </figure></div>
 </div>

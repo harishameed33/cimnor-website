@@ -1,7 +1,16 @@
 /* Results gallery: pause button for the animations, and any picture can be enlarged. */
 (function () {
   document.querySelectorAll("[data-gif]").forEach(function (button) {
-    var img = button.parentElement.querySelector("img"), film = img.getAttribute("src"), moving = true;
+    var img = button.parentElement.querySelector("img"), film = img.dataset.film || img.getAttribute("src"), moving = true;
+    /* Films further down start as a still picture and load when they come near the screen. */
+    if (img.dataset.film) {
+      if (!window.IntersectionObserver) img.src = film;
+      else new IntersectionObserver(function (seen, watch) {
+        if (!seen.some(function (s) { return s.isIntersecting; })) return;
+        watch.disconnect();
+        if (moving) img.src = film;
+      }, { rootMargin: "300px" }).observe(img);
+    }
     button.addEventListener("click", function () {
       moving = !moving;
       img.src = moving ? film : img.dataset.still;
