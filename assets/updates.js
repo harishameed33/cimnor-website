@@ -1,5 +1,6 @@
 /* CiMNor updates: automatic blog, project and publication entries. Add only other announcements to CIMNOR_UPDATES. */
 window.CIMNOR_UPDATES = [
+  { date: "2026-12-24", type: "news", title: "CiMFlow3D results gallery", url: "/cimflow3d-results.html", image: "/assets/cimflow3d-turbine-swing.jpg", note: "How CiMFlow3D compares with wind tunnel measurements and exact solutions for wind turbines, buildings, ventilation and floods." },
   { date: "2026-12-23", type: "news", title: "Introducing CiMFlow3D", url: "/cimflow3d.html", image: "/assets/cimflow3d-wake.jpg", note: "Our 3D simulation tool for the wakes of fixed and floating wind turbines, with its own app. In development." },
   { date: "2026-12-22", type: "news", title: "Try CiMFlow in your browser", url: "/products.html#cimflow", image: "/assets/cimflow-wake.jpg", note: "Our open-source 2D flow solver now has a live online demo, with the code on GitHub." },
   { date: "2026-12-18", archiveOnly: true, type: "news", title: "Five new engineering guides on AI and CFD", url: "/blog/", image: "/blog/wake.svg", note: "AI agents in CFD, neural-operator surrogates, reinforcement-learning flow control, machine-tuned turbulence constants and PINN time normalisation." },
