@@ -64,3 +64,8 @@
 .ph figcaption a{text-decoration:underline}
 .ai-valve .big{display:block;font:800 clamp(34px,4vw,52px)/1.15 Arial,sans-serif;letter-spacing:-1.5px;color:var(--blue)}
 .pj .ai-valve figure img{background:#0b2034}
+
+/* Computational mechanics page */
+.wing-angles{display:flex;align-items:center;gap:8px}
+.wing-angles button{background:transparent;border:1px solid #4b708a;border-radius:99px;color:#eaf3f9;font:700 15px Arial,sans-serif;padding:8px 16px;min-height:40px;cursor:pointer}
+.wing-angles button[aria-pressed=true]{background:#20a5a0;border-color:#20a5a0;color:#06202b}

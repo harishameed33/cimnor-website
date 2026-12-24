@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="1440" height="880" font-family="Arial,sans-serif" role="img"><title>Wind speeds at which the bent wing flutters, computed and measured</title><rect width="720" height="440" fill="#0b2034"/>
+<path d="M70.0 356.0H696.0" stroke="#1f3d55"/><text x="60.0" y="362.0" fill="#a9c3d4" font-size="17" text-anchor="end">1°</text>
+<path d="M70.0 261.3H696.0" stroke="#1f3d55"/><text x="60.0" y="267.3" fill="#a9c3d4" font-size="17" text-anchor="end">3°</text>
+<path d="M70.0 166.7H696.0" stroke="#1f3d55"/><text x="60.0" y="172.7" fill="#a9c3d4" font-size="17" text-anchor="end">5°</text>
+<path d="M70.0 72.0H696.0" stroke="#1f3d55"/><text x="60.0" y="78.0" fill="#a9c3d4" font-size="17" text-anchor="end">7°</text>
+<text x="70.0" y="384.0" fill="#a9c3d4" font-size="17" text-anchor="middle">30</text>
+<text x="190.4" y="384.0" fill="#a9c3d4" font-size="17" text-anchor="middle">40</text>
+<text x="310.8" y="384.0" fill="#a9c3d4" font-size="17" text-anchor="middle">50</text>
+<text x="431.2" y="384.0" fill="#a9c3d4" font-size="17" text-anchor="middle">60</text>
+<text x="551.5" y="384.0" fill="#a9c3d4" font-size="17" text-anchor="middle">70</text>
+<text x="671.9" y="384.0" fill="#a9c3d4" font-size="17" text-anchor="middle">80</text>
+<text x="383.0" y="412.0" fill="#c8dae6" font-size="18" text-anchor="middle">Wind speed (m/s)</text>
+<text x="16.0" y="34.0" fill="#c8dae6" font-size="18" text-anchor="start">Angle to the wind: more angle, more bending</text>
+<path d="M472.1 356.0 L453.5 348.7 L435.8 341.4 L418.8 334.2 L402.8 326.9 L387.8 319.6 L373.9 312.3 L361.1 305.0 L349.0 297.7 L337.6 290.5 L326.9 283.2 L316.9 275.9 L307.5 268.6 L298.7 261.3 L290.6 254.1 L283.1 246.8 L276.0 239.5 L269.3 232.2 L262.7 224.9 L256.2 217.6 L249.7 210.4 L243.1 203.1 L236.7 195.8 L230.3 188.5 L224.3 181.2 L218.5 173.9 L213.3 166.7 L208.4 159.4 L203.9 152.1 L199.7 144.8 L195.6 137.5 L191.6 130.3 L187.6 123.0 L183.5 115.7 L179.5 108.4 L175.6 101.1 L171.7 93.8 L167.8 86.6 L164.0 79.3 L160.3 72.0 L191.6 72.0 L194.9 79.3 L198.5 86.6 L202.4 93.8 L206.6 101.1 L211.0 108.4 L215.7 115.7 L220.6 123.0 L225.9 130.3 L231.6 137.5 L237.7 144.8 L243.9 152.1 L250.3 159.4 L256.6 166.7 L262.8 173.9 L269.1 181.2 L275.4 188.5 L281.9 195.8 L288.8 203.1 L296.1 210.4 L303.9 217.6 L312.3 224.9 L321.2 232.2 L330.7 239.5 L340.5 246.8 L350.8 254.1 L361.3 261.3 L372.2 268.6 L383.3 275.9 L394.9 283.2 L407.2 290.5 L420.3 297.7 L434.5 305.0 L449.9 312.3 L466.8 319.6 L485.3 326.9 L505.2 334.2 L526.4 341.4 L548.7 348.7 L572.0 356.0Z" fill="#20a5a0" fill-opacity=".55" stroke="#7ee0d8" stroke-width="2"/>
+<path d="M640.6 72.0V356.0" stroke="#c8dae6" stroke-width="2.5" stroke-dasharray="7 7"/>
+<text x="628.6" y="113.3" fill="#eaf3f9" font-size="18" text-anchor="end">Ignoring the bending:</text><text x="628.6" y="136.3" fill="#eaf3f9" font-size="18" text-anchor="end" font-weight="700">77 m/s</text>
+<path d="M298.7 261.3H371.0M298.7 251.3v20M371.0 251.3v20" stroke="#ff9e52" stroke-width="5" fill="none"/>
+<path d="M226.5 166.7H286.7M226.5 156.7v20M286.7 156.7v20" stroke="#ff9e52" stroke-width="5" fill="none"/>
+<path d="M166.3 62.0v20" stroke="#ff9e52" stroke-width="5"/>
+<text x="397.4" y="267.3" fill="#ffb67c" font-size="18" text-anchor="start" font-weight="700">Wind tunnel</text>
+<text x="106.1" y="313.4" fill="#7ee0d8" font-size="18" text-anchor="start" font-weight="700">Our calculation:</text><text x="106.1" y="336.4" fill="#7ee0d8" font-size="18" text-anchor="start" font-weight="700">flutter zone</text><path d="M262.6 315.8L385.4 311.0" stroke="#7ee0d8" stroke-width="1.5"/>
+</svg>
