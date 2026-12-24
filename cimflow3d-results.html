@@ -19,6 +19,10 @@
 <figure class="res">
 <div class="res-pic"><img src="/assets/cimflow3d-turbine-sway.png" width="1440" height="900" loading="lazy" alt="Wake speed against motion frequency for a turbine moving side to side, computed and measured"></div>
 <figcaption><div class="res-top"><span class="st part">Partly agrees</span><button type="button" class="res-open" aria-label="Enlarge: Turbine moving side to side">Enlarge ⤢</button></div><h3>Turbine moving side to side</h3><p>CiMFlow3D finds the motion frequency that helps the wake recover most, near a Strouhal number of 0.4. All 15 values are within 0.09 of the measurement. At the fastest motion the benefit fades too early.</p><p class="src">Measured: Messmer et al. 2024, <a href="https://doi.org/10.1017/jfm.2024.175">J. Fluid Mech. 984, A66</a> (CC BY 4.0), values read from the published figures.</p></figcaption>
+</figure>
+<figure class="res">
+<div class="res-pic"><img src="/assets/cimflow3d-turbine-3d.png" width="1440" height="900" loading="lazy" alt="Average wake behind a turbine in 3D, standing still and swaying, with planes across the wake"></div>
+<figcaption><div class="res-top"><span class="st demo">Example</span><button type="button" class="res-open" aria-label="Enlarge: The wake in 3D">Enlarge ⤢</button></div><h3>The wake in 3D</h3><p>The average wake behind the turbine, standing still in front and moving side to side behind it. Slow air is blue. The moving turbine leaves a wider wake that recovers sooner.</p><p class="src">Computed with CiMFlow3D, not a comparison.</p></figcaption>
 </figure></div>
 </div>
 </section>
@@ -33,6 +37,10 @@
 <figure class="res">
 <div class="res-pic"><img src="/assets/cimflow3d-building-slab.png" width="1440" height="900" loading="lazy" alt="Computed against measured wind speed at 224 points around a wide slab, and two profiles behind it"></div>
 <figcaption><div class="res-top"><span class="st ok">Passes</span><button type="button" class="res-open" aria-label="Enlarge: Wind around a wide slab">Enlarge ⤢</button></div><h3>Wind around a wide slab</h3><p>This test passes only just: 69 % of the 224 points are close to the measurement, with a limit of 66 %. The wind is too fast above the roof and too slow behind the slab.</p><p class="src">Measured: Architectural Institute of Japan, case B, <a href="https://doi.org/10.5281/zenodo.15401456">wind tunnel data</a> (CC BY 4.0).</p></figcaption>
+</figure>
+<figure class="res">
+<div class="res-pic"><img src="/assets/cimflow3d-building-3d.png" width="1440" height="900" loading="lazy" alt="Average wind around a tower and a wide slab in 3D, with the pressure on their walls"></div>
+<figcaption><div class="res-top"><span class="st demo">Example</span><button type="button" class="res-open" aria-label="Enlarge: Tower and slab in 3D">Enlarge ⤢</button></div><h3>Tower and slab in 3D</h3><p>The average wind near the ground and behind the buildings, with the pressure on the walls. The pressure has not been compared with measurements.</p><p class="src">Computed with CiMFlow3D, not a comparison.</p></figcaption>
 </figure>
 <figure class="res">
 <div class="res-pic"><img src="/assets/cimflow3d-building-tower-map.png" width="1440" height="900" loading="lazy" alt="Map of average wind speed around a tower, from the side"></div>
@@ -69,6 +77,14 @@
 <figure class="res">
 <div class="res-pic"><img src="/assets/cimflow3d-flood-swinging-water.gif" data-still="/assets/cimflow3d-flood-swinging-water.jpg" width="1440" height="900" loading="lazy" alt="Animation of water swinging round in a bowl, CiMFlow3D and the exact solution from above and in a cut"><button type="button" class="motion-toggle" data-gif aria-label="Pause animation">❚❚</button></div>
 <figcaption><div class="res-top"><span class="st ok">Passes</span><button type="button" class="res-open" aria-label="Enlarge: Water swinging in a round bowl">Enlarge ⤢</button></div><h3>Water swinging in a round bowl</h3><p>A hard test for the moving edge between wet and dry. After three full turns the depth differs from the exact solution by 2.5 %, with a limit of 8 %. A thin film of water stays behind on the bowl.</p><p class="src">Exact solution: Thacker 1981.</p></figcaption>
+</figure>
+<figure class="res">
+<div class="res-pic"><img src="/assets/cimflow3d-flood-dam-break-3d.png" width="1440" height="900" loading="lazy" alt="Two dam breaks in 3D at three moments, over dry ground and over shallow water"></div>
+<figcaption><div class="res-top"><span class="st demo">Example</span><button type="button" class="res-open" aria-label="Enlarge: The dam breaks in 3D">Enlarge ⤢</button></div><h3>The dam breaks in 3D</h3><p>The same two dam breaks at the start, after 4 and after 8 seconds. Heights are drawn 14 times larger, and the width is chosen for the picture, because the water is the same all the way across.</p><p class="src">Computed with CiMFlow3D, not a comparison.</p></figcaption>
+</figure>
+<figure class="res">
+<div class="res-pic"><img src="/assets/cimflow3d-flood-bowl-3d.png" width="1440" height="900" loading="lazy" alt="Water in a round bowl in 3D at three moments, coloured by depth"></div>
+<figcaption><div class="res-top"><span class="st demo">Example</span><button type="button" class="res-open" aria-label="Enlarge: The swinging water in 3D">Enlarge ⤢</button></div><h3>The swinging water in 3D</h3><p>The same water in its bowl at three moments of one turn. Heights are drawn 4 times larger.</p><p class="src">Computed with CiMFlow3D, not a comparison.</p></figcaption>
 </figure>
 <figure class="res">
 <div class="res-pic"><img src="/assets/cimflow3d-flood-channel.png" width="1440" height="900" loading="lazy" alt="Water depth along a channel, CiMFlow3D and Manning's formula"></div>
