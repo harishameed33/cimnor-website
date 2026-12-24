@@ -8,7 +8,7 @@ const b=document.querySelector('[data-menu]');const n=document.querySelector('[d
   const mobile = matchMedia('(max-width:980px)');
   const groups = {
     Capabilities: [
-      ['AI and machine learning','/capabilities.html#ai'],
+      ['AI and machine learning','/ai-machine-learning.html'],
       ['Digitalization and automation','/capabilities.html#automation'],
       ['Computational mechanics','/capabilities.html#mechanics'],
       ['Data management','/capabilities.html#data'],
