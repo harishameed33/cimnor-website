@@ -10,7 +10,7 @@ const b=document.querySelector('[data-menu]');const n=document.querySelector('[d
     Capabilities: [
       ['AI and machine learning','/ai-machine-learning.html'],
       ['Digitalization and automation','/capabilities.html#automation'],
-      ['Computational mechanics','/capabilities.html#mechanics'],
+      ['Computational mechanics','/computational-mechanics.html'],
       ['Data management','/capabilities.html#data'],
       ['Modelling and optimization','/capabilities.html#modelling'],
       ['Research software','/capabilities.html#software']

@@ -73,6 +73,10 @@ PAGES = {
         "AI and Machine Learning: Live Examples | CiMNor",
         "Move a slider and watch a neural network draw a flow, and see how a model finds a worn valve from one pressure signal. Two AI examples from CiMNor.",
     ),
+    "computational-mechanics.html": (
+        "Computational Mechanics: Flutter of Flexible Wings | CiMNor",
+        "Turn up the wind and see when a very flexible wing starts to shake. A live CiMNor calculation, compared with published wind tunnel measurements.",
+    ),
     "publications.html": (
         "Publications | CiMNor",
         "Peer-reviewed publications, manuscripts and open research outputs from CiMNor "
