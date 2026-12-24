@@ -64,6 +64,11 @@ PAGES = {
         "CiMFlow3D simulates the 3D wakes of fixed and floating wind turbines on one "
         "graphics card, with a browser app to set up, run and explore each case.",
     ),
+    "cimflow3d-results.html": (
+        "CiMFlow3D Results: Comparisons with Measurements | CiMNor",
+        "See how CiMFlow3D compares with wind tunnel measurements and exact solutions "
+        "for wind turbine wakes, buildings, room air flow and floods.",
+    ),
     "publications.html": (
         "Publications | CiMNor",
         "Peer-reviewed publications, manuscripts and open research outputs from CiMNor "
@@ -90,6 +95,7 @@ PAGES = {
 SHARE_IMAGES = {
     "products.html": (SITE + "/assets/cimflow-share.png", "CiMFlow: open-source 2D flow solver in Python"),
     "cimflow3d.html": (SITE + "/assets/cimflow3d-share.jpg", "CiMFlow3D: wake of a wind turbine in motion"),
+    "cimflow3d-results.html": (SITE + "/assets/cimflow3d-share.jpg", "CiMFlow3D: wake of a wind turbine in motion"),
 }
 CIMFLOW_CODE = {
     "@type": "SoftwareSourceCode",

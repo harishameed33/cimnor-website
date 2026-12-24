@@ -1,0 +1,29 @@
+/* CiMFlow3D results gallery */
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips a{border:1px solid #4b708a;border-radius:99px;padding:10px 18px;font-weight:700;font-size:15px;color:#eaf3f9}
+.chips a:hover{background:#20a5a0;border-color:#20a5a0;color:#06202b}
+.pj[data-area]{scroll-margin-top:10px}
+.res-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 32px;margin-top:34px;align-items:start}
+.pj .res.wide{grid-column:1/-1;max-width:880px}
+.res-pic{position:relative;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#0b2034}
+.pj .res-pic img,.res-pic video{display:block;width:100%;height:auto;border:0;border-radius:0;cursor:zoom-in}
+.res-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px}
+.res-open{border:0;background:none;color:var(--blue);font:700 14px/1 Arial,sans-serif;padding:10px 0;cursor:pointer}
+.res-open:focus-visible,.res-box button:focus-visible{outline:3px solid #20a5a0;outline-offset:2px}
+.pj .res h3{font:750 21px/1.3 'Manrope',sans-serif;letter-spacing:-.5px;margin:4px 0 8px;color:var(--ink)}
+.pj .res figcaption p{margin:0 0 8px;font-size:16px;line-height:1.6;color:#43566b}
+.pj .res .src{font-size:13.5px;color:var(--muted)}
+.res .src a{text-decoration:underline}
+.st{display:inline-block;font:700 13px/1.4 Arial,sans-serif;padding:4px 11px;border-radius:99px}
+.st.ok{background:#d9f1e4;color:#0f5a36}.st.part{background:#fdeec9;color:#6d4a00}.st.no{background:#fbdcd5;color:#8a2412}.st.demo{background:#e3edf5;color:#234e70}.st.wait{background:#e3edf5;color:#234e70;margin-right:6px}
+.todo{margin-top:26px}
+.todo ul{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.todo li{border-top:3px solid #a9cbd9;padding:14px 0 0;color:#43566b;line-height:1.5}
+.todo b{display:block;color:var(--ink)}
+.res-box{border:0;padding:0;background:#0b2034;color:#eaf3f9;border-radius:8px;width:min(1400px,96vw);max-width:none;max-height:96vh}
+.res-box::backdrop{background:#06131fd9}
+.res-box img,.res-box video{display:block;width:100%;height:auto;max-height:84vh;object-fit:contain}
+.res-box p{margin:0;padding:14px 20px;font-weight:700}
+.res-box button{position:absolute;right:12px;bottom:8px;z-index:1;width:38px;height:38px;border-radius:50%;border:1px solid #4b708a;background:#123d6e;color:#fff;font-size:17px;cursor:pointer}
+@media(max-width:760px){.res-grid{grid-template-columns:minmax(0,1fr)}}
+.res-pic .motion-toggle,.ph-media .motion-toggle{top:auto;bottom:10px;right:10px}
