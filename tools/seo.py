@@ -68,6 +68,10 @@ PAGES = {
         "Floating Platform Motion in Waves: Live Simulation | CiMNor",
         "Set the waves and watch a moored floating platform move in 3D. A live CiMNor calculation in your browser, compared with published OC4 data.",
     ),
+    "gallery.html": (
+        "Gallery: Films of Our Simulations | CiMNor",
+        "Watch CiMNor simulations as films: floating wind turbines, wind in a city, floods, room air, floating bodies and wings, each with a link to the details.",
+    ),
     "cimflow3d-results.html": (
         "CiMFlow3D Results: Comparisons with Measurements | CiMNor",
         "See how CiMFlow3D compares with wind tunnel measurements and exact solutions "
@@ -105,6 +109,7 @@ PAGES = {
 
 # Fixed pages with their own share image instead of the CiMNor one.
 SHARE_IMAGES = {
+    "gallery.html": (SITE + "/assets/cimflow3d-share.jpg", "CiMFlow3D: wake of a wind turbine in motion"),
     "products.html": (SITE + "/assets/cimflow-share.png", "CiMFlow: open-source 2D flow solver in Python"),
     "floating-platform.html": (SITE + "/assets/floating-platform-share.jpg", "A cube with the CiMNor logo floating in waves, held by chains"),
     "cimflow3d.html": (SITE + "/assets/cimflow3d-share.jpg", "CiMFlow3D: wake of a wind turbine in motion"),

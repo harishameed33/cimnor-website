@@ -1,0 +1,24 @@
+/* Film gallery (/gallery.html) */
+.films{background:#0b2034;color:#eaf3f9;padding:52px 0 76px}
+.films h1{color:#fff;margin:0 0 10px;font-size:clamp(38px,4.3vw,58px);letter-spacing:-.045em;line-height:1.08}
+.films-lead{margin:0 0 34px;font-size:18px;color:#c8dae6}
+.film-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 28px}
+.film{position:relative;min-width:0}
+.film-pic{position:relative;overflow:hidden;border:1px solid #23435c;border-radius:6px;background:#0b2034}
+.film video{display:block;width:100%;height:auto}
+.film h2{font:700 20px/1.35 Arial,sans-serif;letter-spacing:-.3px;margin:14px 0 4px}
+.film h2 a{color:#fff;text-decoration:none}
+.film p{display:flex;justify-content:space-between;gap:16px;margin:0;font-size:15px;line-height:1.5;color:#9fbdd0}
+.film p b{color:#7ee0d8;white-space:nowrap}
+.film:hover h2 a,.film:hover p b{text-decoration:underline}
+.film:hover .film-pic{border-color:#7ee0d8}
+/* With the script running, the whole card is the link and the small button pauses the film. */
+.films-on .film h2 a::after{content:"";position:absolute;inset:0;border-radius:6px}
+.film h2 a:focus-visible{outline:3px solid #7ee0d8;outline-offset:3px}
+.films-on .film h2 a:focus-visible{outline:0}
+.films-on .film h2 a:focus-visible::after{outline:3px solid #7ee0d8;outline-offset:4px}
+.film-toggle{position:absolute;z-index:1;top:50%;right:8px;margin-top:-22px;width:44px;height:44px;border-radius:50%;border:1px solid #4b708a;background:#0b2034cc;color:#eaf3f9;font-size:12px;cursor:pointer;opacity:.75}
+.film-toggle:hover,.film-toggle:focus-visible{opacity:1}
+.film-toggle:focus-visible{outline:3px solid #7ee0d8;outline-offset:2px}
+.film-toggle.paused{right:50%;margin:-32px -32px 0 0;width:64px;height:64px;font-size:20px;opacity:1}
+@media(max-width:760px){.films{padding:32px 0 52px}.films-lead{margin-bottom:24px;font-size:17px}.film-grid{grid-template-columns:minmax(0,1fr);gap:34px}}

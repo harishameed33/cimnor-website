@@ -29,6 +29,14 @@ const b=document.querySelector('[data-menu]');const n=document.querySelector('[d
   };
   const collaborate = links.querySelector('a[href="/collaborate.html"]');
   if (collaborate) collaborate.textContent = 'Collaborate';
+  if (!links.querySelector('a[href="/gallery.html"]')) {
+    const gallery = document.createElement('a');
+    gallery.href = '/gallery.html';
+    gallery.textContent = 'Gallery';
+    gallery.className = 'cn-link';
+    if (location.pathname === '/gallery.html') gallery.setAttribute('aria-current','page');
+    links.insertBefore(gallery,collaborate);
+  }
   const menuLabel = menu.textContent;
   let active;
   function expand(group) {
