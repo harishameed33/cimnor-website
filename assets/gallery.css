@@ -28,3 +28,8 @@
 @media(max-width:760px){.res-grid{grid-template-columns:minmax(0,1fr)}}
 .res-pic .motion-toggle,.ph-media .motion-toggle{top:auto;bottom:10px;right:10px}
 .ph-media .motion-toggle.mid{right:auto;left:47%}
+.pj .res-film{margin:34px 0 0;max-width:1040px}
+.res-film .res-pic video{cursor:auto;height:auto;aspect-ratio:16/9}
+.pj .res-film h3{font:750 21px/1.3 'Manrope',sans-serif;letter-spacing:-.5px;margin:10px 0 8px;color:var(--ink)}
+.pj .res-film figcaption p{margin:0 0 8px;font-size:16px;line-height:1.6;color:#43566b}
+.pj .res-film .src{font-size:13.5px;color:var(--muted)}
