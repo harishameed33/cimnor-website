@@ -81,7 +81,7 @@ This is the website repository, not a general distribution repository for resear
 
 **© 2026 CiMNor. All rights reserved for original CiMNor materials, unless otherwise indicated.**
 
-CiMNor™ is an unregistered trademark used by an independent research initiative based in Norway.
+CiMNor™ is an independent research initiative based in Norway.
 
 Original website content, research descriptions, articles, illustrations, logos, branding and source code are protected by applicable copyright and other intellectual property rights. Third-party content and published research remain subject to their respective rights holders' terms and any applicable licences.
 

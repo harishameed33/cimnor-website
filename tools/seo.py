@@ -69,8 +69,8 @@ PAGES = {
         "Set the waves and watch a moored floating platform move in 3D. A live CiMNor calculation in your browser, compared with published OC4 data.",
     ),
     "gallery.html": (
-        "Gallery: Films of Our Simulations | CiMNor",
-        "Watch CiMNor simulations as films: floating wind turbines, wind in a city, floods, room air, floating bodies and wings, each with a link to the details.",
+        "Gallery: Simulation Renderings | CiMNor",
+        "Watch CiMNor simulation renderings: floating wind turbines, wind in a city, floods, room air, floating bodies and wings, each with a link to the details.",
     ),
     "cimflow3d-results.html": (
         "CiMFlow3D Results: Comparisons with Measurements | CiMNor",
