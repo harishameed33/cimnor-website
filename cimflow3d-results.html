@@ -2,7 +2,7 @@
 <section class="ph"><div class="container ph-inner"><div>
 <span class="tag">CiMFlow3D results</span>
 <h1>See how it compares</h1>
-<p class="lead">We test CiMFlow3D against wind tunnel measurements and exact solutions in four areas. The page grows as more tests are finished, and it says what is still open.</p>
+<p class="lead">We test CiMFlow3D against wind tunnel measurements, exact solutions and published results in four areas. The page grows as more tests are finished, and it says what is still open.</p>
 <nav class="chips" aria-label="Areas"><a href="#wind-turbine">Wind turbine</a><a href="#buildings">Buildings</a><a href="#ventilation">Ventilation</a><a href="#floods">Floods</a></nav>
 </div>
 <figure><div class="ph-media"><img src="/assets/cimflow3d-building-city.gif" data-still="/assets/cimflow3d-building-city.jpg" width="1440" height="900" alt="Animation of wind streaks around towers in a city block at night, coloured by wind speed"><button type="button" class="motion-toggle mid" data-gif aria-label="Pause animation">❚❚</button></div>
@@ -11,7 +11,7 @@
 <section class="pj" id="wind-turbine" data-area>
 <div class="container">
 <h2 class="pj-h">Wind turbine</h2>
-<p>How fast does the wind recover behind a floating wind turbine? We compare with wind tunnel measurements of a model turbine, held fixed and in motion. We set no pass limits for these cases beforehand, so we show how close they come. Two things are not right yet: the computed power is about a third too high, and the effect of fast back-and-forth motion on the wake is not captured.</p>
+<p>How fast does the wind recover behind a floating wind turbine? We compare with wind tunnel measurements of a model turbine, held fixed and in motion. We set no pass limits for these cases beforehand, so we show how close they come. Two things are not right yet: the computed power is about a third too high, and the effect of fast back-and-forth motion on the wake is not captured. We also compare a full-size reference turbine, the <a href="#nrel-5mw">NREL 5 MW</a>, with three other codes.</p>
 <figure id="rolling-turbine" class="res-film">
 <div class="res-pic"><video src="/assets/cimflow3d-turbine-roll.mp4" poster="/assets/cimflow3d-turbine-roll.jpg" width="1280" height="720" autoplay muted loop playsinline controls preload="metadata" aria-label="Film of a floating wind turbine rolling from side to side at sea, with its computed wake swinging behind it"></video></div>
 <figcaption><div class="res-top"><span class="st demo">Example</span></div><h3>A floating turbine that rolls</h3><p>The turbine rolls 5° to each side. Its rotor moves about 8.5 m sideways, and the wake four rotor diameters behind it swings about 32 m. Blue air is slow, orange air is fast.</p><p class="src">Wake computed with CiMFlow3D at wind tunnel size and shown for a 126 m rotor. Not compared with measurements. The roll is prescribed, the sea and platform are drawn, and the tower is left out of the air flow.</p></figcaption>
@@ -32,6 +32,14 @@
 <figure class="res">
 <div class="res-pic"><img src="/assets/cimflow3d-turbine-3d.png" width="1440" height="900" loading="lazy" alt="Average wake behind a turbine in 3D, standing still and swaying, with planes across the wake"></div>
 <figcaption><div class="res-top"><span class="st demo">Example</span><button type="button" class="res-open" aria-label="Enlarge: The wake in 3D">Enlarge ⤢</button></div><h3>The wake in 3D</h3><p>The average wake behind the turbine, standing still in front and moving side to side behind it. Slow air is blue. The moving turbine leaves a wider wake that recovers sooner.</p><p class="src">Computed with CiMFlow3D, not a comparison.</p></figcaption>
+</figure>
+<figure id="nrel-5mw" class="res">
+<div class="res-pic"><img src="/assets/cimflow3d-nrel5mw-comparison.png" width="1440" height="900" loading="lazy" alt="Power and thrust coefficient of the NREL 5 MW turbine against cell size, CiMFlow3D, three published codes and blade element theory"></div>
+<figcaption><div class="res-top"><span class="st ok">Agrees with other codes</span><button type="button" class="res-open" aria-label="Enlarge: NREL 5 MW turbine">Enlarge ⤢</button></div><h3>NREL 5 MW turbine</h3><p>A widely used reference turbine with a 126 m rotor, in steady 8 m/s wind. With 2.63 m cells CiMFlow3D gives a power coefficient of 0.574 and a thrust coefficient of 0.845. Three published codes give 0.572 to 0.575 and 0.842 to 0.844. All four are above blade element theory, which gives 0.490 and 0.792, and come closer to it with finer cells.</p><p class="src">Reference: simulations by Liu et al. 2022, <a href="https://arxiv.org/abs/2201.09368">arXiv 2201.09368</a>, not measurements. Rotor blades only, without tower and nacelle. Blade data: <a href="https://github.com/OpenFAST/r-test">OpenFAST</a>.</p></figcaption>
+</figure>
+<figure class="res">
+<div class="res-pic"><img src="/assets/cimflow3d-nrel5mw-sections.png" width="1440" height="900" loading="lazy" alt="Wind speed behind the NREL 5 MW turbine, from the side and in planes 1, 2 and 3 rotor diameters behind it"></div>
+<figcaption><div class="res-top"><span class="st demo">Example</span><button type="button" class="res-open" aria-label="Enlarge: Wake of the NREL 5 MW turbine">Enlarge ⤢</button></div><h3>Wake of the NREL 5 MW turbine</h3><p>Wind speed in the same simulation, from the side and in planes 1, 2 and 3 rotor diameters behind the rotor. The black line and the dashed circles show the rotor. The incoming wind is perfectly smooth, so the wake stays straight for longer than in real wind.</p><p class="src">Computed with CiMFlow3D, not a comparison.</p></figcaption>
 </figure></div>
 </div>
 </section>
