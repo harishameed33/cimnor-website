@@ -9,6 +9,8 @@
 #shapes h1 em{color:#5fd0dc;display:block}
 #shapes .label{color:#7fdbe2}
 #shapes .lead{color:#c9dcea}
+#shapes .offer{color:#dcebf4;font-size:clamp(21px,1.9vw,27px);line-height:1.3;letter-spacing:-.02em;max-width:24em;margin-bottom:12px}
+#shapes .offer b{color:#fff;display:block;text-wrap:balance}
 #shapes .buttons{margin-top:28px}
 #shapes .btn{background:#fff;color:#073a67}
 #shapes .btn:hover{background:#c9f3f3}
@@ -51,6 +53,7 @@
 @media(max-width:750px){
   #shapes .wrap{display:flex;flex-direction:column;padding:26px 0 20px;min-height:0;gap:0}
   #shapes h1{font-size:clamp(28px,8.8vw,52px);margin:12px 0 10px}
+  #shapes .offer{font-size:clamp(16px,4.7vw,26px);margin-bottom:8px}
   #shapes .lead{font-size:16px;line-height:1.5}
   #shapes .buttons{margin-top:16px;display:flex;gap:4px 14px}
   .shape-space{height:clamp(270px,76vw,420px);margin:4px -5.5%}
