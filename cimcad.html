@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><meta name="viewport" content="width=device-width,initial-scale=1"><!-- seo --><title>CiMCAD: Wind Turbine Blade and Floater Design in 3D | CiMNor</title><meta name="description" content="Free demo: design a wind turbine blade, floater or mechanical part in your browser. Move sliders, see it in 3D, save STEP, STL and drawings."><link rel="canonical" href="https://cimnor.org/cimcad.html"><link rel="alternate" type="application/rss+xml" title="CiMNor blog" href="https://cimnor.org/feed.xml"><meta property="og:site_name" content="CiMNor"><meta property="og:type" content="website"><meta property="og:title" content="CiMCAD: Wind Turbine Blade and Floater Design in 3D | CiMNor"><meta property="og:description" content="Free demo: design a wind turbine blade, floater or mechanical part in your browser. Move sliders, see it in 3D, save STEP, STL and drawings."><meta property="og:url" content="https://cimnor.org/cimcad.html"><meta property="og:image" content="https://cimnor.org/assets/cimcad-share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CiMCAD: a wind turbine on a floater, designed with sliders"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://cimnor.org/cimcad.html","url":"https://cimnor.org/cimcad.html","name":"CiMCAD: Wind Turbine Blade and Floater Design in 3D | CiMNor","description":"Free demo: design a wind turbine blade, floater or mechanical part in your browser. Move sliders, see it in 3D, save STEP, STL and drawings.","isPartOf":{"@id":"https://cimnor.org/#website"},"about":{"@id":"https://cimnor.org/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cimnor.org/"},{"@type":"ListItem","position":2,"name":"CiMCAD: design a wind turbine blade, a floater or a part","item":"https://cimnor.org/cimcad.html"}]}]}</script><!-- /seo --><meta name="color-scheme" content="light">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap"><link rel="stylesheet" href="/assets/cimcad/app.css"></head><body>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap"><link rel="stylesheet" href="/assets/cimcad/app.css"><style>#watch{display:block;width:100%;min-height:44px;margin:0 0 14px;border:0;border-radius:8px;background:#dbe8f1;color:#0a2f55;font-weight:600}#clip{border:0;border-radius:12px;padding:0;background:#0a2f55;color:#fff;max-width:calc(100vw - 24px);overflow:hidden}#clip::backdrop{background:#0a1c30d9}#clip video{display:block;width:auto;height:min(calc(100vh - 100px),calc((100vw - 24px)*1.25));height:min(calc(100dvh - 100px),calc((100vw - 24px)*1.25));aspect-ratio:4/5;max-width:100%}#clip button{display:block;width:100%;min-height:48px;border:0;background:none;color:#fff;font-weight:600}</style></head><body>
 <header><a class="brand" href="/" aria-label="CiMNor home"><svg viewBox="0 0 110 64" aria-hidden="true"><g fill="#7fc0ea"><rect x="4" y="39" width="5" height="5"/><rect x="15" y="30" width="7" height="7"/><rect x="25" y="39" width="6" height="6"/><rect x="33" y="26" width="7" height="7"/></g><path d="M33 37 50 28 70 10 79 19 90 2 106 19 110 24 91 14 83 20 90 9 78 25 70 21 64 30 60 27 48 38Z" fill="#fff"/><path d="M23 47Q45 58 69 43T109 41M24 50Q51 61 75 48T109 46M25 53Q54 63 80 52T109 50" fill="none" stroke="#7fc0ea" stroke-width="1.6"/></svg><span><b>CiMCAD</b><small>Demo by CiMNor</small></span></a>
 <nav role="tablist" aria-label="What to design"><button type="button" role="tab" id="tab-blade" data-mode="blade">Blade</button><button type="button" role="tab" id="tab-floater" data-mode="floater">Floater</button><button type="button" role="tab" id="tab-part" data-mode="part">Parts</button></nav></header>
 <main><h1 class="vh">CiMCAD: design a wind turbine blade, a floater or a part</h1>
@@ -10,11 +10,24 @@
 <div id="tools"><button type="button" id="t-extra" aria-pressed="false">Whole rotor</button><button type="button" id="t-fit">Fit</button></div>
 <div id="mark">CiMNor <b>CiMCAD</b></div><div id="busy" role="status" hidden></div></section>
 <section id="facts" aria-label="Key numbers"></section>
-<section id="panel">
+<section id="panel"><button type="button" id="watch">Watch how it works, 30 seconds</button>
 <div id="err" role="alert" hidden></div>
 <div id="controls"></div>
 <div id="checks"></div>
 <div id="save"><h2>Save</h2><div class="row" id="files"></div><p id="saved" role="status"></p></div>
 <p class="fine">CiMCAD is a demo, not a final product.</p><p class="fine" id="limits"></p><p class="fine">Built with <a href="https://github.com/sgenoud/replicad">replicad</a> (MIT), <a href="https://dev.opencascade.org/">Open CASCADE Technology</a> (LGPL 2.1) and <a href="https://threejs.org/">three.js</a> (MIT). <a href="/assets/cimcad/LICENCES.txt">Licences</a></p><p class="fine">First version. Tell us what is missing: <a href="mailto:contact@cimnor.org?subject=CiMCAD">contact@cimnor.org</a></p><noscript>CiMCAD needs JavaScript.</noscript>
 </section></main>
-<script type="module" src="/assets/cimcad/app.js"></script></body></html>
+<script type="module" src="/assets/cimcad/app.js"></script><dialog id="clip" aria-label="CiMCAD clip"><video src="/assets/cimcad-clip.mp4" poster="/assets/cimcad-clip.jpg" width="1080" height="1350" muted playsinline controls preload="none" aria-label="A wind turbine blade and a floater are designed with sliders in CiMCAD, then saved as a drawing and a STEP file"></video><button type="button">Close</button></dialog>
+<script>
+(() => {
+  const box = document.getElementById("clip"), film = box.querySelector("video");
+  const open = () => { if (box.open) return; box.showModal(); film.currentTime = 0; film.play().catch(() => {}); };
+  const fromLink = () => { if (location.hash === "#clip") open(); };
+  document.getElementById("watch").onclick = open;
+  box.querySelector("button").onclick = () => box.close();
+  box.onclick = (e) => { if (e.target === box) box.close(); };
+  box.onclose = () => { film.pause(); if (location.hash === "#clip") history.replaceState(null, "", location.pathname); };
+  addEventListener("hashchange", fromLink);
+  fromLink();
+})();
+</script></body></html>
