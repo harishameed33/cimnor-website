@@ -68,6 +68,10 @@ PAGES = {
         "Floating Platform Motion in Waves: Live Simulation | CiMNor",
         "Set the waves and watch a moored floating platform move in 3D. A live CiMNor calculation in your browser, compared with published OC4 data.",
     ),
+    "turbine-structure.html": (
+        "Wind Turbine Bending and Stress in 3D: NREL 5 MW | CiMNor",
+        "Turn a 3D wind turbine and see how far its blades and tower bend. Displacement and stress of the NREL 5 MW from CiMStruct, compared with published results.",
+    ),
     "gallery.html": (
         "Gallery: Simulation Renderings | CiMNor",
         "Watch CiMNor simulation renderings: floating wind turbines, wind in a city, floods, room air, floating bodies and wings, each with a link to the details.",
@@ -112,6 +116,7 @@ SHARE_IMAGES = {
     "gallery.html": (SITE + "/assets/cimflow3d-share.jpg", "CiMFlow3D: wake of a wind turbine in motion"),
     "products.html": (SITE + "/assets/cimflow-share.png", "CiMFlow: open-source 2D flow solver in Python"),
     "floating-platform.html": (SITE + "/assets/floating-platform-share.jpg", "A cube with the CiMNor logo floating in waves, held by chains"),
+    "turbine-structure.html": (SITE + "/assets/turbine-structure-share.jpg", "Wind turbine coloured by displacement and by stress"),
     "cimflow3d.html": (SITE + "/assets/cimflow3d-share.jpg", "CiMFlow3D: wake of a wind turbine in motion"),
     "cimflow3d-results.html": (SITE + "/assets/cimflow3d-share.jpg", "CiMFlow3D: wake of a wind turbine in motion"),
 }
