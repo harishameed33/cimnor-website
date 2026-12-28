@@ -72,6 +72,10 @@ PAGES = {
         "Wind Turbine Bending and Stress in 3D: NREL 5 MW | CiMNor",
         "Turn a 3D wind turbine and see how far its blades and tower bend. Displacement and stress of the NREL 5 MW from CiMStruct, compared with published results.",
     ),
+    "cimcad.html": (
+        "CiMCAD: Wind Turbine Blade and Floater Design in 3D | CiMNor",
+        "Free demo: design a wind turbine blade, floater or mechanical part in your browser. Move sliders, see it in 3D, save STEP, STL and drawings.",
+    ),
     "gallery.html": (
         "Gallery: Simulation Renderings | CiMNor",
         "Watch CiMNor simulation renderings: floating wind turbines, wind in a city, floods, room air, floating bodies and wings, each with a link to the details.",
@@ -113,6 +117,7 @@ PAGES = {
 
 # Fixed pages with their own share image instead of the CiMNor one.
 SHARE_IMAGES = {
+    "cimcad.html": (SITE + "/assets/cimcad-share.jpg", "CiMCAD: a wind turbine on a floater, designed with sliders"),
     "gallery.html": (SITE + "/assets/cimflow3d-share.jpg", "CiMFlow3D: wake of a wind turbine in motion"),
     "products.html": (SITE + "/assets/cimflow-share.png", "CiMFlow: open-source 2D flow solver in Python"),
     "floating-platform.html": (SITE + "/assets/floating-platform-share.jpg", "A cube with the CiMNor logo floating in waves, held by chains"),
