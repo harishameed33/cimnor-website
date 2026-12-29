@@ -72,6 +72,10 @@ PAGES = {
         "Shared Mooring Line Break: Live Farm Simulation | CiMNor",
         "Cut a mooring line in a floating wind farm and watch ten turbines react in 3D. Live CiMFlow3D simulation, compared with published NREL numbers.",
     ),
+    "street-heat.html": (
+        "Street Heat Simulation: Trees, Shade and Wind in 3D | CiMNor",
+        "Add trees, shade, grass or water to a hot city street in 3D and see how much cooler it feels. Live CiMFlow3D demo, compared with measurements.",
+    ),
     "turbine-structure.html": (
         "Wind Turbine Bending and Stress in 3D: NREL 5 MW | CiMNor",
         "Turn a 3D wind turbine and see how far its blades and tower bend. Displacement and stress of the NREL 5 MW from CiMStruct, compared with published results.",
@@ -126,6 +130,7 @@ SHARE_IMAGES = {
     "products.html": (SITE + "/assets/cimflow-share.png", "CiMFlow: open-source 2D flow solver in Python"),
     "floating-platform.html": (SITE + "/assets/floating-platform-share.jpg", "A cube with the CiMNor logo floating in waves, held by chains"),
     "shared-mooring.html": (SITE + "/assets/shared-mooring-share.jpg", "Floating wind turbines tied together by mooring lines, one of them drifting after a line break"),
+    "street-heat.html": (SITE + "/assets/street-heat-share.jpg", "3D model of a city street with buildings and trees, coloured by surface temperature"),
     "turbine-structure.html": (SITE + "/assets/turbine-structure-share.jpg", "Wind turbine coloured by displacement and by stress"),
     "cimflow3d.html": (SITE + "/assets/cimflow3d-share.jpg", "CiMFlow3D: wake of a wind turbine in motion"),
     "cimflow3d-results.html": (SITE + "/assets/cimflow3d-share.jpg", "CiMFlow3D: wake of a wind turbine in motion"),
