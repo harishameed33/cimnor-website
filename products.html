@@ -1,132 +1,69 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><!-- seo --><title>Products: CiMFlow, an Open-Source 2D Flow Solver in Python | CiMNor</title><meta name="description" content="CiMFlow is a free Python CFD solver for 2D incompressible flow, with a live browser demo and built-in benchmarks. Code on GitHub, preprint on Zenodo."><link rel="canonical" href="https://cimnor.org/products.html"><link rel="alternate" type="application/rss+xml" title="CiMNor blog" href="https://cimnor.org/feed.xml"><meta property="og:site_name" content="CiMNor"><meta property="og:type" content="website"><meta property="og:title" content="Products: CiMFlow, an Open-Source 2D Flow Solver in Python | CiMNor"><meta property="og:description" content="CiMFlow is a free Python CFD solver for 2D incompressible flow, with a live browser demo and built-in benchmarks. Code on GitHub, preprint on Zenodo."><meta property="og:url" content="https://cimnor.org/products.html"><meta property="og:image" content="https://cimnor.org/assets/cimflow-share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CiMFlow: open-source 2D flow solver in Python"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://cimnor.org/products.html","url":"https://cimnor.org/products.html","name":"Products: CiMFlow, an Open-Source 2D Flow Solver in Python | CiMNor","description":"CiMFlow is a free Python CFD solver for 2D incompressible flow, with a live browser demo and built-in benchmarks. Code on GitHub, preprint on Zenodo.","isPartOf":{"@id":"https://cimnor.org/#website"},"about":{"@id":"https://cimnor.org/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cimnor.org/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://cimnor.org/products.html"}]},{"@type":"SoftwareSourceCode","@id":"https://cimnor.org/products.html#cimflow","name":"CiMFlow","description":"CiMFlow is a free Python CFD solver for 2D incompressible flow, with a live browser demo and built-in benchmarks. Code on GitHub, preprint on Zenodo.","url":"https://cimnor.org/products.html#cimflow","codeRepository":"https://github.com/harishameed33/cimflow","programmingLanguage":"Python","version":"0.4.0","license":"https://opensource.org/license/mit","author":{"@id":"https://cimnor.org/people.html#haris"},"publisher":{"@id":"https://cimnor.org/#organization"},"citation":"https://doi.org/10.5281/zenodo.25520988"}]}</script><!-- /seo --><meta name="theme-color" content="#ffffff"><meta name="color-scheme" content="light"><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="stylesheet" href="/assets/style.css?v=lab26"><link rel="stylesheet" href="/assets/products.css"><link rel="stylesheet" href="/assets/continuity26.css"></head><body><a class="skip" href="#main">Skip to main content</a><header><nav class="wrap"><a class="brand" href="/" aria-label="CiMNor home"><svg class="brandmark" viewBox="0 0 110 64" aria-hidden="true"><rect x="4" y="39" width="5" height="5" fill="#286f9f"/><rect x="15" y="30" width="7" height="7" fill="#286f9f"/><rect x="25" y="39" width="6" height="6" fill="#286f9f"/><rect x="33" y="26" width="7" height="7" fill="#286f9f"/><path d="M33 37 50 28 70 10 79 19 90 2 106 19 110 24 91 14 83 20 90 9 78 25 70 21 64 30 60 27 48 38Z" fill="#0a477c"/><path d="M23 47Q45 58 69 43T109 41M24 50Q51 61 75 48T109 46M25 53Q54 63 80 52T109 50" fill="none" stroke="#2677af" stroke-width="1.4"/><path d="M35 53Q48 43 56 34M47 57Q60 41 70 33M61 57Q74 40 83 33M75 54Q88 40 95 36M87 50Q99 43 108 42" stroke="#2677af" stroke-width="1" fill="none"/><path d="M106 41H110M106 46H110M106 50H110" stroke="#0a477c" stroke-width="1.6"/><circle cx="109" cy="41" r="1.7" fill="white" stroke="#0a477c"/><circle cx="109" cy="46" r="1.7" fill="#0a477c"/></svg><span>CiMNor<sup>™</sup></span></a><button class="menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',this.parentNode.classList.toggle('open'))">Menu ☰</button><div class="links"><a href="/capabilities.html" class="" >Capabilities</a><a href="/industries.html" class="" >Industries</a><a href="/research.html" class="" >Research</a><a href="/about.html" class="" >About</a><a href="/collaborate.html" class="btn" >Collaborate ↗</a></div></nav></header><main id="main"><div class="page">
-<div class="pagehead"><div class="container"><p class="eyebrow">Software</p><h1>Products</h1><p class="intro">Four products from CiMNor: <a class="textlink" href="#cimflow">CiMFlow</a> for 2D flow, open source and ready to use, <a class="textlink" href="#cimflow3d">CiMFlow3D</a> for 3D flow, in development, <a class="textlink" href="#cimstruct">CiMStruct</a> for bending and stress, in development, and <a class="textlink" href="#cimcad">CiMCAD</a> for 3D design, a demo. You can also try our <a class="textlink" href="#floating-platform">floating platform tool</a>, <a class="textlink" href="#shared-mooring">mooring line simulation</a> and <a class="textlink" href="#street-heat">street heat simulation</a>.</p></div></div>
-<section class="ph" id="cimflow"><div class="container ph-inner">
-<div>
-<span class="tag">Open source · Version 0.4.0</span>
-<h2>CiMFlow</h2>
-<p class="lead">A compact Python solver for two-dimensional incompressible flow. Try it in your browser with nothing to install, or run it on your own computer.</p>
-<div class="actions"><a class="btn primary" href="https://cimflow-v1.streamlit.app/">Try the live demo <span aria-hidden="true">↗</span></a><a class="btn secondary" href="https://github.com/harishameed33/cimflow">Code on GitHub <span aria-hidden="true">↗</span></a><a class="btn secondary" href="https://doi.org/10.5281/zenodo.25520988">Read the preprint <span aria-hidden="true">↗</span></a></div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><!-- seo --><title>Products: Flow, Structure and 3D Design Software | CiMNor</title><meta name="description" content="Software from CiMNor: CiMFlow3D for wind, water and air, open-source CiMFlow, CiMCAD for 3D design in your browser, and CiMStruct for bending and stress."><link rel="canonical" href="https://cimnor.org/products.html"><link rel="alternate" type="application/rss+xml" title="CiMNor blog" href="https://cimnor.org/feed.xml"><meta property="og:site_name" content="CiMNor"><meta property="og:type" content="website"><meta property="og:title" content="Products: Flow, Structure and 3D Design Software | CiMNor"><meta property="og:description" content="Software from CiMNor: CiMFlow3D for wind, water and air, open-source CiMFlow, CiMCAD for 3D design in your browser, and CiMStruct for bending and stress."><meta property="og:url" content="https://cimnor.org/products.html"><meta property="og:image" content="https://cimnor.org/assets/cimnor-share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CiMNor: Computational Intelligence, Mechanics and Modelling"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://cimnor.org/products.html","url":"https://cimnor.org/products.html","name":"Products: Flow, Structure and 3D Design Software | CiMNor","description":"Software from CiMNor: CiMFlow3D for wind, water and air, open-source CiMFlow, CiMCAD for 3D design in your browser, and CiMStruct for bending and stress.","isPartOf":{"@id":"https://cimnor.org/#website"},"about":{"@id":"https://cimnor.org/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cimnor.org/"},{"@type":"ListItem","position":2,"name":"Software for flow, structures and design","item":"https://cimnor.org/products.html"}]}]}</script><!-- /seo --><meta name="theme-color" content="#ffffff"><meta name="color-scheme" content="light"><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="stylesheet" href="/assets/style.css?v=lab26"><link rel="stylesheet" href="/assets/products.css"><link rel="stylesheet" href="/assets/continuity26.css"><link rel="stylesheet" href="/assets/products-page.css?v=7a5c376"></head><body><a class="skip" href="#main">Skip to main content</a><header><nav class="wrap"><a class="brand" href="/" aria-label="CiMNor home"><svg class="brandmark" viewBox="0 0 110 64" aria-hidden="true"><rect x="4" y="39" width="5" height="5" fill="#286f9f"/><rect x="15" y="30" width="7" height="7" fill="#286f9f"/><rect x="25" y="39" width="6" height="6" fill="#286f9f"/><rect x="33" y="26" width="7" height="7" fill="#286f9f"/><path d="M33 37 50 28 70 10 79 19 90 2 106 19 110 24 91 14 83 20 90 9 78 25 70 21 64 30 60 27 48 38Z" fill="#0a477c"/><path d="M23 47Q45 58 69 43T109 41M24 50Q51 61 75 48T109 46M25 53Q54 63 80 52T109 50" fill="none" stroke="#2677af" stroke-width="1.4"/><path d="M35 53Q48 43 56 34M47 57Q60 41 70 33M61 57Q74 40 83 33M75 54Q88 40 95 36M87 50Q99 43 108 42" stroke="#2677af" stroke-width="1" fill="none"/><path d="M106 41H110M106 46H110M106 50H110" stroke="#0a477c" stroke-width="1.6"/><circle cx="109" cy="41" r="1.7" fill="white" stroke="#0a477c"/><circle cx="109" cy="46" r="1.7" fill="#0a477c"/></svg><span>CiMNor<sup>™</sup></span></a><button class="menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',this.parentNode.classList.toggle('open'))">Menu ☰</button><div class="links"><a href="/capabilities.html" class="" >Capabilities</a><a href="/industries.html" class="" >Industries</a><a href="/research.html" class="" >Research</a><a href="/about.html" class="" >About</a><a href="/collaborate.html" class="btn" >Collaborate ↗</a></div></nav></header><main id="main"><div class="page pp">
+<section class="pp-hero"><div class="container"><div>
+<p class="eyebrow">Products</p>
+<h1>Software for flow, structures <em>and design</em></h1>
+<p class="lead">Four products made by CiMNor. Two of them are free to try in your browser today.</p>
+<div class="actions"><a class="btn primary" href="/cimcad.html">Open CiMCAD <span aria-hidden="true">→</span></a><a class="btn secondary" href="https://cimflow-v1.streamlit.app/">Try CiMFlow <span aria-hidden="true">↗</span></a></div>
 </div>
-<figure>
-<div class="ph-media"><video autoplay muted loop playsinline poster="/assets/cimflow-wake.jpg" width="1400" height="600" aria-label="Animation of vortices shedding alternately from the top and bottom of a square cylinder"><source src="/assets/cimflow-wake.mp4" type="video/mp4"></video></div>
-<button type="button" class="motion-toggle" style="bottom:auto;top:14px" data-pause hidden>❚❚</button>
-<figcaption>Vortex shedding behind a square cylinder at Re = 100, computed with CiMFlow. Colour shows vorticity: blue turns clockwise, orange counter-clockwise.</figcaption>
-</figure>
-</div></section>
+<div class="pp-tiles" data-clips="product pictures">
+<a class="pp-tile" href="#cimflow3d"><video src="/assets/tile-cimflow3d.mp4" poster="/assets/tile-cimflow3d.jpg" width="520" height="390" muted loop playsinline preload="none" aria-hidden="true"></video><span><b>CiMFlow3D</b>Air and water in 3D</span></a>
+<a class="pp-tile" href="#cimflow"><video src="/assets/tile-cimflow.mp4" poster="/assets/tile-cimflow.jpg" width="640" height="480" muted loop playsinline preload="none" aria-hidden="true"></video><span><b>CiMFlow</b>2D flow, open source</span></a>
+<a class="pp-tile" href="#cimcad"><video src="/assets/tile-cimcad.mp4" poster="/assets/tile-cimcad.jpg" width="640" height="480" muted loop playsinline preload="none" aria-hidden="true"></video><span><b>CiMCAD</b>3D design with sliders</span></a>
+<a class="pp-tile" href="#cimstruct"><video src="/assets/tile-cimstruct.mp4" poster="/assets/tile-cimstruct.jpg" width="640" height="480" muted loop playsinline preload="none" aria-hidden="true"></video><span><b>CiMStruct</b>Bending and stress</span></a>
+</div></div></section>
 
-<section class="pj"><div class="container">
-<h3 class="pj-h">What it does</h3>
-<p>CiMFlow computes laminar flow past a square or rectangle, either fixed or moving up and down, and flow in closed boxes such as the lid-driven cavity. It returns drag and lift over time together with the full velocity, pressure and vorticity fields.</p>
-<div class="grid3">
-<div class="tile"><h4>Small enough to read</h4><p>The solver is plain Python and needs only NumPy, SciPy, Numba and threadpoolctl. There is no mesh generator to install and nothing to compile by hand.</p></div>
-<div class="tile"><h4>Fine cells where they matter</h4><p>A stretched grid keeps small cells around the body and lets them grow further out. The Re = 100 benchmark needs 96,000 cells instead of 604,800 on a uniform grid.</p></div>
-<div class="tile"><h4>Built to be scripted</h4><p>Step, stop, save and restart a simulation from Python, or start a new case from an existing flow. That makes parameter studies and coupling with other code simple.</p></div>
-</div>
-</div></section>
+<section class="pp-item pp-dark" id="cimflow3d"><div class="container"><div class="pp-row">
+<div><p class="pp-state dev">In development</p><h2>CiMFlow3D</h2>
+<p class="pp-claim">See how wind, water and air move in three dimensions.</p>
+<p class="pp-text">Set up a case, run it on one graphics card and explore the result, all from an app in your browser. No input files to write and no mesh to build by hand.</p>
+<div class="actions"><a class="btn primary" href="/cimflow3d.html">Discover CiMFlow3D <span aria-hidden="true">→</span></a><a class="btn secondary" href="/cimflow3d-results.html">See the results <span aria-hidden="true">→</span></a></div></div>
+<figure class="pp-film" data-clips="CiMFlow3D simulation">
+<div class="pp-tabs" role="group" aria-label="Choose a simulation" hidden><button type="button" data-film="cimflow3d-flood-village" data-alt="Water from a broken dam spreads through a village" aria-pressed="true">Floods</button><button type="button" data-film="cimflow3d-building-city" data-alt="Wind streaks move between the buildings of a city block" aria-pressed="false">Buildings</button><button type="button" data-film="cimflow3d-ventilation-room" data-alt="Fresh air enters a meeting room and warm air rises" aria-pressed="false">Room air</button><button type="button" data-film="cimflow3d-turbine-roll" data-alt="A floating wind turbine rolls and its wake swings behind it" aria-pressed="false">Wind turbines</button></div>
+<div class="pp-frame"><video src="/assets/cimflow3d-flood-village.mp4" poster="/assets/cimflow3d-flood-village.jpg" width="1280" height="800" muted loop playsinline preload="none" aria-label="Water from a broken dam spreads through a village"></video></div>
+<div class="pp-foot"><figcaption><span>Water depth after a dam break above a village. <a href="/cimflow3d-results.html#village-flood">See the details</a></span><span hidden>Gusty wind in a city block with invented buildings. <a href="/cimflow3d-results.html#buildings">See the details</a></span><span hidden>Air temperature in a ventilated meeting room. <a href="/cimflow3d-results.html#ventilation">See the details</a></span><span hidden>Wake of a floating wind turbine that rolls from side to side. <a href="/cimflow3d-results.html#rolling-turbine">See the details</a></span></figcaption></div></figure>
+</div><dl class="pp-nums"><div><dt>41 million</dt><dd>cells in a typical wind turbine case</dd></div><div><dt>20 to 35 min</dt><dd>to compute it, depending on the simulated time</dd></div><div><dt>1 graphics card</dt><dd>in a workstation, not a computer cluster</dd></div></dl></div></section>
 
-<section class="pj alt"><div class="container pj-split">
-<div>
-<h3 class="pj-h">CiMFlow Studio</h3>
-<p>Studio is the browser app that comes with the solver. Choose the body, Reynolds number and grid, watch the forces while the case runs, then look at contours, animations and the lift spectrum.</p>
-<p>The online demo has ready-made results and runs small cases on a free shared server. For larger grids and parameter sweeps, run Studio on your own computer.</p>
-<div class="pj-links"><a class="textlink" href="https://cimflow-v1.streamlit.app/">Open the live demo ↗</a></div>
-</div>
-<figure><img src="/assets/cimflow-studio.jpg" width="1920" height="1515" loading="lazy" alt="CiMFlow Studio results page showing vorticity contours behind a square cylinder"><figcaption>The results page in CiMFlow Studio.</figcaption></figure>
-</div></section>
+<section class="pp-item" id="cimflow"><div class="container"><div class="pp-row flip">
+<div><p class="pp-state">Open source, version 0.4.0</p><h2>CiMFlow</h2>
+<p class="pp-claim">A flow solver small enough to read, and free to use.</p>
+<p class="pp-text">Compute two-dimensional flow past a square or rectangle, or inside a closed box. Start in your browser, then run it from Python on your own computer.</p>
+<div class="actions"><a class="btn primary" href="https://cimflow-v1.streamlit.app/">Try the live demo <span aria-hidden="true">↗</span></a><a class="btn secondary" href="/cimflow.html">Learn more <span aria-hidden="true">→</span></a><a class="btn secondary" href="https://github.com/harishameed33/cimflow">Code <span aria-hidden="true">↗</span></a></div></div>
+<figure class="pp-film" data-clips="CiMFlow simulation"><div class="pp-frame"><video src="/assets/cimflow-wake.mp4" poster="/assets/cimflow-wake.jpg" width="1400" height="600" muted loop playsinline preload="none" aria-label="Vortices shed alternately from the top and bottom of a square cylinder"></video></div>
+<div class="pp-foot"><figcaption>Flow behind a square at Re = 100. Blue turns clockwise, orange counter-clockwise.</figcaption></div></figure>
+</div><dl class="pp-nums"><div><dt>MIT licence</dt><dd>free to use, change and share</dd></div><div><dt>3 benchmarks</dt><dd>included, so you can check the solver yourself</dd></div><div><dt>Pure Python</dt><dd>nothing to compile by hand</dd></div></dl></div></section>
 
-<section class="pj" id="validation"><div class="container">
-<h3 class="pj-h">Checked against published data</h3>
-<p>The benchmarks ship with the code, so you can run every one of these checks yourself.</p>
-<div class="pj-table"><table>
-<caption>CiMFlow 0.4.0 with default settings</caption>
-<thead><tr><th scope="col">Benchmark</th><th scope="col">Compared with</th><th scope="col">Result</th></tr></thead>
-<tbody>
-<tr><th scope="row">Taylor–Green vortex</th><td>Exact solution</td><td>Velocity error 3.4 × 10⁻⁶ on 128 × 128 cells</td></tr>
-<tr><th scope="row">Lid-driven cavity, Re 100, 400 and 1000</th><td>Ghia, Ghia and Shin (1982)</td><td>Centreline velocities within 0.009 of the lid speed on 128 × 128 cells</td></tr>
-<tr><th scope="row">Fixed square cylinder, Re 100</th><td>Sohankar, Norberg and Davidson (1998)</td><td>Strouhal number 0.148 and drag coefficient 1.47, within 1.5% of the published range</td></tr>
-</tbody></table></div>
-<figure><img src="/assets/cimflow-cavity.png" width="1600" height="832" loading="lazy" alt="Two plots of cavity centreline velocity at Reynolds numbers 100, 400 and 1000. The CiMFlow curves pass through the published points."><figcaption>Lid-driven cavity: CiMFlow (lines) and the data of Ghia et al. (symbols). The crossed-out point does not follow its neighbours in the published table and is left out of the comparison.</figcaption></figure>
-<div class="note"><b>Know the limits.</b> CiMFlow solves two-dimensional laminar flow, and bodies are rectangles aligned with the grid. Moving bodies, and the square cylinder at other Reynolds numbers, have not been validated yet.</div>
-</div></section>
+<section class="pp-item tint" id="cimcad"><div class="container"><div class="pp-row">
+<div><p class="pp-state">Free demo, runs in your browser</p><h2>CiMCAD</h2>
+<p class="pp-claim">Move a slider and watch your design change in 3D.</p>
+<p class="pp-text">Shape a gear, a flange, a wind turbine blade or a floating platform. The key numbers update as you go, and you can save the result for your own CAD program or 3D printer.</p>
+<div class="actions"><a class="btn primary" href="/cimcad.html">Open CiMCAD <span aria-hidden="true">→</span></a><a class="btn secondary" href="/cimcad.html#clip">Watch the clip <span aria-hidden="true">→</span></a></div></div>
+<figure class="pp-film" data-clips="CiMCAD in use"><div class="pp-frame"><video src="/assets/cimcad-tools.mp4" poster="/assets/cimcad-tools.jpg" width="1280" height="800" muted loop playsinline preload="none" aria-label="A gear, a pipe flange, a floating platform and a wind turbine blade change shape as sliders move in CiMCAD"></video></div>
+<div class="pp-foot"><figcaption>Recorded in CiMCAD. It is a demo, not a final product.</figcaption></div></figure>
+</div><dl class="pp-nums"><div><dt>3 workspaces</dt><dd>blade, floater and mechanical parts</dd></div><div><dt>STEP, STL, PDF</dt><dd>models and drawings you can save</dd></div><div><dt>No install</dt><dd>and no account needed</dd></div></dl></div></section>
 
-<section class="pj alt" id="start"><div class="container pj-split">
-<div>
-<h3 class="pj-h">Run it on your computer</h3>
-<p>You need Python 3.9 or newer. The first run takes a little longer while Numba compiles the solver.</p>
-<div class="pj-links"><a class="textlink" href="https://github.com/harishameed33/cimflow#readme">Full instructions ↗</a><a class="textlink" href="https://github.com/harishameed33/cimflow/issues">Report a problem ↗</a></div>
-</div>
-<div>
-<pre tabindex="0" aria-label="Commands to install CiMFlow and start Studio"><code>git clone https://github.com/harishameed33/cimflow
-cd cimflow
-pip install -e .
-pip install -r studio_app/requirements.txt
-streamlit run studio_app/app.py</code></pre>
-<pre tabindex="0" aria-label="Python example"><code>from cimflow import Simulation, Domain, Square
+<section class="pp-item" id="cimstruct"><div class="container"><div class="pp-row flip">
+<div><p class="pp-state dev">In development</p><h2>CiMStruct</h2>
+<p class="pp-claim">Find out how far a structure bends, and where the stress is highest.</p>
+<p class="pp-text">Our structural solver for blades and towers under wind load. The first case is the NREL 5 MW wind turbine, which you can turn and explore in 3D.</p>
+<div class="actions"><a class="btn primary" href="/turbine-structure.html">Open the 3D turbine <span aria-hidden="true">→</span></a><a class="btn secondary" href="/turbine-structure.html#comparison">See the comparison <span aria-hidden="true">→</span></a></div></div>
+<figure class="pp-film" data-clips="CiMStruct result"><div class="pp-frame"><video src="/assets/cimstruct-turbine.mp4" poster="/assets/cimstruct-turbine.jpg" width="1280" height="800" muted loop playsinline preload="none" aria-label="A wind turbine shown twice, coloured by displacement and by stress, turning slowly"></video></div>
+<div class="pp-foot"><figcaption>Blade stress is shown for glass fibre, tower stress for steel.</figcaption></div></figure>
+</div><dl class="pp-nums"><div><dt>5.64 m</dt><dd>blade tip movement, published 5.52 to 5.6 m</dd></div><div><dt>0.678 Hz</dt><dd>first blade frequency, published 0.68 Hz</dd></div><div><dt>0.316 Hz</dt><dd>first tower frequency, published 0.324 Hz</dd></div></dl>
+<p class="pp-note">NREL 5 MW turbine, rotor not tilted, 11.4 m/s wind. The published values come from other computer models, not from measurements.</p></div></section>
 
-sim = Simulation(Domain(-8, 16, -8, 8, n_per_d=20),
-                 Square(), Re=100, dt=0.05)
-sim.run(t_end=100)
-drag = sim.forces["CD"]</code></pre>
-</div>
-</div></section>
+<section class="pp-pick" id="choose"><div class="container"><h2 class="pp-h">Which one do you need?</h2>
+<table><thead><tr><th scope="col">Your question</th><th scope="col">Product</th><th scope="col">What you can do today</th></tr></thead><tbody>
+<tr><th scope="row">How does wind, water or air move around this?</th><td><a href="#cimflow3d">CiMFlow3D</a></td><td>See the results, or ask us about your case</td></tr>
+<tr><th scope="row">How does a simple flow behave, and can I script it?</th><td><a href="#cimflow">CiMFlow</a></td><td>Use it online or install it, free</td></tr>
+<tr><th scope="row">What should this part or blade look like?</th><td><a href="#cimcad">CiMCAD</a></td><td>Design in your browser and save the files, free</td></tr>
+<tr><th scope="row">Will it bend too much under wind?</th><td><a href="#cimstruct">CiMStruct</a></td><td>Explore the first turbine in 3D, or ask us about your case</td></tr>
+</tbody></table></div></section>
 
-<section class="pj" id="cite"><div class="container">
-<h3 class="pj-h">Paper, licence and citation</h3>
-<p>CiMFlow is free to use, change and share under the MIT licence. The method and benchmarks are described in a preprint, which has not been peer reviewed. If CiMFlow helps your work, please cite it:</p>
-<p class="pj-cite">Mian, H. H. (2026). <em>CiMFlow: a compact Python solver for two-dimensional incompressible flow.</em> Zenodo. <a class="textlink" href="https://doi.org/10.5281/zenodo.25520988">doi:10.5281/zenodo.25520988</a></p>
-</div></section>
-<section class="ph" id="cimflow3d"><div class="container ph-inner">
-<div>
-<span class="tag">In development</span>
-<h2>CiMFlow3D</h2>
-<p class="lead">Three-dimensional wakes of fixed and floating wind turbines, computed on one graphics card and controlled from an app in your browser.</p>
-<div class="actions"><a class="btn primary" href="/cimflow3d.html">Discover CiMFlow3D <span aria-hidden="true">→</span></a><a class="btn secondary" href="/cimflow3d-results.html">See the results</a></div>
-</div>
-<figure><div class="ph-media"><img src="/assets/cimflow3d-results.jpg" width="1600" height="1084" loading="lazy" alt="CiMFlow3D app showing the wake of a wind turbine in 3D"></div><figcaption>The results page of the app, shown with a generic example rotor.</figcaption></figure>
-</div></section>
-<section class="ph" id="cimstruct"><div class="container ph-inner">
-<div>
-<span class="tag">In development</span>
-<h2>CiMStruct</h2>
-<p class="lead">Our structural solver. It shows how far blades and towers bend under wind, and how high the stress gets. The first case is the NREL 5 MW wind turbine.</p>
-<div class="actions"><a class="btn primary" href="/turbine-structure.html">Open the 3D turbine <span aria-hidden="true">→</span></a></div>
-</div>
-<figure><div class="ph-media"><img src="/assets/turbine-structure.jpg" width="1280" height="720" loading="lazy" alt="Wind turbine shown twice, coloured by displacement and by stress, with the unloaded blades in grey"></div><figcaption>Displacement and stress of the NREL 5 MW turbine in steady 11.4 m/s wind.</figcaption></figure>
-</div></section>
-<section class="ph" id="cimcad"><div class="container ph-inner">
-<div>
-<span class="tag">Demo · Runs in your browser</span>
-<h2>CiMCAD</h2>
-<p class="lead">Design a wind turbine blade, a floating platform or a mechanical part with sliders, and see it change in 3D. Save it as a drawing, STEP or STL file.</p>
-<div class="actions"><a class="btn primary" href="/cimcad.html">Open CiMCAD <span aria-hidden="true">→</span></a><a class="btn secondary" href="/cimcad.html#clip">Watch the clip</a></div>
-</div>
-<figure><div class="ph-media"><img src="/assets/cimcad.jpg" width="1280" height="720" loading="lazy" alt="CiMCAD with a wind turbine on a yellow three-column floater, and sliders for the columns"></div><figcaption>The floater designer in CiMCAD. Its numbers are first concept values for calm water.</figcaption></figure>
-</div></section>
-<section class="ph" id="floating-platform"><div class="container ph-inner">
-<div>
-<span class="tag">Runs in your browser</span>
-<h2>Floating platform motion</h2>
-<p class="lead">Set the waves and watch a moored floating platform, or a cube, move in 3D.</p>
-<div class="actions"><a class="btn primary" href="/floating-platform.html">Try it <span aria-hidden="true">→</span></a></div>
-</div>
-<figure><div class="ph-media"><img src="/assets/floating-cube.jpg" width="1280" height="720" loading="lazy" alt="A cube with the CiMNor logo floating in waves, seen half above and half below the surface, with its mooring chains"></div><figcaption>Computed example of a cube on four chains.</figcaption></figure>
-</div></section>
-<section class="ph" id="shared-mooring"><div class="container ph-inner">
-<div>
-<span class="tag">Runs in your browser</span>
-<h2>When a shared mooring line breaks</h2>
-<p class="lead">Cut any line of a ten-turbine floating wind farm and watch the turbines drift and the other lines take the load. Calculated with CiMFlow3D.</p>
-<div class="actions"><a class="btn primary" href="/shared-mooring.html">Try it <span aria-hidden="true">→</span></a></div>
-</div>
-<figure><div class="ph-media"><img src="/assets/shared-mooring.jpg" width="1280" height="720" loading="lazy" alt="Floating wind turbines tied together by mooring lines, with turbine 3 drifting after its line has broken"></div><figcaption>Live calculation of a published farm design. Turbines are drawn 3 times larger.</figcaption></figure>
-</div></section>
-<section class="ph" id="street-heat"><div class="container ph-inner">
-<div>
-<span class="tag">Demo · Runs in your browser</span>
-<h2>Heat in a city street</h2>
-<p class="lead">Add trees, shade, grass or water to a hot street and see how much cooler it feels, hour by hour. Calculated with a light version of CiMFlow3D.</p>
-<div class="actions"><a class="btn primary" href="/street-heat.html">Try it <span aria-hidden="true">→</span></a></div>
-</div>
-<figure><div class="ph-media"><img src="/assets/street-heat.jpg" width="1280" height="720" loading="lazy" alt="3D model of a city street with trees and shade sails, coloured by surface temperature"></div><figcaption>Calculated surface temperatures at 5 pm on a 38 °C day. The street is invented.</figcaption></figure>
-</div></section>
-</div></main><section class="callout"><div class="container callout-inner"><div><h2>Using CiMFlow, or want to?</h2><p>Questions, test cases and contributions are welcome.</p></div><a class="btn" href="mailto:contact@cimnor.org?subject=CiMFlow">Contact CiMNor ↗</a></div></section><footer><div class="wrap"><div class="row"><b>CiMNor™ · Ås, Norway</b><a href="mailto:contact@cimnor.org">contact@cimnor.org ↗</a></div><div class="links"><a href="/projects.html">Projects ↗</a><a href="/products.html">Software ↗</a><a href="/labs.html">Labs ↗</a><a href="/publications.html">Publications ↗</a><a href="/blog/">Blog ↗</a><a href="/updates.html">News ↗</a><a href="/people.html">People ↗</a><a href="/contact.html">Contact ↗</a></div><small>© 2026 CiMNor. <a href="mailto:contact@cimnor.org" style="text-decoration:underline">Please ask</a> before reusing our texts, pictures or simulation renderings, unless a licence is stated. Independent research initiative.</small></div></footer><script src="/assets/script.js" defer></script><script src="/assets/products.js" defer></script></body></html>
+<section class="pp-live" id="live"><div class="container"><h2 class="pp-h">Live simulations to play with</h2>
+<p class="pp-text">Change something and see what happens. They run in your browser.</p>
+<div class="pp-cards">
+<a class="pp-card" id="street-heat" href="/street-heat.html"><img src="/assets/street-heat.jpg" width="1280" height="720" loading="lazy" alt="3D model of a city street with trees and shade sails, coloured by surface temperature"><div><h3>Cool a hot street</h3><p>Add trees, shade, grass or water and see how much cooler the street feels.</p><b>Try it →</b></div></a>
+<a class="pp-card" id="floating-platform" href="/floating-platform.html"><img src="/assets/floating-cube.jpg" width="1280" height="720" loading="lazy" alt="A cube with the CiMNor logo floating in waves on its mooring chains"><div><h3>Float a platform in waves</h3><p>Set the waves and watch a moored platform, or a cube, move in 3D.</p><b>Try it →</b></div></a>
+<a class="pp-card" id="shared-mooring" href="/shared-mooring.html"><img src="/assets/shared-mooring.jpg" width="1280" height="720" loading="lazy" alt="Floating wind turbines tied together by mooring lines, one of them drifting after a line has broken"><div><h3>Break a mooring line</h3><p>Cut a line in a floating wind farm and see which turbines drift.</p><b>Try it →</b></div></a>
+</div></div></section>
+</div></main><section class="callout"><div class="container callout-inner"><div><h2>Need a tool for your own product?</h2><p>We turn the simulation of your product into an interactive tool you can use yourself.</p></div><a class="btn" href="mailto:contact@cimnor.org?subject=A%20tool%20for%20our%20product&amp;body=Hello%20CiMNor%2C%0D%0A%0D%0AOur%20product%3A%20%0D%0AWhat%20we%20would%20like%20to%20change%20and%20test%3A%20%0D%0ACompany%20and%20contact%20person%3A%20%0D%0A">Get a tool for your product ↗</a></div></section><footer><div class="wrap"><div class="row"><b>CiMNor™ · Ås, Norway</b><a href="mailto:contact@cimnor.org">contact@cimnor.org ↗</a></div><div class="links"><a href="/projects.html">Projects ↗</a><a href="/products.html">Software ↗</a><a href="/labs.html">Labs ↗</a><a href="/publications.html">Publications ↗</a><a href="/blog/">Blog ↗</a><a href="/updates.html">News ↗</a><a href="/people.html">People ↗</a><a href="/contact.html">Contact ↗</a></div><small>© 2026 CiMNor. <a href="mailto:contact@cimnor.org" style="text-decoration:underline">Please ask</a> before reusing our texts, pictures or simulation renderings, unless a licence is stated. Independent research initiative.</small></div></footer><script src="/assets/script.js" defer></script><script src="/assets/products-page.js?v=c147d58" defer></script></body></html>

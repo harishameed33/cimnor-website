@@ -55,7 +55,12 @@ PAGES = {
         "and iFlowAdapt for intelligent, adaptive flow modelling.",
     ),
     "products.html": (
-        "Products: CiMFlow, an Open-Source 2D Flow Solver in Python | CiMNor",
+        "Products: Flow, Structure and 3D Design Software | CiMNor",
+        "Software from CiMNor: CiMFlow3D for wind, water and air, open-source CiMFlow, "
+        "CiMCAD for 3D design in your browser, and CiMStruct for bending and stress.",
+    ),
+    "cimflow.html": (
+        "CiMFlow: an Open-Source 2D Flow Solver in Python | CiMNor",
         "CiMFlow is a free Python CFD solver for 2D incompressible flow, with a live "
         "browser demo and built-in benchmarks. Code on GitHub, preprint on Zenodo.",
     ),
@@ -127,7 +132,7 @@ PAGES = {
 SHARE_IMAGES = {
     "cimcad.html": (SITE + "/assets/cimcad-share.jpg", "CiMCAD: a wind turbine on a floater, designed with sliders"),
     "gallery.html": (SITE + "/assets/cimflow3d-share.jpg", "CiMFlow3D: wake of a wind turbine in motion"),
-    "products.html": (SITE + "/assets/cimflow-share.png", "CiMFlow: open-source 2D flow solver in Python"),
+    "cimflow.html": (SITE + "/assets/cimflow-share.png", "CiMFlow: open-source 2D flow solver in Python"),
     "floating-platform.html": (SITE + "/assets/floating-platform-share.jpg", "A cube with the CiMNor logo floating in waves, held by chains"),
     "shared-mooring.html": (SITE + "/assets/shared-mooring-share.jpg", "Floating wind turbines tied together by mooring lines, one of them drifting after a line break"),
     "street-heat.html": (SITE + "/assets/street-heat-share.jpg", "3D model of a city street with buildings and trees, coloured by surface temperature"),
@@ -137,10 +142,10 @@ SHARE_IMAGES = {
 }
 CIMFLOW_CODE = {
     "@type": "SoftwareSourceCode",
-    "@id": SITE + "/products.html#cimflow",
+    "@id": SITE + "/cimflow.html",
     "name": "CiMFlow",
-    "description": PAGES["products.html"][1],
-    "url": SITE + "/products.html#cimflow",
+    "description": PAGES["cimflow.html"][1],
+    "url": SITE + "/cimflow.html",
     "codeRepository": "https://github.com/harishameed33/cimflow",
     "programmingLanguage": "Python",
     "version": "0.4.0",
@@ -349,7 +354,7 @@ def process(path, post_order):
                        "description": plain(desc), "isPartOf": {"@id": SITE + "/#website"},
                        "about": {"@id": SITE + "/#organization"}},
                       crumbs([("Home", SITE + "/"), (headline, url)])]
-            if rel == "products.html":
+            if rel == "cimflow.html":
                 graph.append(CIMFLOW_CODE)
         if graph:
             tags.append(jsonld({"@context": "https://schema.org", "@graph": graph}))
