@@ -1,5 +1,6 @@
 /* CiMNor updates: automatic blog, project and publication entries. Add only other announcements to CIMNOR_UPDATES. */
 window.CIMNOR_UPDATES = [
+  { date: "2026-12-29", type: "news", title: "Cut a mooring line, see what the wind farm does", url: "/shared-mooring.html", image: "/assets/shared-mooring.jpg", note: "Ten floating wind turbines share their mooring lines. Break one in our live 3D simulation and watch the others take the load." },
   { date: "2026-12-28", type: "news", title: "Try the CiMCAD demo: design a wind turbine", url: "/cimcad.html", image: "/assets/cimcad.jpg", note: "A first demo of our browser tool for blades, floaters and mechanical parts: move the sliders, see the 3D model, save the STEP file." },
   { date: "2026-12-28", type: "news", title: "See how far a wind turbine bends", url: "/turbine-structure.html", image: "/assets/turbine-structure.jpg", note: "Displacement and stress of the NREL 5 MW turbine on a 3D model that you can turn, computed with CiMStruct, our new structural solver." },
   { date: "2026-12-25", type: "news", title: "New film gallery", url: "/gallery.html", image: "/assets/cimflow3d-building-city.jpg", note: "Our simulations as films in one place: wind, floods, ventilation, floating bodies and more." },

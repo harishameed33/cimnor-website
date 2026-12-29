@@ -1,0 +1,80 @@
+/* Shared mooring farm page (loaded after continuity26.css). Everything is scoped to .sm */
+.sm{background:#fff;color:#0a3154;font:17px/1.55 Arial,sans-serif;overflow-x:clip}
+.sm *{box-sizing:border-box;min-width:0}
+.sm h1,.sm h2{font-family:Manrope,Arial,sans-serif;font-weight:800;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.sm h1{font-size:clamp(30px,4.6vw,46px);line-height:1.08}
+.sm h2{font-size:clamp(22px,2.6vw,29px);line-height:1.2;margin-bottom:8px}
+.sm p{margin:0 0 14px;max-width:70ch}
+.sm a{color:#075da1}
+.sm .s{font-size:15px;color:#415d71}
+.sm .w{width:min(1180px,100% - 36px);margin-inline:auto}
+.sm section.w{padding-block:clamp(26px,4vw,48px)}
+.sm section.top{padding-block:26px 20px}
+.sm .top p{margin:8px 0 0;font-size:18px}
+.sm #v{position:relative;height:min(66vh,640px);min-height:420px;background:#bfdcea;overflow:hidden;cursor:grab;touch-action:pan-y}
+.sm #v canvas{display:block;width:100%;height:100%}
+.sm #labels span{position:absolute;left:0;top:0;font:700 14px/1.25 Manrope,Arial,sans-serif;color:#0a3154;background:#ffffffd9;border-radius:4px;padding:1px 6px;white-space:nowrap;pointer-events:none}
+.sm #labels span.far{background:#b8162c;color:#fff}
+.sm #o{position:absolute;left:18px;top:14px;margin:0;background:#092e50e6;color:#fff;border-radius:6px;padding:9px 14px;display:grid;grid-template-columns:auto auto;gap:1px 16px;font-size:15px;pointer-events:none}
+.sm #o dd{margin:0;text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.sm #z{position:absolute;right:18px;top:14px;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:130px}
+.sm button,.sm select{font:700 16px/1.2 Arial,sans-serif;min-height:44px;border:1px solid #b9ccd9;border-radius:5px;background:#fff;color:#0a3154;padding:0 14px;cursor:pointer}
+.sm #zi,.sm #zo{width:44px;padding:0;font-size:22px}
+.sm #zf{font-size:14px;padding:0 10px}
+.sm :focus-visible{outline:3px solid #20a5a0;outline-offset:2px}
+.sm #pick{position:absolute;z-index:2;left:50%;bottom:44px;transform:translateX(-50%);background:#fff;border-radius:8px;padding:12px 14px;box-shadow:0 6px 24px #0a315455;display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;width:min(500px,100% - 28px)}
+.sm #pick[hidden]{display:none}
+.sm #pick p{margin:0;font-size:15px;line-height:1.4}
+.sm #pc{background:#b8162c;border-color:#b8162c;color:#fff}
+.sm #px{width:44px;padding:0;font-size:22px}
+.sm #wind{position:absolute;right:18px;bottom:34px;display:flex;align-items:center;gap:8px;background:#092e50e6;color:#fff;border-radius:6px;padding:5px 12px 5px 6px;font-size:15px;pointer-events:none}
+.sm #mark{position:absolute;left:18px;bottom:8px;margin:0;font-size:13px;font-weight:700;pointer-events:none;color:#0a3154}
+.sm .k{background:#eaf2f6;padding:16px 0 20px}
+.sm #msg{font-weight:700;margin:0 0 12px;min-height:3.1em;max-width:none}
+.sm #msg.bad{color:#b8162c}
+.sm .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px 26px;align-items:end}
+.sm .g label{font-weight:700;font-size:16px}
+.sm .g output{float:right;font-weight:400}
+.sm .g select,.sm .g input{display:block;width:100%;margin-top:4px}
+.sm .g select{padding:0 8px}
+.sm .g input{height:44px;margin:0;accent-color:#075da1}
+.sm .b{display:flex;gap:10px}
+.sm .b button{flex:1}
+.sm #pp{background:#075da1;border-color:#075da1;color:#fff}
+.sm .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}
+.sm svg text{fill:#415d71;font-size:14px}
+.sm .two svg{display:block;width:100%;overflow:visible}
+.sm .deep{background:#092e50;color:#fff;padding-block:clamp(30px,4vw,52px)}
+.sm .deep .s{color:#c3d9e8}
+.sm .deep h3{font:800 19px/1.3 Manrope,Arial,sans-serif;margin:0 0 6px}
+.sm .deep svg text{fill:#fff}
+.sm #ts{min-height:3.1em}
+.sm .fig{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:14px 0 18px;align-items:baseline}
+.sm .fig b{font:800 27px/1.1 Manrope,Arial,sans-serif;text-align:right;font-variant-numeric:tabular-nums}
+.sm .fig span{font-size:15px}
+.sm #bars{display:grid;gap:8px;margin-top:18px}
+.sm #bars h3{font:800 18px/1.3 Manrope,Arial,sans-serif;margin:12px 0 0}
+.sm .bar{display:grid;grid-template-columns:200px 1fr;gap:12px;align-items:center}
+.sm .bar i{display:block;height:28px;border-radius:0 3px 3px 0}
+.sm .bar div{display:flex;align-items:center;gap:10px}
+.sm .bar b{white-space:nowrap}
+.sm .scroll{overflow-x:auto;margin:14px 0}
+.sm table{border-collapse:collapse;width:100%;font-size:16px}
+.sm th,.sm td{text-align:left;padding:10px 14px 10px 0;border-bottom:1px solid #cedfe7;vertical-align:top}
+.sm section h2+p+h2,.sm .scroll+p+h2{margin-top:34px}
+@media(max-width:700px){.sm .two{grid-template-columns:minmax(0,1fr);gap:28px}
+.sm #v{height:62vh}
+.sm .bar{grid-template-columns:minmax(0,1fr);gap:2px}
+.sm #o{left:10px;top:10px;font-size:14px;padding:7px 10px;gap:0 10px}
+.sm #z{right:10px;top:10px;max-width:96px}
+.sm #wind{right:10px;font-size:14px}
+.sm #mark{left:10px}
+.sm .g{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}
+.sm .g label:has(select){grid-column:1/-1}
+.sm .b{grid-column:1/-1}
+.sm table{font-size:14px}
+.sm th,.sm td{padding-right:8px}
+}
+.sm #maps svg text{font-size:16px}
+@media(max-width:600px){.sm #maps svg text{font-size:19px}
+}
