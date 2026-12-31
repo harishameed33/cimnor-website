@@ -6,3 +6,4 @@
 .hd-by{font-size:15px;color:#526679}
 .hd-note{font-size:15px;color:#526679;padding:28px 0}
 @media(max-width:980px){.hd-top{padding:40px 0 34px}.hd-top .in{grid-template-columns:minmax(0,1fr);gap:28px}}
+.pj .tag{display:inline-block;margin-bottom:14px}

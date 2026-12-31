@@ -78,8 +78,8 @@ PAGES = {
         "Cut a mooring line in a floating wind farm and watch ten turbines react in 3D. Live CiMFlow3D simulation, compared with published NREL numbers.",
     ),
     "health.html": (
-        "Health and Data: Sepsis and Seizure Research Demos | CiMNor",
-        "What routine medical data can already tell: sepsis alarms from a blood test and seizure detection with fewer sensors. Open patient data, live research demos.",
+        "Health and Data: Hematology and Epidemiology | CiMNor",
+        "CiMNor analyses health data in hematology and epidemiology, led by Dr. Aiman Saulat, MD. Try live demos on sepsis alarms and seizure detection.",
     ),
     "sepsis-alarms.html": (
         "Sepsis Prediction from a Blood Count: Fewer False Alarms | CiMNor",

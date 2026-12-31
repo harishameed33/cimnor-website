@@ -1,7 +1,7 @@
 fetch('/assets/sepsis-alarms/model.json').then(r=>r.json()).then(M=>{
 
 const $=i=>document.getElementById(i);
-const V=[['Age','Age','years',0],['WBC','White blood cells','× 10⁹/L',1],['hgb','Haemoglobin','g/dL',1],['PLT','Platelets','× 10⁹/L',0],['RBC','Red blood cells','× 10¹²/L',1],['MCV','Red cell size (MCV)','fL',0],['CRP','CRP','mg/L',0]];
+const V=[['Age','Age','years',0],['WBC','White blood cells','× 10⁹/L',1],['hgb','Hemoglobin','g/dL',1],['PLT','Platelets','× 10⁹/L',0],['RBC','Red blood cells','× 10¹²/L',1],['MCV','Red cell size (MCV)','fL',0],['CRP','CRP','mg/L',0]];
 let st={v:{...M.sep,sx:1},t:0,s:80};
 const mod=()=>M.models[st.t?'crp':'cbc'];
 function score(m,v){let z=m.base;const x=m.f.map(k=>k=='lcrp'?Math.log1p(v.CRP):v[k]);for(const t of m.trees){let n=t[0];while(n.length>1)n=t[x[n[0]]<=n[1]?n[2]:n[3]];z+=n[0]}return z}
