@@ -77,6 +77,14 @@ PAGES = {
         "Shared Mooring Line Break: Live Farm Simulation | CiMNor",
         "Cut a mooring line in a floating wind farm and watch ten turbines react in 3D. Live CiMFlow3D simulation, compared with published NREL numbers.",
     ),
+    "health.html": (
+        "Health and Data: Sepsis and Seizure Research Demos | CiMNor",
+        "What routine medical data can already tell: sepsis alarms from a blood test and seizure detection with fewer sensors. Open patient data, live research demos.",
+    ),
+    "sepsis-alarms.html": (
+        "Sepsis Prediction from a Blood Count: Fewer False Alarms | CiMNor",
+        "Move the alarm level and see how many sepsis patients a blood count catches, and how CRP removes one false alarm in five. A CiMNor research demo.",
+    ),
     "seizure-sensors.html": (
         "Seizure Detection with Fewer EEG Sensors: Live Demo | CiMNor",
         "Switch EEG sensors off on a head and see whether a small neural network still catches a real epileptic seizure. A CiMNor research demo in your browser.",
@@ -139,6 +147,8 @@ SHARE_IMAGES = {
     "cimflow.html": (SITE + "/assets/cimflow-share.png", "CiMFlow: open-source 2D flow solver in Python"),
     "floating-platform.html": (SITE + "/assets/floating-platform-share.jpg", "A cube with the CiMNor logo floating in waves, held by chains"),
     "shared-mooring.html": (SITE + "/assets/shared-mooring-share.jpg", "Floating wind turbines tied together by mooring lines, one of them drifting after a line break"),
+    "health.html": (SITE + "/assets/sepsis-alarms-share.jpg", "Dots for 1,000 hospital patients, coloured by whether a sepsis alarm was right"),
+    "sepsis-alarms.html": (SITE + "/assets/sepsis-alarms-share.jpg", "Dots for 1,000 hospital patients, coloured by whether a sepsis alarm was right"),
     "seizure-sensors.html": (SITE + "/assets/seizure-sensors-share.jpg", "A head seen from above with its EEG sensors, beside brain signals during a seizure"),
     "street-heat.html": (SITE + "/assets/street-heat-share.jpg", "3D model of a city street with buildings and trees, coloured by surface temperature"),
     "turbine-structure.html": (SITE + "/assets/turbine-structure-share.jpg", "Wind turbine coloured by displacement and by stress"),

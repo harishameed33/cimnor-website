@@ -29,6 +29,14 @@ const b=document.querySelector('[data-menu]');const n=document.querySelector('[d
   };
   const collaborate = links.querySelector('a[href="/collaborate.html"]');
   if (collaborate) collaborate.textContent = 'Collaborate';
+  if (!links.querySelector('a[href="/health.html"]')) {
+    const health = document.createElement('a');
+    health.href = '/health.html';
+    health.textContent = 'Health';
+    health.className = 'cn-link';
+    if (['/health.html','/sepsis-alarms.html','/seizure-sensors.html'].includes(location.pathname)) health.setAttribute('aria-current','page');
+    links.insertBefore(health,collaborate);
+  }
   if (!links.querySelector('a[href="/gallery.html"]')) {
     const gallery = document.createElement('a');
     gallery.href = '/gallery.html';
@@ -87,7 +95,7 @@ const b=document.querySelector('[data-menu]');const n=document.querySelector('[d
       a.textContent = name;
       if (url === path) a.setAttribute('aria-current','page');
       if (url === path || (url === '/blog/' && path.startsWith(url)) ||
-          (url === '/products.html' && (path.startsWith('/cimflow') || path.startsWith('/floating-platform') || path.startsWith('/shared-mooring') || path.startsWith('/street-heat') || path.startsWith('/seizure-sensors')))) group.classList.add('cn-current');
+          (url === '/products.html' && (path.startsWith('/cimflow') || path.startsWith('/floating-platform') || path.startsWith('/shared-mooring') || path.startsWith('/street-heat')))) group.classList.add('cn-current');
       panel.append(a);
     }
     group.append(toggle,panel);

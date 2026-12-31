@@ -74,3 +74,8 @@
   .flow-tools>div:first-child{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%}
   .flow-tools button{padding:8px 10px}
 }
+.hh{padding:80px 0;border-top:1px solid #dce7eb}.hh p a{text-decoration:underline}
+.hh-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin:28px 0 24px}
+.hh-card{color:inherit;text-decoration:none}.hh-card img{display:block;width:100%;height:auto;border:1px solid #dce7eb;border-radius:6px;margin-bottom:16px}
+.hh-card h3{margin:0 0 6px}.hh-card p{margin:0}.hh-card:hover h3{text-decoration:underline}
+@media(max-width:700px){.hh{padding:56px 0}.hh-row{grid-template-columns:minmax(0,1fr)}}
