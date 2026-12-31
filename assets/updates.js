@@ -1,5 +1,6 @@
 /* CiMNor updates: automatic blog, project and publication entries. Add only other announcements to CIMNOR_UPDATES. */
 window.CIMNOR_UPDATES = [
+  { date: "2026-12-31", type: "news", title: "How few sensors can still catch a seizure?", url: "/seizure-sensors.html", image: "/assets/seizure-sensors.jpg", note: "Switch brain sensors off in our new research demo and see whether a small neural network still raises the alarm." },
   { date: "2026-12-29", type: "news", title: "How do you cool a hot street?", url: "/street-heat.html", image: "/assets/street-heat.jpg", note: "Add trees, shade, grass or water to a city street in our live 3D simulation and see how much cooler it feels to walk there." },
   { date: "2026-12-29", type: "news", title: "Cut a mooring line, see what the wind farm does", url: "/shared-mooring.html", image: "/assets/shared-mooring.jpg", note: "Ten floating wind turbines share their mooring lines. Break one in our live 3D simulation and watch the others take the load." },
   { date: "2026-12-28", type: "news", title: "Try the CiMCAD demo: design a wind turbine", url: "/cimcad.html", image: "/assets/cimcad.jpg", note: "A first demo of our browser tool for blades, floaters and mechanical parts: move the sliders, see the 3D model, save the STEP file." },
