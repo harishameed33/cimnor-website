@@ -77,6 +77,10 @@ PAGES = {
         "Shared Mooring Line Break: Live Farm Simulation | CiMNor",
         "Cut a mooring line in a floating wind farm and watch ten turbines react in 3D. Live CiMFlow3D simulation, compared with published NREL numbers.",
     ),
+    "seizure-sensors.html": (
+        "Seizure Detection with Fewer EEG Sensors: Live Demo | CiMNor",
+        "Switch EEG sensors off on a head and see whether a small neural network still catches a real epileptic seizure. A CiMNor research demo in your browser.",
+    ),
     "street-heat.html": (
         "Street Heat Simulation: Trees, Shade and Wind in 3D | CiMNor",
         "Add trees, shade, grass or water to a hot city street in 3D and see how much cooler it feels. Live CiMFlow3D demo, compared with measurements.",
@@ -135,6 +139,7 @@ SHARE_IMAGES = {
     "cimflow.html": (SITE + "/assets/cimflow-share.png", "CiMFlow: open-source 2D flow solver in Python"),
     "floating-platform.html": (SITE + "/assets/floating-platform-share.jpg", "A cube with the CiMNor logo floating in waves, held by chains"),
     "shared-mooring.html": (SITE + "/assets/shared-mooring-share.jpg", "Floating wind turbines tied together by mooring lines, one of them drifting after a line break"),
+    "seizure-sensors.html": (SITE + "/assets/seizure-sensors-share.jpg", "A head seen from above with its EEG sensors, beside brain signals during a seizure"),
     "street-heat.html": (SITE + "/assets/street-heat-share.jpg", "3D model of a city street with buildings and trees, coloured by surface temperature"),
     "turbine-structure.html": (SITE + "/assets/turbine-structure-share.jpg", "Wind turbine coloured by displacement and by stress"),
     "cimflow3d.html": (SITE + "/assets/cimflow3d-share.jpg", "CiMFlow3D: wake of a wind turbine in motion"),

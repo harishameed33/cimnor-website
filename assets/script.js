@@ -87,7 +87,7 @@ const b=document.querySelector('[data-menu]');const n=document.querySelector('[d
       a.textContent = name;
       if (url === path) a.setAttribute('aria-current','page');
       if (url === path || (url === '/blog/' && path.startsWith(url)) ||
-          (url === '/products.html' && (path.startsWith('/cimflow') || path.startsWith('/floating-platform') || path.startsWith('/shared-mooring') || path.startsWith('/street-heat')))) group.classList.add('cn-current');
+          (url === '/products.html' && (path.startsWith('/cimflow') || path.startsWith('/floating-platform') || path.startsWith('/shared-mooring') || path.startsWith('/street-heat') || path.startsWith('/seizure-sensors')))) group.classList.add('cn-current');
       panel.append(a);
     }
     group.append(toggle,panel);
