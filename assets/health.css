@@ -1,0 +1,8 @@
+.hd-top{padding:64px 0 48px;border-bottom:1px solid var(--line)}
+.hd-top h1{font:800 clamp(38px,5vw,60px)/1.05 'Manrope',sans-serif;letter-spacing:-2px;margin:0 0 16px}
+.hd-top .in{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:52px;align-items:end}
+.hd-top .lead{max-width:36em;margin:0}
+.hd-who{border-left:3px solid #c4261d;padding:4px 0 4px 20px}.hd-who p{margin:0 0 4px}.hd-who a{color:#075da1;text-decoration:underline}
+.hd-by{font-size:15px;color:#526679}
+.hd-note{font-size:15px;color:#526679;padding:28px 0}
+@media(max-width:980px){.hd-top{padding:40px 0 34px}.hd-top .in{grid-template-columns:minmax(0,1fr);gap:28px}}
