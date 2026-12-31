@@ -79,7 +79,7 @@ PAGES = {
     ),
     "health.html": (
         "Health and Data: Hematology and Epidemiology | CiMNor",
-        "CiMNor analyses health data in hematology and epidemiology, led by Dr. Aiman Saulat, MD. Try live demos on sepsis alarms and seizure detection.",
+        "CiMNor analyses health data in hematology and epidemiology. Try live demos on sepsis alarms and seizure detection.",
     ),
     "sepsis-alarms.html": (
         "Sepsis Prediction from a Blood Count: Fewer False Alarms | CiMNor",
