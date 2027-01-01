@@ -1,5 +1,6 @@
 /* CiMNor updates: automatic blog, project and publication entries. Add only other announcements to CIMNOR_UPDATES. */
 window.CIMNOR_UPDATES = [
+  { date: "2027-01-01", type: "news", title: "A floating wind turbine in wind and waves", url: "/cimflow3d-results.html#floating-turbine", image: "/assets/cimflow3d-floating-wake.jpg", note: "See the 3D wake behind the NREL 5 MW turbine on a floating platform, computed with CiMFlow3D with wind and waves acting together." },
   { date: "2026-12-31", type: "news", title: "Catching sepsis without crying wolf", url: "/sepsis-alarms.html", image: "/assets/sepsis-alarms.jpg", note: "Our new Health and data area opens with a research demo: how many false sepsis alarms can one common blood test remove?" },
   { date: "2026-12-31", type: "news", title: "How few sensors can still catch a seizure?", url: "/seizure-sensors.html", image: "/assets/seizure-sensors.jpg", note: "Switch brain sensors off in our new research demo and see whether a small neural network still raises the alarm." },
   { date: "2026-12-29", type: "news", title: "How do you cool a hot street?", url: "/street-heat.html", image: "/assets/street-heat.jpg", note: "Add trees, shade, grass or water to a city street in our live 3D simulation and see how much cooler it feels to walk there." },
