@@ -5,14 +5,18 @@
 <p class="lead">We test CiMFlow3D against wind tunnel measurements, exact solutions and published results in four areas. The page grows as more tests are finished, and it says what is still open.</p>
 <nav class="chips" aria-label="Areas"><a href="#floating-turbine">Floating turbine</a><a href="#wind-turbine">Wind turbine</a><a href="#buildings">Buildings</a><a href="#ventilation">Ventilation</a><a href="#floods">Floods</a></nav>
 </div>
-<figure><div class="ph-media"><img src="/assets/cimflow3d-floating-wake.jpg" width="1920" height="1080" alt="Floating wind turbine at sea with its computed wake in 3D: coloured spirals behind the rotor that break up into loops"></div>
-<figcaption>A floating wind turbine in wind and waves, computed with CiMFlow3D. The coloured shapes show where the air spins, and the colour is the wind speed. An example, not a comparison. <a href="#floating-turbine" style="color:#9fdce0;text-decoration:underline">See all views</a></figcaption></figure>
+<figure><div class="ph-media"><img src="/assets/cimflow3d-floating-wake.jpg" data-film="/assets/cimflow3d-floating-wake.gif" data-still="/assets/cimflow3d-floating-wake.jpg" width="1920" height="1080" alt="Animation of a floating wind turbine at sea with its computed wake in 3D: coloured spirals behind the rotor that break up into loops"><button type="button" class="motion-toggle mid" data-gif aria-label="Pause animation">❚❚</button></div>
+<figcaption>A floating wind turbine in wind and waves, computed with CiMFlow3D. The coloured shapes show where the air spins, and the colour is the wind speed. Shown about three times faster than real. An example, not a comparison. <a href="#floating-turbine" style="color:#9fdce0;text-decoration:underline">See all views</a></figcaption></figure>
 </div></section>
 <section class="pj alt" id="floating-turbine" data-area>
 <div class="container">
 <h2 class="pj-h">Floating turbine in wind and waves</h2>
 <p>The NREL 5 MW turbine on the OC4 floating platform, in wind of 11.4 m/s and waves 7.6 m high, one every 12 seconds. Wind and waves act together: the rotor pushes the platform, and the moving platform changes the wind on the rotor, at every step of the simulation.</p>
 <p>The wake, the movement of the platform and the large waves are computed. The surfaces of the turbine and platform, the small ripples and the sky are drawn. Left out: blade control, bending of the blades and tower, gusts in the incoming wind, and the effect of the waves on the wind.</p><div class="res-grid">
+<figure class="res" id="floating-comparison">
+<div class="res-pic"><img src="/assets/cimflow3d-floating-comparison.png" width="1950" height="1575" loading="lazy" alt="Platform motion, rotor thrust and power of the floating turbine: CiMFlow3D next to six published computations"></div>
+<figcaption><div class="res-top"><span class="st part">Partly agrees</span><button type="button" class="res-open" aria-label="Enlarge: Compared with six published computations">Enlarge ⤢</button></div><h3>Compared with six published computations</h3><p>Three of the seven values lie inside the published range: the average surge and the swing in surge and pitch. The heave swing and the average pitch are just above it. The thrust is 8 % and the power 7 % above the highest published value.</p><p class="src">Published values: Xue et al. 2026, <a href="https://doi.org/10.1016/j.oceaneng.2026.125524">Ocean Engineering 357, 125524</a>, Table 8. These are computations by other codes, not measurements. CiMFlow3D on 2.6 m cells.</p></figcaption>
+</figure>
 <figure class="res">
 <div class="res-pic"><img src="/assets/cimflow3d-floating-behind.jpg" width="1600" height="900" loading="lazy" alt="3D wake of a floating wind turbine seen from behind, coloured by wind speed"></div>
 <figcaption><div class="res-top"><span class="st demo">Example</span><button type="button" class="res-open" aria-label="Enlarge: The wake from behind">Enlarge ⤢</button></div><h3>The wake from behind</h3><p>Close to the rotor the air rolls up into neat rings. Further back the rings tilt, join and grow into large loops.</p><p class="src">Computed with CiMFlow3D on 2.1 m cells, for the picture and not for numbers. Not a comparison.</p></figcaption>
@@ -40,7 +44,7 @@
 <figure class="res">
 <div class="res-pic"><img src="/assets/cimflow3d-floating-turning.png" width="1848" height="826" loading="lazy" alt="Vorticity behind the floating turbine from the side, with its direction"></div>
 <figcaption><div class="res-top"><span class="st demo">Example</span><button type="button" class="res-open" aria-label="Enlarge: Direction of spin">Enlarge ⤢</button></div><h3>Direction of spin</h3><p>Red and blue air spin in opposite directions. The waves in the upper and lower layers grow until they roll up.</p><p class="src">Computed with CiMFlow3D on 2.1 m cells, for the picture and not for numbers. Not a comparison.</p></figcaption>
-</figure></div><div class="todo"><p><span class="st wait">Still open</span> We are checking the numbers before we show them.</p><ul><li><b>Comparison with published computations</b><span>platform motion, thrust and power against other codes</span></li></ul></div>
+</figure></div>
 </div>
 </section>
 <section class="pj" id="wind-turbine" data-area>
