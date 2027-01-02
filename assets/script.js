@@ -29,14 +29,6 @@ const b=document.querySelector('[data-menu]');const n=document.querySelector('[d
   };
   const collaborate = links.querySelector('a[href="/collaborate.html"]');
   if (collaborate) collaborate.textContent = 'Collaborate';
-  if (!links.querySelector('a[href="/health.html"]')) {
-    const health = document.createElement('a');
-    health.href = '/health.html';
-    health.textContent = 'Health';
-    health.className = 'cn-link';
-    if (['/health.html','/sepsis-alarms.html','/seizure-sensors.html'].includes(location.pathname)) health.setAttribute('aria-current','page');
-    links.insertBefore(health,collaborate);
-  }
   if (!links.querySelector('a[href="/gallery.html"]')) {
     const gallery = document.createElement('a');
     gallery.href = '/gallery.html';

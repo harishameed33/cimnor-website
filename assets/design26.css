@@ -58,6 +58,7 @@ article.item[id] {scroll-margin-top:24px}
   body > header nav.open:has(.cn-group) {padding-top:12px;row-gap:12px}
   body > header nav .cn-group > button {min-height:54px;padding:14px 8px 14px 2px}
   body > header nav .cn-group > button::after {width:8px;height:8px}
+  body > header nav #cn-links .cn-link {display:flex;align-items:center;min-height:55px;padding:14px 8px 14px 2px;border-top:1px solid #dce7eb;font:600 17px/1.4 Arial,sans-serif;color:#0a3154}
   body > header nav #cn-links .cn-panel {background:#eff7fa;border-radius:9px}
   body > header nav .cn-panel a {font-size:16px;min-height:46px}
   body > header nav #cn-links .btn {border-radius:8px;font-size:16px}
