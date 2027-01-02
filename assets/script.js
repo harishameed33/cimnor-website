@@ -19,9 +19,9 @@ const b=document.querySelector('[data-menu]');const n=document.querySelector('[d
       ['Energy and infrastructure','/demos/energy.html'],
       ['Manufacturing','/demos/manufacturing.html'],
       ['Maritime','/demos/maritime.html'],
-      ['Healthcare and medical research','/demos/healthcare.html'],
       ['Transport and logistics','/demos/transport.html'],
-      ['Aerospace','/demos/aerospace.html']
+      ['Aerospace','/demos/aerospace.html'],
+      ['Healthcare and medical research','/demos/healthcare.html']
     ],
     Research: [['Projects','/projects.html'],['Publications','/publications.html'],
       ['Software','/products.html'],['Labs','/labs.html']],
